@@ -1,0 +1,5382 @@
+{
+  "id": "1808.05759",
+  "title": "Read + Verify: Machine Reading Comprehension with Unanswerable Questions",
+  "keystone": {
+    "table": "Table 1",
+    "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+    "supported": 4,
+    "share": 0.4,
+    "summary": "4 of the paper's headline numbers trace to Table 1"
+  },
+  "codeUrl": "",
+  "coverage": {
+    "claims": 10,
+    "supported": 6,
+    "declared": 4,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.6
+  },
+  "claims": [
+    {
+      "value": "2.0",
+      "section": "abstract",
+      "sentence": "Our experiments on the SQuAD 2.0 dataset show that our system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "citation",
+      "table": null,
+      "caption": null,
+      "row": null,
+      "column": null,
+      "cell": null,
+      "evidenceLabel": "Rajpurkar18",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 150.10316467285156,
+            "y0": 376.2530822753906,
+            "x1": 282.53692626953125,
+            "y1": 385.219482421875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 386.2160949707031,
+            "x1": 282.53692626953125,
+            "y1": 395.1824951171875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 396.1781005859375,
+            "x1": 282.5368957519531,
+            "y1": 405.1445007324219
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 406.14111328125,
+            "x1": 160.60284423828125,
+            "y1": 415.1075134277344
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "74.2",
+      "section": "abstract",
+      "sentence": "Our experiments on the SQuAD 2.0 dataset show that our system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+      "row": "RMR + ELMo + Verifier",
+      "column": "F1",
+      "cell": "74.2",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 150.10316467285156,
+            "y0": 376.2530822753906,
+            "x1": 282.53692626953125,
+            "y1": 385.219482421875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 386.2160949707031,
+            "x1": 282.53692626953125,
+            "y1": 395.1824951171875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 396.1781005859375,
+            "x1": 282.5368957519531,
+            "y1": 405.1445007324219
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 406.14111328125,
+            "x1": 160.60284423828125,
+            "y1": 415.1075134277344
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "2.0",
+      "section": "introduction",
+      "sentence": "Recently, a new version of Stanford Question Answering Dataset (SQuAD), namely SQuAD 2.0 , has been proposed to test the ability of answering answerable questions as well as detecting unanswerable cases.",
+      "status": "citation",
+      "table": null,
+      "caption": null,
+      "row": null,
+      "column": null,
+      "cell": null,
+      "evidenceLabel": "Rajpurkar18",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 147.3893585205078,
+            "y0": 580.0615234375,
+            "x1": 292.5045471191406,
+            "y1": 590.0241088867188
+          },
+          {
+            "x0": 53.99998474121094,
+            "y0": 591.0205078125,
+            "x1": 292.5046691894531,
+            "y1": 600.9830932617188
+          },
+          {
+            "x0": 53.99998474121094,
+            "y0": 601.9794921875,
+            "x1": 152.05191040039062,
+            "y1": 611.9420776367188
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "2.0",
+      "section": "introduction",
+      "sentence": "Lastly, we evaluate our system on the SQuAD 2.0 dataset , a reading comprehension benchmark augmented with unanswerable questions.",
+      "status": "citation",
+      "table": null,
+      "caption": null,
+      "row": null,
+      "column": null,
+      "cell": null,
+      "evidenceLabel": "Rajpurkar18",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 199.28453063964844,
+            "y0": 495.29296875,
+            "x1": 292.5045471191406,
+            "y1": 505.2555847167969
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 506.251953125,
+            "x1": 292.50457763671875,
+            "y1": 516.2145385742188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 517.2109375,
+            "x1": 75.86786651611328,
+            "y1": 527.1735229492188
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "73.7",
+      "section": "introduction",
+      "sentence": "Our best reader achieves a F1 score of 73.7 and 69.1 on the development set, with or without ELMo embeddings .",
+      "status": "exact",
+      "table": "Table 2",
+      "caption": "Comparison of readers with different auxiliary losses.",
+      "row": "RMR + ELMo",
+      "column": "F1",
+      "cell": "73.7",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 78.84668731689453,
+            "y0": 517.2109375,
+            "x1": 292.50457763671875,
+            "y1": 527.1735229492188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 528.169921875,
+            "x1": 292.5046081542969,
+            "y1": 538.1325073242188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 539.1279296875,
+            "x1": 75.58892059326172,
+            "y1": 549.0905151367188
+          }
+        ]
+      },
+      "evidenceAnchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 93.90019989013672,
+            "y0": 189.88844299316406,
+            "x1": 292.5046081542969,
+            "y1": 199.85104370117188
+          },
+          {
+            "x0": 54.0,
+            "y0": 200.84742736816406,
+            "x1": 80.29129791259766,
+            "y1": 210.81002807617188
+          }
+        ]
+      }
+    },
+    {
+      "value": "69.1",
+      "section": "introduction",
+      "sentence": "Our best reader achieves a F1 score of 73.7 and 69.1 on the development set, with or without ELMo embeddings .",
+      "status": "exact",
+      "table": "Table 2",
+      "caption": "Comparison of readers with different auxiliary losses.",
+      "row": "RMR",
+      "column": "F1",
+      "cell": "69.1",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 78.84668731689453,
+            "y0": 517.2109375,
+            "x1": 292.50457763671875,
+            "y1": 527.1735229492188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 528.169921875,
+            "x1": 292.5046081542969,
+            "y1": 538.1325073242188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 539.1279296875,
+            "x1": 75.58892059326172,
+            "y1": 549.0905151367188
+          }
+        ]
+      },
+      "evidenceAnchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 93.90019989013672,
+            "y0": 189.88844299316406,
+            "x1": 292.5046081542969,
+            "y1": 199.85104370117188
+          },
+          {
+            "x0": 54.0,
+            "y0": 200.84742736816406,
+            "x1": 80.29129791259766,
+            "y1": 210.81002807617188
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.8",
+      "section": "introduction",
+      "sentence": "When combined with the answer verifier, the whole system improves to 74.8 F1 and 71.5 F1 respectively.",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+      "row": "RMR + ELMo + Verifier",
+      "column": "F1",
+      "cell": "74.8",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 160.00196838378906,
+            "y0": 539.1279296875,
+            "x1": 292.5045166015625,
+            "y1": 549.0905151367188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 550.0869140625,
+            "x1": 292.5045471191406,
+            "y1": 560.0494995117188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 561.0458984375,
+            "x1": 103.58381652832031,
+            "y1": 571.0084838867188
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "71.5",
+      "section": "introduction",
+      "sentence": "When combined with the answer verifier, the whole system improves to 74.8 F1 and 71.5 F1 respectively.",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+      "row": "SLQA+",
+      "column": "Test EM",
+      "cell": "71.5",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 160.00196838378906,
+            "y0": 539.1279296875,
+            "x1": 292.5045166015625,
+            "y1": 549.0905151367188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 550.0869140625,
+            "x1": 292.5045471191406,
+            "y1": 560.0494995117188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 561.0458984375,
+            "x1": 103.58381652832031,
+            "y1": 571.0084838867188
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "74.2",
+      "section": "introduction",
+      "sentence": "Moreover, the best system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+      "row": "RMR + ELMo + Verifier",
+      "column": "F1",
+      "cell": "74.2",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.26998138427734,
+            "y0": 561.0458984375,
+            "x1": 292.50457763671875,
+            "y1": 571.0084838867188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 572.0049438476562,
+            "x1": 292.504638671875,
+            "y1": 581.967529296875
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 582.9639282226562,
+            "x1": 206.20846557617188,
+            "y1": 592.926513671875
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "2.0",
+      "section": "conclusion",
+      "sentence": "Our system has achieved state-of-the-art results on the SQuAD 2.0 dataset at the time of submission (Aug. 28th, 2018).",
+      "status": "citation",
+      "table": null,
+      "caption": null,
+      "row": null,
+      "column": null,
+      "cell": null,
+      "evidenceLabel": "Rajpurkar18",
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 231.77264404296875,
+            "y0": 650.60791015625,
+            "x1": 292.5046691894531,
+            "y1": 660.5704956054688
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 661.56689453125,
+            "x1": 292.5046081542969,
+            "y1": 671.5294799804688
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 672.5259399414062,
+            "x1": 220.0963592529297,
+            "y1": 682.488525390625
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    }
+  ],
+  "pdfUrl": "https://arxiv.org/pdf/1808.05759",
+  "numbers": [
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "Our experiments on the SQuAD 2.0 dataset show that our system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 150.10316467285156,
+            "y0": 376.2530822753906,
+            "x1": 282.53692626953125,
+            "y1": 385.219482421875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 386.2160949707031,
+            "x1": 282.53692626953125,
+            "y1": 395.1824951171875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 396.1781005859375,
+            "x1": 282.5368957519531,
+            "y1": 405.1445007324219
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 406.14111328125,
+            "x1": 160.60284423828125,
+            "y1": 415.1075134277344
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.2",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "Our experiments on the SQuAD 2.0 dataset show that our system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "74.2",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 150.10316467285156,
+            "y0": 376.2530822753906,
+            "x1": 282.53692626953125,
+            "y1": 385.219482421875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 386.2160949707031,
+            "x1": 282.53692626953125,
+            "y1": 395.1824951171875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 396.1781005859375,
+            "x1": 282.5368957519531,
+            "y1": 405.1445007324219
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 406.14111328125,
+            "x1": 160.60284423828125,
+            "y1": 415.1075134277344
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "Recently, a new version of Stanford Question Answering Dataset (SQuAD), namely SQuAD 2.0 , has been proposed to test the ability of answering answerable questions as well as detecting unanswerable cases.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 147.3893585205078,
+            "y0": 580.0615234375,
+            "x1": 292.5045471191406,
+            "y1": 590.0241088867188
+          },
+          {
+            "x0": 53.99998474121094,
+            "y0": 591.0205078125,
+            "x1": 292.5046691894531,
+            "y1": 600.9830932617188
+          },
+          {
+            "x0": 53.99998474121094,
+            "y0": 601.9794921875,
+            "x1": 152.05191040039062,
+            "y1": 611.9420776367188
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "Lastly, we evaluate our system on the SQuAD 2.0 dataset , a reading comprehension benchmark augmented with unanswerable questions.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 199.28453063964844,
+            "y0": 495.29296875,
+            "x1": 292.5045471191406,
+            "y1": 505.2555847167969
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 506.251953125,
+            "x1": 292.50457763671875,
+            "y1": 516.2145385742188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 517.2109375,
+            "x1": 75.86786651611328,
+            "y1": 527.1735229492188
+          }
+        ]
+      }
+    },
+    {
+      "value": "73.7",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "Our best reader achieves a F1 score of 73.7 and 69.1 on the development set, with or without ELMo embeddings .",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "RMR + ELMo",
+      "cell": "73.7",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 78.84668731689453,
+            "y0": 517.2109375,
+            "x1": 292.50457763671875,
+            "y1": 527.1735229492188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 528.169921875,
+            "x1": 292.5046081542969,
+            "y1": 538.1325073242188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 539.1279296875,
+            "x1": 75.58892059326172,
+            "y1": 549.0905151367188
+          }
+        ]
+      }
+    },
+    {
+      "value": "69.1",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "Our best reader achieves a F1 score of 73.7 and 69.1 on the development set, with or without ELMo embeddings .",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "RMR",
+      "cell": "69.1",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 78.84668731689453,
+            "y0": 517.2109375,
+            "x1": 292.50457763671875,
+            "y1": 527.1735229492188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 528.169921875,
+            "x1": 292.5046081542969,
+            "y1": 538.1325073242188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 539.1279296875,
+            "x1": 75.58892059326172,
+            "y1": 549.0905151367188
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.8",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "When combined with the answer verifier, the whole system improves to 74.8 F1 and 71.5 F1 respectively.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "74.8",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 160.00196838378906,
+            "y0": 539.1279296875,
+            "x1": 292.5045166015625,
+            "y1": 549.0905151367188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 550.0869140625,
+            "x1": 292.5045471191406,
+            "y1": 560.0494995117188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 561.0458984375,
+            "x1": 103.58381652832031,
+            "y1": 571.0084838867188
+          }
+        ]
+      }
+    },
+    {
+      "value": "71.5",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "When combined with the answer verifier, the whole system improves to 74.8 F1 and 71.5 F1 respectively.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "SLQA+",
+      "cell": "71.5",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 160.00196838378906,
+            "y0": 539.1279296875,
+            "x1": 292.5045166015625,
+            "y1": 549.0905151367188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 550.0869140625,
+            "x1": 292.5045471191406,
+            "y1": 560.0494995117188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 561.0458984375,
+            "x1": 103.58381652832031,
+            "y1": 571.0084838867188
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.2",
+      "kind": "result",
+      "section": "introduction",
+      "sentence": "Moreover, the best system obtains a score of 74.2 F1 on test set, achieving state-of-the-art results at the time of submission (Aug. 28th, 2018).",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "74.2",
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.26998138427734,
+            "y0": 561.0458984375,
+            "x1": 292.50457763671875,
+            "y1": 571.0084838867188
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 572.0049438476562,
+            "x1": 292.504638671875,
+            "y1": 581.967529296875
+          },
+          {
+            "x0": 53.99996566772461,
+            "y0": 582.9639282226562,
+            "x1": 206.20846557617188,
+            "y1": 592.926513671875
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "method",
+      "sentence": "Therefore, besides answerable questions, we also include unanswerable cases as positive examples, and consider the plausible answer as gold answer In SQuAD 2.0, the plausible answer is annotated by human for every unanswerable question.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 265.954345703125,
+            "y0": 589.500244140625,
+            "x1": 292.5046691894531,
+            "y1": 599.4628295898438
+          },
+          {
+            "x0": 54.00000762939453,
+            "y0": 600.459228515625,
+            "x1": 292.504638671875,
+            "y1": 610.4218139648438
+          },
+          {
+            "x0": 54.00000762939453,
+            "y0": 611.4182739257812,
+            "x1": 292.5,
+            "y1": 621.380859375
+          },
+          {
+            "x0": 54.0,
+            "y0": 622.2008056640625,
+            "x1": 175.55563354492188,
+            "y1": 632.33984375
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We evaluate our approach on the SQuAD 2.0 dataset .",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 298.7702941894531,
+            "x1": 271.3639831542969,
+            "y1": 308.73291015625
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "SQuAD 2.0 is a new machine reading comprehension benchmark that aims to test the models whether they have truely understood the questions by knowing what they don't know.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 183.424072265625,
+            "y0": 309.72930908203125,
+            "x1": 292.5045471191406,
+            "y1": 319.6919250488281
+          },
+          {
+            "x0": 54.0,
+            "y0": 320.68731689453125,
+            "x1": 292.5046081542969,
+            "y1": 330.6499328613281
+          },
+          {
+            "x0": 54.0,
+            "y0": 331.64630126953125,
+            "x1": 292.50457763671875,
+            "y1": 341.6089172363281
+          },
+          {
+            "x0": 54.0,
+            "y0": 342.60528564453125,
+            "x1": 210.90097045898438,
+            "y1": 352.5679016113281
+          }
+        ]
+      }
+    },
+    {
+      "value": "1.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "It combines answerable questions from the previous SQuAD 1.1 dataset with 53,775 unanswerable questions about the same passages.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 212.90345764160156,
+            "y0": 342.60528564453125,
+            "x1": 292.5046081542969,
+            "y1": 352.5679016113281
+          },
+          {
+            "x0": 54.0,
+            "y0": 353.56427001953125,
+            "x1": 271.20452880859375,
+            "y1": 363.5268859863281
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.5",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We also evaluate the performance on no-answer detection with an accuracy metric (ACC), where its threshold is set as 0.5 by default.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 186.17379760742188,
+            "y0": 672.526123046875,
+            "x1": 292.504638671875,
+            "y1": 682.4887084960938
+          },
+          {
+            "x0": 54.0,
+            "y0": 683.485107421875,
+            "x1": 292.5046691894531,
+            "y1": 693.4476928710938
+          },
+          {
+            "x0": 54.0,
+            "y0": 694.444091796875,
+            "x1": 254.94561767578125,
+            "y1": 704.4066772460938
+          }
+        ]
+      }
+    },
+    {
+      "value": "1.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We use the Reinforced Mnemonic Reader (RMR) , one of the state-of-the-art reading comprehension models on the SQuAD 1.1 dataset, as our base reader.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.4999694824219,
+            "y0": 308.96337890625,
+            "x1": 558.0045776367188,
+            "y1": 318.9259948730469
+          },
+          {
+            "x0": 319.4999694824219,
+            "y0": 319.92236328125,
+            "x1": 539.3746948242188,
+            "y1": 329.8849792480469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We run a grid search on and among [0.1, 0.3, 0.5, 0.7, 1, 2].",
+      "status": "rounded",
+      "table": "Table 6",
+      "row": "RMR - both",
+      "cell": "6.5%",
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 474.1619873046875,
+            "y0": 374.71630859375,
+            "x1": 557.9974365234375,
+            "y1": 384.6789245605469
+          },
+          {
+            "x0": 319.5,
+            "y0": 385.67529296875,
+            "x1": 360.2370910644531,
+            "y1": 395.6379089355469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.3",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We run a grid search on and among [0.1, 0.3, 0.5, 0.7, 1, 2].",
+      "status": "rounded",
+      "table": "Table 6",
+      "row": "RMR - both",
+      "cell": "27.8%",
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 474.1619873046875,
+            "y0": 374.71630859375,
+            "x1": 557.9974365234375,
+            "y1": 384.6789245605469
+          },
+          {
+            "x0": 319.5,
+            "y0": 385.67529296875,
+            "x1": 360.2370910644531,
+            "y1": 395.6379089355469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.5",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We run a grid search on and among [0.1, 0.3, 0.5, 0.7, 1, 2].",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 474.1619873046875,
+            "y0": 374.71630859375,
+            "x1": 557.9974365234375,
+            "y1": 384.6789245605469
+          },
+          {
+            "x0": 319.5,
+            "y0": 385.67529296875,
+            "x1": 360.2370910644531,
+            "y1": 395.6379089355469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.7",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We run a grid search on and among [0.1, 0.3, 0.5, 0.7, 1, 2].",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 474.1619873046875,
+            "y0": 374.71630859375,
+            "x1": 557.9974365234375,
+            "y1": 384.6789245605469
+          },
+          {
+            "x0": 319.5,
+            "y0": 385.67529296875,
+            "x1": 360.2370910644531,
+            "y1": 395.6379089355469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.3",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Based on the performance on development set, we set as 0.3 and to be 1. As for answer verifiers, we use the original configuration from Radford et al. Radford18 for Model- 1.",
+      "status": "rounded",
+      "table": "Table 6",
+      "row": "RMR - both",
+      "cell": "27.8%",
+      "anchor": null
+    },
+    {
+      "value": "0.0008",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "For Model- 2, the Adam optimizer with a learning rate of 0.0008 is used, the hidden size is set as 300, and a dropout of 0.3 is applied for preventing overfitting.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": null
+    },
+    {
+      "value": "0.3",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "For Model- 2, the Adam optimizer with a learning rate of 0.0008 is used, the hidden size is set as 300, and a dropout of 0.3 is applied for preventing overfitting.",
+      "status": "rounded",
+      "table": "Table 6",
+      "row": "RMR - both",
+      "cell": "27.8%",
+      "anchor": null
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We first submit our approach on the hidden test set of SQuAD 2.0 for evaluation, which is shown in Table .",
+      "status": "declared_table",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.50006103515625,
+            "y0": 593.0551147460938,
+            "x1": 558.0045166015625,
+            "y1": 603.0177001953125
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 604.0131225585938,
+            "x1": 531.1055908203125,
+            "y1": 613.9757080078125
+          }
+        ]
+      }
+    },
+    {
+      "value": "71.7",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "As we can see, our system obtains state-of-the-art results by achieving an EM score of 71.7 and a F1 score of 74.2 on the test set.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "71.7",
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 381.6466979980469,
+            "y0": 625.93115234375,
+            "x1": 558.0046997070312,
+            "y1": 635.8937377929688
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 636.89013671875,
+            "x1": 558.0046997070312,
+            "y1": 646.8527221679688
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 647.84912109375,
+            "x1": 429.3277282714844,
+            "y1": 657.8117065429688
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.2",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "As we can see, our system obtains state-of-the-art results by achieving an EM score of 71.7 and a F1 score of 74.2 on the test set.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "74.2",
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 381.6466979980469,
+            "y0": 625.93115234375,
+            "x1": 558.0046997070312,
+            "y1": 635.8937377929688
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 636.89013671875,
+            "x1": 558.0046997070312,
+            "y1": 646.8527221679688
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 647.84912109375,
+            "x1": 429.3277282714844,
+            "y1": 657.8117065429688
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Next, we do an ablation study on the SQuAD 2.0 development set to show the effects of our proposed methods for each individual component.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 380.26043701171875,
+            "x1": 292.50457763671875,
+            "y1": 390.2230529785156
+          },
+          {
+            "x0": 54.0,
+            "y0": 391.21942138671875,
+            "x1": 292.50457763671875,
+            "y1": 401.1820373535156
+          },
+          {
+            "x0": 54.0,
+            "y0": 402.17840576171875,
+            "x1": 164.68446350097656,
+            "y1": 412.1410217285156
+          }
+        ]
+      }
+    },
+    {
+      "value": "1.5",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Finally, deleting both of two losses causes a degradation of more than 1.5 points on the overall performance in terms of F1, with or without ELMo embeddings.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 262.42755126953125,
+            "y0": 500.80828857421875,
+            "x1": 292.5046081542969,
+            "y1": 510.7709045410156
+          },
+          {
+            "x0": 54.0,
+            "y0": 511.76727294921875,
+            "x1": 292.5046691894531,
+            "y1": 521.7298583984375
+          },
+          {
+            "x0": 54.0,
+            "y0": 522.7262573242188,
+            "x1": 292.5046691894531,
+            "y1": 532.6888427734375
+          },
+          {
+            "x0": 54.0,
+            "y0": 533.6852416992188,
+            "x1": 197.07284545898438,
+            "y1": 543.6478271484375
+          }
+        ]
+      }
+    },
+    {
+      "value": "76.2",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Model- 3 outperforms all of other competitors, achieving a no-answer accuracy of 76.2.",
+      "status": "exact",
+      "table": "Table 3",
+      "row": "Model- 3",
+      "cell": "76.2",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 159.6035614013672,
+            "y0": 555.9862670898438,
+            "x1": 292.504638671875,
+            "y1": 565.9488525390625
+          },
+          {
+            "x0": 54.0,
+            "y0": 566.9442138671875,
+            "x1": 231.8623046875,
+            "y1": 576.9067993164062
+          }
+        ]
+      }
+    },
+    {
+      "value": "73.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "This metric raises from 73.1 to 77.1 after adding Model- 3 to RMR, increasing by 4 absolute points.",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "RMR",
+      "cell": "73.1",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 444.4808044433594,
+            "y0": 423.8173828125,
+            "x1": 558.0047607421875,
+            "y1": 433.7799987792969
+          },
+          {
+            "x0": 319.5,
+            "y0": 434.7763671875,
+            "x1": 440.40594482421875,
+            "y1": 444.7389831542969
+          }
+        ]
+      }
+    },
+    {
+      "value": "77.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "This metric raises from 73.1 to 77.1 after adding Model- 3 to RMR, increasing by 4 absolute points.",
+      "status": "exact",
+      "table": "Table 4",
+      "row": "+ Model- 3",
+      "cell": "77.1",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 444.4808044433594,
+            "y0": 423.8173828125,
+            "x1": 558.0047607421875,
+            "y1": 433.7799987792969
+          },
+          {
+            "x0": 319.5,
+            "y0": 434.7763671875,
+            "x1": 440.40594482421875,
+            "y1": 444.7389831542969
+          }
+        ]
+      }
+    },
+    {
+      "value": "69.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We find that the absolute improvements are even larger: the no-answer accuracy roughly increases by 6 points when adding Model- 3 to DocQA (from 69.1 to 75.2), and 5.5 points when adding Model- 3 to DocQA + ELMo (from 70.6 to 76.1).",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "RMR",
+      "cell": "69.1",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 477.0286865234375,
+            "y0": 511.6483154296875,
+            "x1": 558.0048217773438,
+            "y1": 521.6109008789062
+          },
+          {
+            "x0": 319.5,
+            "y0": 522.6072998046875,
+            "x1": 558.004638671875,
+            "y1": 532.5698852539062
+          },
+          {
+            "x0": 319.5,
+            "y0": 533.5662841796875,
+            "x1": 558.0045776367188,
+            "y1": 543.5288696289062
+          }
+        ]
+      }
+    },
+    {
+      "value": "75.2",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We find that the absolute improvements are even larger: the no-answer accuracy roughly increases by 6 points when adding Model- 3 to DocQA (from 69.1 to 75.2), and 5.5 points when adding Model- 3 to DocQA + ELMo (from 70.6 to 76.1).",
+      "status": "exact",
+      "table": "Table 5",
+      "row": "+ Model- 3",
+      "cell": "75.2",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 477.0286865234375,
+            "y0": 511.6483154296875,
+            "x1": 558.0048217773438,
+            "y1": 521.6109008789062
+          },
+          {
+            "x0": 319.5,
+            "y0": 522.6072998046875,
+            "x1": 558.004638671875,
+            "y1": 532.5698852539062
+          },
+          {
+            "x0": 319.5,
+            "y0": 533.5662841796875,
+            "x1": 558.0045776367188,
+            "y1": 543.5288696289062
+          }
+        ]
+      }
+    },
+    {
+      "value": "5.5",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We find that the absolute improvements are even larger: the no-answer accuracy roughly increases by 6 points when adding Model- 3 to DocQA (from 69.1 to 75.2), and 5.5 points when adding Model- 3 to DocQA + ELMo (from 70.6 to 76.1).",
+      "status": "exact",
+      "table": "Table 6",
+      "row": "RMR + ELMo",
+      "cell": "5.5%",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 477.0286865234375,
+            "y0": 511.6483154296875,
+            "x1": 558.0048217773438,
+            "y1": 521.6109008789062
+          },
+          {
+            "x0": 319.5,
+            "y0": 522.6072998046875,
+            "x1": 558.004638671875,
+            "y1": 532.5698852539062
+          },
+          {
+            "x0": 319.5,
+            "y0": 533.5662841796875,
+            "x1": 558.0045776367188,
+            "y1": 543.5288696289062
+          }
+        ]
+      }
+    },
+    {
+      "value": "70.6",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We find that the absolute improvements are even larger: the no-answer accuracy roughly increases by 6 points when adding Model- 3 to DocQA (from 69.1 to 75.2), and 5.5 points when adding Model- 3 to DocQA + ELMo (from 70.6 to 76.1).",
+      "status": "exact",
+      "table": "Table 5",
+      "row": "DocQA + ELMo",
+      "cell": "70.6",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 477.0286865234375,
+            "y0": 511.6483154296875,
+            "x1": 558.0048217773438,
+            "y1": 521.6109008789062
+          },
+          {
+            "x0": 319.5,
+            "y0": 522.6072998046875,
+            "x1": 558.004638671875,
+            "y1": 532.5698852539062
+          },
+          {
+            "x0": 319.5,
+            "y0": 533.5662841796875,
+            "x1": 558.0045776367188,
+            "y1": 543.5288696289062
+          }
+        ]
+      }
+    },
+    {
+      "value": "76.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We find that the absolute improvements are even larger: the no-answer accuracy roughly increases by 6 points when adding Model- 3 to DocQA (from 69.1 to 75.2), and 5.5 points when adding Model- 3 to DocQA + ELMo (from 70.6 to 76.1).",
+      "status": "exact",
+      "table": "Table 3",
+      "row": "Model- 3 + ELMo",
+      "cell": "76.1",
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 477.0286865234375,
+            "y0": 511.6483154296875,
+            "x1": 558.0048217773438,
+            "y1": 521.6109008789062
+          },
+          {
+            "x0": 319.5,
+            "y0": 522.6072998046875,
+            "x1": 558.004638671875,
+            "y1": 532.5698852539062
+          },
+          {
+            "x0": 319.5,
+            "y0": 533.5662841796875,
+            "x1": 558.0045776367188,
+            "y1": 543.5288696289062
+          }
+        ]
+      }
+    },
+    {
+      "value": "6.5%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Besides, we find that the error of answer extraction is relatively small (6.5% for Case3 in RMR + ELMo + Verifier).",
+      "status": "exact",
+      "table": "Table 6",
+      "row": "RMR - both",
+      "cell": "6.5%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 259.0204162597656,
+            "y0": 584.8554077148438,
+            "x1": 292.5047302246094,
+            "y1": 594.8179931640625
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 595.814453125,
+            "x1": 292.5047302246094,
+            "y1": 605.7770385742188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 606.7734375,
+            "x1": 237.27203369140625,
+            "y1": 616.7360229492188
+          }
+        ]
+      }
+    },
+    {
+      "value": "20%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "More than 20% of examples are misclassified even with our best system (10.3% for Case4 and 10.9% for Case5 in RMR + ELMo + Verifier).",
+      "status": "exact",
+      "table": "Table 7",
+      "row": "Antonym",
+      "cell": "20%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.00004577636719,
+            "y0": 628.69140625,
+            "x1": 292.5046691894531,
+            "y1": 638.6539916992188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 639.6494140625,
+            "x1": 292.504638671875,
+            "y1": 649.6119995117188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 650.6083984375,
+            "x1": 135.14541625976562,
+            "y1": 660.5709838867188
+          }
+        ]
+      }
+    },
+    {
+      "value": "10.3%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "More than 20% of examples are misclassified even with our best system (10.3% for Case4 and 10.9% for Case5 in RMR + ELMo + Verifier).",
+      "status": "exact",
+      "table": "Table 6",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "10.3%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.00004577636719,
+            "y0": 628.69140625,
+            "x1": 292.5046691894531,
+            "y1": 638.6539916992188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 639.6494140625,
+            "x1": 292.504638671875,
+            "y1": 649.6119995117188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 650.6083984375,
+            "x1": 135.14541625976562,
+            "y1": 660.5709838867188
+          }
+        ]
+      }
+    },
+    {
+      "value": "10.9%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "More than 20% of examples are misclassified even with our best system (10.3% for Case4 and 10.9% for Case5 in RMR + ELMo + Verifier).",
+      "status": "exact",
+      "table": "Table 6",
+      "row": "RMR + ELMo + Verifier",
+      "cell": "10.9%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.00004577636719,
+            "y0": 628.69140625,
+            "x1": 292.5046691894531,
+            "y1": 638.6539916992188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 639.6494140625,
+            "x1": 292.504638671875,
+            "y1": 649.6119995117188
+          },
+          {
+            "x0": 54.00004577636719,
+            "y0": 650.6083984375,
+            "x1": 135.14541625976562,
+            "y1": 660.5709838867188
+          }
+        ]
+      }
+    },
+    {
+      "value": "9%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The frequency of negation decreases from 9% to 0% and only 4 antonym examples are predicted wrongly.",
+      "status": "exact",
+      "table": "Table 7",
+      "row": "Negation",
+      "cell": "9%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 542.5106811523438,
+            "y0": 391.015380859375,
+            "x1": 558.0025634765625,
+            "y1": 400.9779968261719
+          },
+          {
+            "x0": 319.5,
+            "y0": 401.974365234375,
+            "x1": 558.0046997070312,
+            "y1": 411.9369812011719
+          },
+          {
+            "x0": 319.5,
+            "y0": 412.933349609375,
+            "x1": 498.8167419433594,
+            "y1": 422.8959655761719
+          }
+        ]
+      }
+    },
+    {
+      "value": "0%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The frequency of negation decreases from 9% to 0% and only 4 antonym examples are predicted wrongly.",
+      "status": "exact",
+      "table": "Table 7",
+      "row": "Negation",
+      "cell": "0%",
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 542.5106811523438,
+            "y0": 391.015380859375,
+            "x1": 558.0025634765625,
+            "y1": 400.9779968261719
+          },
+          {
+            "x0": 319.5,
+            "y0": 401.974365234375,
+            "x1": 558.0046997070312,
+            "y1": 411.9369812011719
+          },
+          {
+            "x0": 319.5,
+            "y0": 412.933349609375,
+            "x1": 498.8167419433594,
+            "y1": 422.8959655761719
+          }
+        ]
+      }
+    },
+    {
+      "value": "46%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "However, impossible condition and other neutral types roughly acount for 46% of the error set, indicating that our system performs less effectively on these more difficult cases.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 535.5610961914062,
+            "y0": 456.768310546875,
+            "x1": 557.9968872070312,
+            "y1": 466.7309265136719
+          },
+          {
+            "x0": 319.5,
+            "y0": 467.6390686035156,
+            "x1": 557.9962768554688,
+            "y1": 477.60166931152344
+          },
+          {
+            "x0": 319.5,
+            "y0": 478.686279296875,
+            "x1": 558.0044555664062,
+            "y1": 488.6488952636719
+          },
+          {
+            "x0": 319.5,
+            "y0": 489.645263671875,
+            "x1": 535.51904296875,
+            "y1": 499.6078796386719
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "related",
+      "sentence": "Therefore, we choose to work on the SQuAD 2.0 dataset in this paper.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.37017822265625,
+            "y0": 694.4442749023438,
+            "x1": 558.0048217773438,
+            "y1": 704.4068603515625
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "conclusion",
+      "sentence": "Our system has achieved state-of-the-art results on the SQuAD 2.0 dataset at the time of submission (Aug. 28th, 2018).",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 231.77264404296875,
+            "y0": 650.60791015625,
+            "x1": 292.5046691894531,
+            "y1": 660.5704956054688
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 661.56689453125,
+            "x1": 292.5046081542969,
+            "y1": 671.5294799804688
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 672.5259399414062,
+            "x1": 220.0963592529297,
+            "y1": 682.488525390625
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.0",
+      "kind": "result",
+      "section": "other",
+      "sentence": "We would like to thank Pranav Rajpurkar and Robin Jia for their helps with SQuAD 2.0 submissions.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 70.11494445800781,
+            "x1": 558.0045776367188,
+            "y1": 80.07754516601562
+          },
+          {
+            "x0": 319.5,
+            "y0": 81.07392883300781,
+            "x1": 485.5166931152344,
+            "y1": 91.03652954101562
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Comparison of different approaches on the SQuAD 2.0 test set, extracted on Aug 28, 2018: Levy et al. Levy17 , Clark et al. Clark18 , Liu et al. liu2017stochastic , Huang et al. Huang17b and Wang et al. wang2018multi . indicates unpublished works.",
+      "label": "table1",
+      "numericCells": 30,
+      "supports": 4,
+      "rows": [
+        [
+          {
+            "text": "2* Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Dev",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "BNA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "59.8",
+            "value": "59.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "62.6",
+            "value": "62.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "59.2",
+            "value": "59.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "62.1",
+            "value": "62.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "DocQA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "61.9",
+            "value": "61.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "64.8",
+            "value": "64.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "59.3",
+            "value": "59.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "62.3",
+            "value": "62.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "DocQA + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.1",
+            "value": "65.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67.6",
+            "value": "67.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "63.4",
+            "value": "63.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66.3",
+            "value": "66.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ARRR",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "VS Net",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.4",
+            "value": "68.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.3",
+            "value": "71.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "SAN",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FusionNet++(ensemble)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.3",
+            "value": "70.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.6",
+            "value": "72.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "SLQA+",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.5",
+            "value": "71.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74.4",
+            "value": "74.4",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo + Verifier",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.3",
+            "value": "72.3",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "74.8",
+            "value": "74.8",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "71.7",
+            "value": "71.7",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "74.2",
+            "value": "74.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Human",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "86.3",
+            "value": "86.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "89.0",
+            "value": "89.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "86.9",
+            "value": "86.9",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "89.5",
+            "value": "89.5",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "Comparison of readers with different auxiliary losses.",
+      "label": "table2",
+      "numericCells": 40,
+      "supports": 2,
+      "rows": [
+        [
+          {
+            "text": "2* Configuration",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "HasAns",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "All",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "NoAns",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "ACC",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RMR",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.6",
+            "value": "72.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "81.6",
+            "value": "81.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66.9",
+            "value": "66.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "69.1",
+            "value": "69.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "73.1",
+            "value": "73.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- indep- 1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.3",
+            "value": "71.3",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "80.4",
+            "value": "80.4",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "66.0",
+            "value": "66.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.8",
+            "value": "72.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- indep- 2",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.4",
+            "value": "72.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "81.4",
+            "value": "81.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "64.0",
+            "value": "64.0",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "66.1",
+            "value": "66.1",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "69.8",
+            "value": "69.8",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- both",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.9",
+            "value": "71.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "80.9",
+            "value": "80.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.2",
+            "value": "65.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67.5",
+            "value": "67.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "79.4",
+            "value": "79.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "86.8",
+            "value": "86.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.7",
+            "value": "73.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "77.0",
+            "value": "77.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "- indep- 1",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.9",
+            "value": "78.9",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "86.5",
+            "value": "86.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.2",
+            "value": "71.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.5",
+            "value": "73.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "76.7",
+            "value": "76.7",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "- indep- 2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "79.5",
+            "value": "79.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "86.6",
+            "value": "86.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "69.4",
+            "value": "69.4",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "75.1",
+            "value": "75.1",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "- both",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.7",
+            "value": "78.7",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "86.2",
+            "value": "86.2",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "70.0",
+            "value": "70.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.9",
+            "value": "71.9",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.3",
+            "value": "75.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 93.90019989013672,
+            "y0": 189.88844299316406,
+            "x1": 292.5046081542969,
+            "y1": 199.85104370117188
+          },
+          {
+            "x0": 54.0,
+            "y0": 200.84742736816406,
+            "x1": 80.29129791259766,
+            "y1": 210.81002807617188
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 3",
+      "caption": "Comparison of different architectures for the answer verifier.",
+      "label": "table3",
+      "numericCells": 5,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Configuration",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "NoAns ACC",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Model- 1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74.5",
+            "value": "74.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Model- 2",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74.6",
+            "value": "74.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Model- 2 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75.3",
+            "value": "75.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Model- 3",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76.2",
+            "value": "76.2",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Model- 3 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76.1",
+            "value": "76.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 91.24018859863281,
+            "y0": 310.43646240234375,
+            "x1": 292.504638671875,
+            "y1": 320.3990783691406
+          },
+          {
+            "x0": 54.0,
+            "y0": 321.39544677734375,
+            "x1": 105.86528015136719,
+            "y1": 331.3580627441406
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 4",
+      "caption": "Comparison of readers with different answer verifiers.",
+      "label": "table4",
+      "numericCells": 36,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "2* Configuration",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "All",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "NoAns",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "ACC",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RMR",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66.9",
+            "value": "66.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "69.1",
+            "value": "69.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "73.1",
+            "value": "73.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.3",
+            "value": "68.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76.2",
+            "value": "76.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 2",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.1",
+            "value": "68.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.8",
+            "value": "70.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75.6",
+            "value": "75.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 2 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.2",
+            "value": "68.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.9",
+            "value": "70.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75.9",
+            "value": "75.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.5",
+            "value": "68.5",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "71.5",
+            "value": "71.5",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "77.1",
+            "value": "77.1",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.5",
+            "value": "68.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.2",
+            "value": "71.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76.5",
+            "value": "76.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.7",
+            "value": "73.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "77.0",
+            "value": "77.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 1",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.8",
+            "value": "71.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.4",
+            "value": "74.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "77.3",
+            "value": "77.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.8",
+            "value": "71.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.2",
+            "value": "74.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.1",
+            "value": "78.1",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 2 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "72.0",
+            "value": "72.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.3",
+            "value": "74.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.2",
+            "value": "78.2",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "72.3",
+            "value": "72.3",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "74.8",
+            "value": "74.8",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "78.6",
+            "value": "78.6",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3 + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.8",
+            "value": "71.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.3",
+            "value": "74.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.3",
+            "value": "78.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 355.25579833984375,
+            "y0": 233.72450256347656,
+            "x1": 558.0046997070312,
+            "y1": 243.68710327148438
+          },
+          {
+            "x0": 319.5,
+            "y0": 244.68348693847656,
+            "x1": 339.1462707519531,
+            "y1": 254.64608764648438
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 5",
+      "caption": "Comparison of different readers with fixed answer verifier.",
+      "label": "table5",
+      "numericCells": 12,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "2* Configuration",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "All",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "NoAns",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "EM",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "ACC",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "DocQA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "61.9",
+            "value": "61.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "64.8",
+            "value": "64.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "69.1",
+            "value": "69.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66.5",
+            "value": "66.5",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "69.2",
+            "value": "69.2",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "75.2",
+            "value": "75.2",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "DocQA + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "65.1",
+            "value": "65.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "67.6",
+            "value": "67.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "70.6",
+            "value": "70.6",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ Model- 3",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "68.0",
+            "value": "68.0",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "70.7",
+            "value": "70.7",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "76.1",
+            "value": "76.1",
+            "emphasised": true,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 354.976806640625,
+            "y0": 358.82745361328125,
+            "x1": 558.004638671875,
+            "y1": 368.7900695800781
+          },
+          {
+            "x0": 319.5,
+            "y0": 369.78643798828125,
+            "x1": 350.06524658203125,
+            "y1": 379.7490539550781
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 6",
+      "caption": "Percentage of five categories. Correct predictions are denoted with red , while wrong cases are marked with blue .",
+      "label": "table6",
+      "numericCells": 30,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Configuration",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Case1 red",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Case2 red",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Case3 blue",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Case4 blue",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Case5 blue",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RMR - both",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "27.8%",
+            "value": "27.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "37.3%",
+            "value": "37.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6.5%",
+            "value": "6.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "12.7%",
+            "value": "12.7",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "15.7%",
+            "value": "15.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "27%",
+            "value": "27",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "39.9%",
+            "value": "39.9",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "5.9%",
+            "value": "5.9",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "10.2%",
+            "value": "10.2",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "17%",
+            "value": "17",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR + Verifier",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "30.3%",
+            "value": "30.3",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "38.2%",
+            "value": "38.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "8.4%",
+            "value": "8.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "11.8%",
+            "value": "11.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "11.3%",
+            "value": "11.3",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo - both",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "31.5%",
+            "value": "31.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "38.3%",
+            "value": "38.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.6%",
+            "value": "5.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "11.8%",
+            "value": "11.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "12.8%",
+            "value": "12.8",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "31.2%",
+            "value": "31.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "40.2%",
+            "value": "40.2",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "5.5%",
+            "value": "5.5",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "9.9%",
+            "value": "9.9",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "13.2%",
+            "value": "13.2",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "RMR + ELMo + Verifier",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "32.5%",
+            "value": "32.5",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "39.8%",
+            "value": "39.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "6.5%",
+            "value": "6.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "10.3%",
+            "value": "10.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "10.9%",
+            "value": "10.9",
+            "emphasised": true,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 7",
+      "caption": "Linguistic phenomena exhibited by all negative examples (statistics from Rajpurkar et al. Rajpurkar18) and sampled error cases of RMR + ELMo + Verifier.",
+      "label": "table7",
+      "numericCells": 14,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "2* Phenomenon",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Percentage",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "All",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Error",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Negation",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "9%",
+            "value": "9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0%",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Antonym",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20%",
+            "value": "20",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "8%",
+            "value": "8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Entity Swap",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "21%",
+            "value": "21",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24%",
+            "value": "24",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Mutual Exclusion",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "15%",
+            "value": "15",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "16%",
+            "value": "16",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Impossible Condition",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4%",
+            "value": "4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "14%",
+            "value": "14",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Other Neutral",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24%",
+            "value": "24",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "32%",
+            "value": "32",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Answerable",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "7%",
+            "value": "7",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6%",
+            "value": "6",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\cmark": "\\ding{51}",
+    "\\xmark": "\\ding{55}"
+  },
+  "references": [
+    {
+      "key": "Bowman15",
+      "raw": "Bowman, S. R.; Angeli, G.; Potts, C.; and Manning, C. D. 2015. A large annotated corpus for learning natural language inference. In Proceedings of EMNLP",
+      "authors": "Bowman, S. R.; Angeli, G.; Potts, C.; and Manning, C. D",
+      "title": "2015",
+      "venue": "A large annotated corpus for learning natural language inference In Proceedings of EMNLP",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bowman2016fast",
+      "raw": "Bowman, S. R.; Gauthier, J.; Rastogi, A.; Gupta, R.; Manning, C. D.; and Potts, C. 2016. A fast unified model for parsing and sentence understanding. arXiv preprint arXiv:1603.06021",
+      "authors": "Bowman, S. R.; Gauthier, J.; Rastogi, A.; Gupta, R.; Manning, C. D.; and Potts, C",
+      "title": "2016",
+      "venue": "A fast unified model for parsing and sentence understanding arXiv preprint",
+      "year": 2016,
+      "arxivId": "1603.06021",
+      "doi": null
+    },
+    {
+      "key": "chen2016enhanced",
+      "raw": "Chen, Q.; Zhu, X.; Ling, Z.; Wei, S.; Jiang, H.; and Inkpen, D. 2016. Enhanced lstm for natural language inference. arXiv preprint arXiv:1609.06038",
+      "authors": "Chen, Q.; Zhu, X.; Ling, Z.; Wei, S.; Jiang, H.; and Inkpen, D",
+      "title": "2016",
+      "venue": "Enhanced lstm for natural language inference arXiv preprint",
+      "year": 2016,
+      "arxivId": "1609.06038",
+      "doi": null
+    },
+    {
+      "key": "Clark18",
+      "raw": "Clark, C., and Gardner, M. 2018. Simple and effective multi-paragraph reading comprehension. In Proceedings of ACL",
+      "authors": "Clark, C., and Gardner, M",
+      "title": "2018",
+      "venue": "Simple and effective multi-paragraph reading comprehension In Proceedings of ACL",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "dagan2010recognizing",
+      "raw": "Dagan, I.; Dolan, B.; Magnini, B.; and Roth, D. 2010. Recognizing textual entailment: rational, evaluation and approaches. Natural Language Engineering 16(1):105--105",
+      "authors": "Dagan, I.; Dolan, B.; Magnini, B.; and Roth, D",
+      "title": "2010",
+      "venue": "Recognizing textual entailment: rational, evaluation and approaches Natural Language Engineering 16(1):105--105",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hendrycks16",
+      "raw": "Hendrycks, D., and Gimpel, K. 2016. Bridging nonlinearities and stochastic regularizers with gaussian error linear units. arXiv preprint arXiv:1606.08415",
+      "authors": "Hendrycks, D., and Gimpel, K",
+      "title": "2016",
+      "venue": "Bridging nonlinearities and stochastic regularizers with gaussian error linear units arXiv preprint",
+      "year": 2016,
+      "arxivId": "1606.08415",
+      "doi": null
+    },
+    {
+      "key": "Hermann15",
+      "raw": "Hermann, K. M.; Kocisky, T.; Grefenstette, E.; Espeholt, L.; Kay, W.; Suleyman, M.; and Blunsom, P. 2015. Teaching machines to read and comprehend. In Proceedings of NIPS",
+      "authors": "Hermann, K. M.; Kocisky, T.; Grefenstette, E.; Espeholt, L.; Kay, W.; Suleyman, M.; and Blunsom, P",
+      "title": "2015",
+      "venue": "Teaching machines to read and comprehend In Proceedings of NIPS",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hochreiter97",
+      "raw": "Hochreiter, S., and Schmidhuber, J. 1997. Long short-term memory. Neural computation 9(8):1735\u2013--1780",
+      "authors": "Hochreiter, S., and Schmidhuber, J",
+      "title": "1997",
+      "venue": "Long short-term memory Neural computation 9(8):1735\u2013--1780",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hu17",
+      "raw": "Hu, M.; Peng, Y.; Huang, Z.; Qiu, X.; Wei, F.; and Zhou, M. 2018a. Reinforced mnemonic reader for machine reading comprehension. In Proceedings of IJCAI",
+      "authors": "Hu, M.; Peng, Y.; Huang, Z.; Qiu, X.; Wei, F.; and Zhou, M",
+      "title": "2018a",
+      "venue": "Reinforced mnemonic reader for machine reading comprehension In Proceedings of IJCAI",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hu18",
+      "raw": "Hu, M.; Peng, Y.; Wei, F.; Huang, Z.; DongshengLi; Yang, N.; and Zhou, M. 2018b. Attention-guided answer distillation for machine reading comprehension. In Proceedings of EMNLP",
+      "authors": "Hu, M.; Peng, Y.; Wei, F.; Huang, Z.; DongshengLi; Yang, N.; and Zhou, M",
+      "title": "2018b",
+      "venue": "Attention-guided answer distillation for machine reading comprehension In Proceedings of EMNLP",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Huang17b",
+      "raw": "Huang, H.-Y.; Zhu, C.; Shen, Y.; and Chen, W. 2018. Fusionnet: fusing via fully-aware attention with application to machine comprehension. In Proceedings of ICLR",
+      "authors": "Huang, H.-Y.; Zhu, C.; Shen, Y.; and Chen, W",
+      "title": "2018",
+      "venue": "Fusionnet: fusing via fully-aware attention with application to machine comprehension In Proceedings of ICLR",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Joshi17",
+      "raw": "Joshi, M.; Choi, E.; Weld, D. S.; and Zettlemoyer, L. 2017. Triviaqa: a large scale distantly supervised challenge dataset for reading comprehension. In Proceedings of ACL",
+      "authors": "Joshi, M.; Choi, E.; Weld, D. S.; and Zettlemoyer, L",
+      "title": "2017",
+      "venue": "Triviaqa: a large scale distantly supervised challenge dataset for reading comprehension In Proceedings of ACL",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Kingma14",
+      "raw": "Kingma, D. P., and Ba, L. J. 2014. Adam: A method for stochastic optimization. In CoRR, abs/1412.6980",
+      "authors": "Kingma, D. P., and Ba, L. J",
+      "title": "2014",
+      "venue": "Adam: A method for stochastic optimization In CoRR, abs/1412.6980",
+      "year": 2014,
+      "arxivId": "1412.6980",
+      "doi": null
+    },
+    {
+      "key": "Kovcisky18",
+      "raw": "Ko cisk\\`y, T.; Schwarz, J.; Blunsom, P.; Dyer, C.; Hermann, K. M.; Melis, G.; and Grefenstette, E. 2018. The narrativeqa reading comprehension challenge. Transactions of ACL 6:317--328",
+      "authors": "Ko cisk\\`y, T.; Schwarz, J.; Blunsom, P.; Dyer, C.; Hermann, K. M.; Melis, G.; and Grefenstette, E",
+      "title": "2018",
+      "venue": "The narrativeqa reading comprehension challenge Transactions of ACL 6:317--328",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kundu2018nil",
+      "raw": "Kundu, S., and Ng, H. T. 2018. A nil-aware answer extraction framework for question answering. In Proceedings of EMNLP, 4243--4252",
+      "authors": "Kundu, S., and Ng, H. T",
+      "title": "2018",
+      "venue": "A nil-aware answer extraction framework for question answering In Proceedings of EMNLP, 4243--4252",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Levy17",
+      "raw": "Levy, O.; Seo, M.; Choi, E.; and Zettlemoyer, L. 2017. Zero-shot relation extraction via reading comprehension. arXiv preprint arXiv:1706.04115",
+      "authors": "Levy, O.; Seo, M.; Choi, E.; and Zettlemoyer, L",
+      "title": "2017",
+      "venue": "Zero-shot relation extraction via reading comprehension arXiv preprint",
+      "year": 2017,
+      "arxivId": "1706.04115",
+      "doi": null
+    },
+    {
+      "key": "Liu18",
+      "raw": "Liu, P. J.; Saleh, M.; Pot, E.; Goodrich, B.; Sepassi, R.; Kaiser, L.; and Shazeer, N. 2018a. Generating wikipedia by summarizing long sequences. arXiv preprint arXiv:1801.10198",
+      "authors": "Liu, P. J.; Saleh, M.; Pot, E.; Goodrich, B.; Sepassi, R.; Kaiser, L.; and Shazeer, N",
+      "title": "2018a",
+      "venue": "Generating wikipedia by summarizing long sequences arXiv preprint",
+      "year": null,
+      "arxivId": "1801.10198",
+      "doi": null
+    },
+    {
+      "key": "liu2017stochastic",
+      "raw": "Liu, X.; Shen, Y.; Duh, K.; and Gao, J. 2018b. Stochastic answer networks for machine reading comprehension. In Proceedings of ACL",
+      "authors": "Liu, X.; Shen, Y.; Duh, K.; and Gao, J",
+      "title": "2018b",
+      "venue": "Stochastic answer networks for machine reading comprehension In Proceedings of ACL",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "magnini2002right",
+      "raw": "Magnini, B.; Negri, M.; Prevete, R.; and Tanev, H. 2002. Is it the right answer? exploiting web redundancy for answer validation. In Proceedings of ACL",
+      "authors": "Magnini, B.; Negri, M.; Prevete, R.; and Tanev, H",
+      "title": "2002",
+      "venue": "Is it the right answer? exploiting web redundancy for answer validation In Proceedings of ACL",
+      "year": 2002,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Marelli14",
+      "raw": "Marelli, M.; Menini, S.; Baroni, M.; Bentivogli, L.; Bernardi, R.; Zamparelli, R.; et al. 2014. A sick cure for the evaluation of compositional distributional semantic models. In LREC, 216--223",
+      "authors": "Marelli, M.; Menini, S.; Baroni, M.; Bentivogli, L.; Bernardi, R.; Zamparelli, R.; et al",
+      "title": "2014",
+      "venue": "A sick cure for the evaluation of compositional distributional semantic models In LREC, 216--223",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mou2015natural",
+      "raw": "Mou, L.; Men, R.; Li, G.; Xu, Y.; Zhang, L.; Yan, R.; and Jin, Z. 2015. Natural language inference by tree-based convolution and heuristic matching. arXiv preprint arXiv:1512.08422",
+      "authors": "Mou, L.; Men, R.; Li, G.; Xu, Y.; Zhang, L.; Yan, R.; and Jin, Z",
+      "title": "2015",
+      "venue": "Natural language inference by tree-based convolution and heuristic matching arXiv preprint",
+      "year": 2015,
+      "arxivId": "1512.08422",
+      "doi": null
+    },
+    {
+      "key": "Nguyen16",
+      "raw": "Nguyen, T.; Rosenberg, M.; Song, X.; Gao, J.; Tiwary, S.; Majumder, R.; and Deng, L. 2016. Ms marco: a human generated machine reading comprehension dataset. arXiv preprint arXiv:1611.09268",
+      "authors": "Nguyen, T.; Rosenberg, M.; Song, X.; Gao, J.; Tiwary, S.; Majumder, R.; and Deng, L",
+      "title": "2016",
+      "venue": "Ms marco: a human generated machine reading comprehension dataset arXiv preprint",
+      "year": 2016,
+      "arxivId": "1611.09268",
+      "doi": null
+    },
+    {
+      "key": "Parikh16",
+      "raw": "Parikh, A. P.; T\\\"ackstr\\\"om, O.; Das, D.; and Uszkoreit, J. 2016. A decomposable attention model for natural language inference. arXiv preprint arXiv:1606.01933",
+      "authors": "Parikh, A. P.; T\\\"ackstr\\\"om, O.; Das, D.; and Uszkoreit, J",
+      "title": "2016",
+      "venue": "A decomposable attention model for natural language inference arXiv preprint",
+      "year": 2016,
+      "arxivId": "1606.01933",
+      "doi": null
+    },
+    {
+      "key": "Pennington14",
+      "raw": "Pennington, J.; Socher, R.; and Manning, C. D. 2014. Glove: Global vectors for word representation. In Proceedings of EMNLP",
+      "authors": "Pennington, J.; Socher, R.; and Manning, C. D",
+      "title": "2014",
+      "venue": "Glove: Global vectors for word representation In Proceedings of EMNLP",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Elmo17",
+      "raw": "Peters, M. E.; Neumann, M.; Iyyer, M.; Gardner, M.; Clark, C.; Lee, K.; and Zettlemoyer, L. 2018. Deep contextualized word prepresentations. In Proceedings of NAACL",
+      "authors": "Peters, M. E.; Neumann, M.; Iyyer, M.; Gardner, M.; Clark, C.; Lee, K.; and Zettlemoyer, L",
+      "title": "2018",
+      "venue": "Deep contextualized word prepresentations In Proceedings of NAACL",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Radford18",
+      "raw": "Radford, A.; Narasimhan, K.; Salimans, T.; and Sutskever, I. 2018. Improving language understanding by generative pre-training",
+      "authors": "Radford, A.; Narasimhan, K.; Salimans, T.; and Sutskever, I",
+      "title": "2018",
+      "venue": "Improving language understanding by generative pre-training",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Rajpurkar16",
+      "raw": "Rajpurkar, P.; Zhang, J.; Lopyrev, K.; and Liang, P. 2016. Squad: 100,000+ questions for machine comprehension of text. In Proceedings of EMNLP",
+      "authors": "Rajpurkar, P.; Zhang, J.; Lopyrev, K.; and Liang, P",
+      "title": "2016",
+      "venue": "Squad: 100,000+ questions for machine comprehension of text In Proceedings of EMNLP",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Rajpurkar18",
+      "raw": "Rajpurkar, P.; Jia, R.; and Liang, P. 2018. Know what you don't know: unanswerable questions for squad. In Proceedings of ACL",
+      "authors": "Rajpurkar, P.; Jia, R.; and Liang, P",
+      "title": "2018",
+      "venue": "Know what you don't know: unanswerable questions for squad In Proceedings of ACL",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "rodrigo2008overview",
+      "raw": "Rodrigo, \\'A.; Pe\\ nas, A.; and Verdejo, F. 2008. Overview of the answer validation exercise 2008. In Workshop of CLEF, 296--313. Springer",
+      "authors": "Rodrigo, \\'A.; Pe\\ nas, A.; and Verdejo, F",
+      "title": "2008",
+      "venue": "Overview of the answer validation exercise 2008 In Workshop of CLEF, 296--313 Springer",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Sennrich16",
+      "raw": "Sennrich, R.; Haddow, B.; and Birch, A. 2016. Neural machine translation of rare words with subword units. In Proceedings of ACL",
+      "authors": "Sennrich, R.; Haddow, B.; and Birch, A",
+      "title": "2016",
+      "venue": "Neural machine translation of rare words with subword units In Proceedings of ACL",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Seo17",
+      "raw": "Seo, M.; Kembhavi, A.; Farhadi, A.; and Hajishirzi, H. 2017. Bidirectional attention flow for machine comprehension. In Proceedings of ICLR",
+      "authors": "Seo, M.; Kembhavi, A.; Farhadi, A.; and Hajishirzi, H",
+      "title": "2017",
+      "venue": "Bidirectional attention flow for machine comprehension In Proceedings of ICLR",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Srivastava14",
+      "raw": "Srivastava, N.; Hinton, G.; Krizhevsky, A.; Sutskever, I.; and Salakhutdinov, R. 2014. Dropout: a simple way to prevent neural networks from overfitting. JMLR 1929--1958",
+      "authors": "Srivastava, N.; Hinton, G.; Krizhevsky, A.; Sutskever, I.; and Salakhutdinov, R",
+      "title": "2014",
+      "venue": "Dropout: a simple way to prevent neural networks from overfitting JMLR 1929--1958",
+      "year": 1958,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "tan2018know",
+      "raw": "Tan, C.; Wei, F.; Zhou, Q.; Yang, N.; Lv, W.; and Zhou, M. 2018. I know there is no answer: modeling answer validation for machine reading comprehension. In Proceedings of NLPCC, 85--97. Springer",
+      "authors": "Tan, C.; Wei, F.; Zhou, Q.; Yang, N.; Lv, W.; and Zhou, M",
+      "title": "2018",
+      "venue": "I know there is no answer: modeling answer validation for machine reading comprehension In Proceedings of NLPCC, 85--97 Springer",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "vaswani2017attention",
+      "raw": "Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A. N.; Kaiser, .; and Polosukhin, I. 2017. Attention is all you need. In Proceedings of NIPS, 5998--6008",
+      "authors": "Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A. N.; Kaiser, .; and Polosukhin, I",
+      "title": "2017",
+      "venue": "Attention is all you need In Proceedings of NIPS, 5998--6008",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Vinyals15",
+      "raw": "Vinyals, O.; Fortunato, M.; and Jaitly, N. 2015. Pointer networks. In Proceedings of NIPS",
+      "authors": "Vinyals, O.; Fortunato, M.; and Jaitly, N",
+      "title": "2015",
+      "venue": "Pointer networks In Proceedings of NIPS",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Wang17b",
+      "raw": "Wang, W.; Yang, N.; Wei, F.; Chang, B.; and Zhou, M. 2017. Gated self-matching networks for reading comprehension and question answering. In Proceedings of ACL",
+      "authors": "Wang, W.; Yang, N.; Wei, F.; Chang, B.; and Zhou, M",
+      "title": "2017",
+      "venue": "Gated self-matching networks for reading comprehension and question answering In Proceedings of ACL",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wang2018multi",
+      "raw": "Wang, W.; Yan, M.; and Wu, C. 2018. Multi-granularity hierarchical attention fusion networks for reading comprehension and question answering. In Proceedings of ACL",
+      "authors": "Wang, W.; Yan, M.; and Wu, C",
+      "title": "2018",
+      "venue": "Multi-granularity hierarchical attention fusion networks for reading comprehension and question answering In Proceedings of ACL",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Yu18",
+      "raw": "Yu, A. W.; Dohan, D.; Luong, M.-T.; Zhao, R.; Chen, K.; Norouzi, M.; and Le, Q. V. 2018. Qanet: combining local convolution with global self-attention for reading comprehension. In Proceedings of ICLR",
+      "authors": "Yu, A. W.; Dohan, D.; Luong, M.-T.; Zhao, R.; Chen, K.; Norouzi, M.; and Le, Q. V",
+      "title": "2018",
+      "venue": "Qanet: combining local convolution with global self-attention for reading comprehension In Proceedings of ICLR",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "o_{j} = w_v^ \\mathrm{ T } v_j  \\ , \\\n\tt=\\sum_{j=1}^{l_q} \\frac{e^{o_{j}}}{\\sum_{k=1}^{l_q} e^{o_{k}}} v_j \\nonumber \\\\\n    \\alpha, \\beta = \\mathrm{pointer\\_network}(U, t)\t\\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\mathcal{L}_{joint} = - \\log \\left( \\frac{(1 - \\delta)e^z + \\delta e^{\\alpha_a \\beta_b} }{e^z + \\sum_{i=1}^{l_p} \\sum_{j=1}^{l_p} e^{\\alpha_i \\beta_j}} \\right)\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 2,
+      "latex": "\\tilde{o}_{j} = \\tilde{w}_v^ \\mathrm{ T } v_j  \\ , \\\n\t\\tilde{t}=\\sum_{j=1}^{l_q} \\frac{e^{\\tilde{o}_{j}}}{\\sum_{k=1}^{l_q} e^{\\tilde{o}_{k}}} v_j \\nonumber \\\\\n    \\tilde{\\alpha}, \\tilde{\\beta} = \\mathrm{pointer\\_network}(U, \\tilde{t})\t\\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 3,
+      "latex": "\\mathcal{L}_{indep-\\uppercase\\expandafter{\\romannumeral1}} = - \\log \\left( \\frac{ e^{ \\tilde{\\alpha}_{\\tilde{a}} \\tilde{\\beta}_{\\tilde{b}} } }{\\sum_{i=1}^{l_p} \\sum_{j=1}^{l_p} e^{\\tilde{\\alpha}_i \\tilde{\\beta}_j}} \\right)\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 4,
+      "latex": "\\mathcal{L}_{indep-\\uppercase\\expandafter{\\romannumeral2}} = - (1 - \\delta) \\log \\sigma(z) - \\delta \\log(1 - \\sigma(z))\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 5,
+      "latex": "\\mathcal{L} = \\mathcal{L}_{joint} + \\gamma \\mathcal{L}_{indep-\\uppercase\\expandafter{\\romannumeral1}} + \\lambda \\mathcal{L}_{indep-\\uppercase\\expandafter{\\romannumeral2}}\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 6,
+      "latex": "h_0 = W_e[X] + W_p  \\nonumber \\\\\n    h_i = \\mathrm{transformer\\_block}(h_{i-1}), \\forall i \\in [1,n]\t\\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 7,
+      "latex": "p(y|X) = \\mathrm{softmax}(h_n^{l_m} W_y)\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 8,
+      "latex": "\\mathcal{L}(\\theta) = - \\sum_{(X,y)} \\log p(y|X)\t\\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 9,
+      "latex": "s_i=\\mathrm{BiLSTM}([\\mathrm{word}_i^s; \\mathrm{char}_i^s; \\mathrm{fea}_i^s]), \\forall i \\in [1,l_s] \\nonumber \\\\\n\tq_j=\\mathrm{BiLSTM}([\\mathrm{word}_j^q; \\mathrm{char}_j^q; \\mathrm{fea}_j^q]), \\forall j \\in [1,l_q] \\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 10,
+      "latex": "a_{ij} = s_i ^ \\mathsf{T} q_j, \\forall i \\in [1,l_s], \\forall j \\in [1,l_q] \\nonumber \\\\\n\tb_i = \\sum_{j=1}^{l_q} \\frac{e^{a_{ij}}}{\\sum_{k=1}^{l_q} e^{a_{ik}}} q_j \\ , \\\n\tc_j = \\sum_{i=1}^{l_s} \\frac{e^{a_{ij}}}{\\sum_{k=1}^{l_s} e^{a_{kj}}} s_i \\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 11,
+      "latex": "\\tilde{s}_i = F(s_i, b_i) \\ , \\\n\t\\tilde{q}_j = F(q_j, c_j) \\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 12,
+      "latex": "r = \\mathrm{gelu} \\left(W_r [x; y; x \\circ y; x - y] \\right) \\nonumber \\\\\ng = \\sigma \\left(W_g [x; y; x \\circ y; x - y] \\right) \\nonumber \\\\\no = g \\circ r  + (1 - g) \\circ x \\nonumber",
+      "environment": "gather",
+      "labels": []
+    },
+    {
+      "ordinal": 13,
+      "latex": "\\bar{s}_i=\\mathrm{BiLSTM}([\\tilde{s}_i;\\hat{s}_i])\t\\ , \\ \n\t\\bar{q}_j=\\mathrm{BiLSTM}([\\tilde{q}_j;\\hat{q}_j])   \\nonumber",
+      "environment": "eqnarray",
+      "labels": []
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 1036,
+      "numbers": 3,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 63.962982177734375,
+            "y0": 236.77597045898438,
+            "x1": 282.5368957519531,
+            "y1": 245.74237060546875
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 246.73898315429688,
+            "x1": 282.536865234375,
+            "y1": 255.70538330078125
+          },
+          {
+            "x0": 63.962982177734375,
+            "y0": 256.7009582519531,
+            "x1": 106.51750183105469,
+            "y1": 265.6673583984375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 4949,
+      "numbers": 10,
+      "citations": 11,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 53.99998474121094,
+            "y0": 448.5545959472656,
+            "x1": 292.5046081542969,
+            "y1": 458.5172119140625
+          },
+          {
+            "x0": 53.99998474121094,
+            "y0": 459.51361083984375,
+            "x1": 220.97312927246094,
+            "y1": 469.4762268066406
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Background",
+      "chars": 356,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 53.999969482421875,
+            "y0": 620.929931640625,
+            "x1": 292.5045471191406,
+            "y1": 630.8925170898438
+          },
+          {
+            "x0": 53.999969482421875,
+            "y0": 631.888916015625,
+            "x1": 292.5046691894531,
+            "y1": 641.8515014648438
+          },
+          {
+            "x0": 53.999969482421875,
+            "y0": 642.847900390625,
+            "x1": 65.9052734375,
+            "y1": 652.8104858398438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Task Description",
+      "chars": 483,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 101.46345520019531,
+            "x1": 558.004638671875,
+            "y1": 111.42605590820312
+          },
+          {
+            "x0": 319.5,
+            "y0": 112.42146301269531,
+            "x1": 558.0045166015625,
+            "y1": 122.38406372070312
+          },
+          {
+            "x0": 319.5,
+            "y0": 123.38044738769531,
+            "x1": 418.88690185546875,
+            "y1": 133.34304809570312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "No-Answer Reader",
+      "chars": 1295,
+      "numbers": 2,
+      "citations": 7,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5000305175781,
+            "y0": 239.23854064941406,
+            "x1": 558.0046997070312,
+            "y1": 249.20114135742188
+          },
+          {
+            "x0": 319.5000305175781,
+            "y0": 250.19752502441406,
+            "x1": 558.0045776367188,
+            "y1": 260.1601257324219
+          },
+          {
+            "x0": 319.5000305175781,
+            "y0": 261.156494140625,
+            "x1": 401.7910461425781,
+            "y1": 271.1191101074219
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Approach",
+      "chars": 897,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 628.6915283203125,
+            "x1": 558.0046997070312,
+            "y1": 638.6541137695312
+          },
+          {
+            "x0": 319.5,
+            "y0": 639.6505126953125,
+            "x1": 349.6667785644531,
+            "y1": 649.6130981445312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Reader with Auxiliary Losses",
+      "chars": 1006,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 366.8924255371094,
+            "x1": 292.5046081542969,
+            "y1": 376.85504150390625
+          },
+          {
+            "x0": 54.0,
+            "y0": 377.8514404296875,
+            "x1": 292.5046691894531,
+            "y1": 387.8140563964844
+          },
+          {
+            "x0": 54.0,
+            "y0": 388.8104248046875,
+            "x1": 231.29441833496094,
+            "y1": 398.7730407714844
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Independent Span Loss",
+      "chars": 910,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 164.15200805664062,
+            "y0": 567.582275390625,
+            "x1": 292.5002136230469,
+            "y1": 577.5448608398438
+          },
+          {
+            "x0": 54.00000762939453,
+            "y0": 578.541259765625,
+            "x1": 158.91615295410156,
+            "y1": 588.5038452148438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Independent No-Answer Loss",
+      "chars": 739,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 465.32501220703125,
+            "y0": 538.5094604492188,
+            "x1": 557.9971923828125,
+            "y1": 548.4720458984375
+          },
+          {
+            "x0": 319.5,
+            "y0": 549.4684448242188,
+            "x1": 558.0045776367188,
+            "y1": 559.4310302734375
+          },
+          {
+            "x0": 319.5,
+            "y0": 560.427490234375,
+            "x1": 558.0045776367188,
+            "y1": 570.3900756835938
+          },
+          {
+            "x0": 319.5,
+            "y0": 571.385498046875,
+            "x1": 385.7014465332031,
+            "y1": 581.3480834960938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Answer Verifier",
+      "chars": 566,
+      "numbers": 3,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 101.57649230957031,
+            "x1": 292.504638671875,
+            "y1": 111.53909301757812
+          },
+          {
+            "x0": 54.0,
+            "y0": 112.53547668457031,
+            "x1": 292.504638671875,
+            "y1": 122.49807739257812
+          },
+          {
+            "x0": 54.0,
+            "y0": 123.49446105957031,
+            "x1": 292.5046691894531,
+            "y1": 133.45706176757812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model- 1: Sequential Architecture",
+      "chars": 767,
+      "numbers": 1,
+      "citations": 3,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 257.0377502441406,
+            "y0": 238.71437072753906,
+            "x1": 292.5046081542969,
+            "y1": 248.67697143554688
+          },
+          {
+            "x0": 54.0,
+            "y0": 249.67335510253906,
+            "x1": 292.504638671875,
+            "y1": 259.6359558105469
+          },
+          {
+            "x0": 54.0,
+            "y0": 260.63232421875,
+            "x1": 144.37074279785156,
+            "y1": 270.5949401855469
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model- 2: Interactive Architecture",
+      "chars": 3048,
+      "numbers": 1,
+      "citations": 3,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 274.79107666015625,
+            "y0": 650.6083374023438,
+            "x1": 292.50457763671875,
+            "y1": 660.5709228515625
+          },
+          {
+            "x0": 53.99995422363281,
+            "y0": 661.5673828125,
+            "x1": 208.44015502929688,
+            "y1": 671.5299682617188
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model- 3: Hybrid Architecture",
+      "chars": 565,
+      "numbers": 3,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 140.37570190429688,
+            "y0": 193.45033264160156,
+            "x1": 292.5046081542969,
+            "y1": 203.41293334960938
+          },
+          {
+            "x0": 54.0,
+            "y0": 204.40931701660156,
+            "x1": 253.12245178222656,
+            "y1": 214.37191772460938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experimental Setup",
+      "chars": 0,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "experiments",
+      "title": "Dataset",
+      "chars": 496,
+      "numbers": 4,
+      "citations": 2,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 298.7702941894531,
+            "x1": 271.3639831542969,
+            "y1": 308.73291015625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Training and Inference",
+      "chars": 1442,
+      "numbers": 7,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 431.4302062988281,
+            "x1": 292.504638671875,
+            "y1": 441.392822265625
+          },
+          {
+            "x0": 54.0,
+            "y0": 442.38922119140625,
+            "x1": 292.50469970703125,
+            "y1": 452.3518371582031
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Implementation",
+      "chars": 1150,
+      "numbers": 26,
+      "citations": 5,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.4999694824219,
+            "y0": 298.00439453125,
+            "x1": 517.8952026367188,
+            "y1": 307.9670104980469
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Evaluation",
+      "chars": 645,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "experiments",
+      "title": "Main Results",
+      "chars": 503,
+      "numbers": 4,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.50006103515625,
+            "y0": 593.0551147460938,
+            "x1": 558.0045166015625,
+            "y1": 603.0177001953125
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 604.0131225585938,
+            "x1": 531.1055908203125,
+            "y1": 613.9757080078125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Ablation Study",
+      "chars": 3414,
+      "numbers": 24,
+      "citations": 2,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 380.26043701171875,
+            "x1": 292.50457763671875,
+            "y1": 390.2230529785156
+          },
+          {
+            "x0": 54.0,
+            "y0": 391.21942138671875,
+            "x1": 292.50457763671875,
+            "y1": 401.1820373535156
+          },
+          {
+            "x0": 54.0,
+            "y0": 402.17840576171875,
+            "x1": 164.68446350097656,
+            "y1": 412.1410217285156
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Error Analysis",
+      "chars": 4203,
+      "numbers": 10,
+      "citations": 0,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 63.96303176879883,
+            "y0": 383.45648193359375,
+            "x1": 292.5037841796875,
+            "y1": 393.4190979003906
+          },
+          {
+            "x0": 63.96302795410156,
+            "y0": 394.41546630859375,
+            "x1": 220.3546600341797,
+            "y1": 404.3780822753906
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related Work",
+      "chars": 2718,
+      "numbers": 3,
+      "citations": 26,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 529.9692993164062,
+            "x1": 472.65509033203125,
+            "y1": 539.931884765625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 644,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 53.99999237060547,
+            "y0": 584.8549194335938,
+            "x1": 292.504638671875,
+            "y1": 594.8175048828125
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 595.81396484375,
+            "x1": 292.5045471191406,
+            "y1": 605.7765502929688
+          },
+          {
+            "x0": 53.99999237060547,
+            "y0": 606.77294921875,
+            "x1": 102.72706604003906,
+            "y1": 616.7355346679688
+          }
+        ]
+      }
+    },
+    {
+      "kind": "other",
+      "title": "Acknowledgments",
+      "chars": 186,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 70.11494445800781,
+            "x1": 558.0045776367188,
+            "y1": 80.07754516601562
+          },
+          {
+            "x0": 319.5,
+            "y0": 81.07392883300781,
+            "x1": 485.5166931152344,
+            "y1": 91.03652954101562
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 2,
+      "extends": 2,
+      "contests": 0,
+      "compares": 1,
+      "background": 30,
+      "traversable": 1
+    },
+    "foundation": {
+      "key": "Pennington14",
+      "stance": "inherits",
+      "cue": "following",
+      "sentence": "This model consists of the following layers: Encoding: We embed words using the GloVe embedding [Pennington et al. 2014], and also embed characters of each word with trainable vectors.",
+      "section": "Model- 2: Interactive Architecture",
+      "sectionKind": "method",
+      "ordinal": 15,
+      "title": "2014",
+      "authors": "Pennington, J.; Socher, R.; and Manning, C. D",
+      "year": 2014,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 274.79107666015625,
+            "y0": 650.6083374023438,
+            "x1": 292.50457763671875,
+            "y1": 660.5709228515625
+          },
+          {
+            "x0": 53.99995422363281,
+            "y0": 661.5673828125,
+            "x1": 208.44015502929688,
+            "y1": 671.5299682617188
+          },
+          {
+            "x0": 53.99995422363281,
+            "y0": 672.5263671875,
+            "x1": 292.501220703125,
+            "y1": 682.4889526367188
+          },
+          {
+            "x0": 53.99995422363281,
+            "y0": 683.4853515625,
+            "x1": 71.71345520019531,
+            "y1": 693.4479370117188
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Bowman15",
+        "stance": "extends",
+        "cue": "Inspired by",
+        "sentence": "Inspired by recent advances in natural language inference (NLI) [Bowman et al. 2015], we investigate three different architectures for the answer verifying task.",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 4,
+        "title": "2015",
+        "authors": "Bowman, S. R.; Angeli, G.; Potts, C.; and Manning, C. D",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 184.2410125732422,
+              "y0": 407.445068359375,
+              "x1": 292.5045471191406,
+              "y1": 417.4076843261719
+            },
+            {
+              "x0": 53.99996566772461,
+              "y0": 418.404052734375,
+              "x1": 257.5956726074219,
+              "y1": 428.3666687011719
+            }
+          ]
+        }
+      },
+      {
+        "key": "Hendrycks16",
+        "stance": "compares",
+        "cue": "compared to",
+        "sentence": "Here we use a heuristic function o=F(x,y) proposed by Hu et al. Hu17, which demonstrates good performances compared to other options: where gelu is the Gaussian Error Linear Unit [Hendrycks et al. 2016], \u2218 is element-wise multiplication, and the bias term is omitted. Intra-Sentence Modeling: Next we apply an intra-sentence modeling layer to capture self correlations inside each sentence.",
+        "section": "Model- 2: Interactive Architecture",
+        "sectionKind": "method",
+        "ordinal": 17,
+        "title": "2016",
+        "authors": "Hendrycks, D., and Gimpel, K",
+        "year": 2016,
+        "arxivId": "1606.08415",
+        "inCorpus": true,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 396.5518493652344,
+              "y0": 532.529541015625,
+              "x1": 558.0033569335938,
+              "y1": 542.4921264648438
+            },
+            {
+              "x0": 319.49981689453125,
+              "y0": 543.488525390625,
+              "x1": 400.8643798828125,
+              "y1": 553.4511108398438
+            },
+            {
+              "x0": 319.49981689453125,
+              "y0": 554.8265380859375,
+              "x1": 558.000244140625,
+              "y1": 564.7891235351562
+            },
+            {
+              "x0": 319.49981689453125,
+              "y0": 565.7855224609375,
+              "x1": 558.00439453125,
+              "y1": 575.7481079101562
+            },
+            {
+              "x0": 319.49981689453125,
+              "y0": 576.7445068359375,
+              "x1": 343.0115661621094,
+              "y1": 586.7070922851562
+            }
+          ]
+        }
+      },
+      {
+        "key": "Hu17",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use the Reinforced Mnemonic Reader (RMR) [Hu et al.], one of the state-of-the-art reading comprehension models on the SQuAD 1.1 dataset, as our base reader.",
+        "section": "Implementation",
+        "sectionKind": "experiments",
+        "ordinal": 20,
+        "title": "2018a",
+        "authors": "Hu, M.; Peng, Y.; Huang, Z.; Qiu, X.; Wei, F.; and Zhou, M",
+        "year": null,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 319.4999694824219,
+              "y0": 308.96337890625,
+              "x1": 558.0045776367188,
+              "y1": 318.9259948730469
+            },
+            {
+              "x0": 319.4999694824219,
+              "y0": 319.92236328125,
+              "x1": 539.3746948242188,
+              "y1": 329.8849792480469
+            }
+          ]
+        }
+      },
+      {
+        "key": "Pennington14",
+        "stance": "inherits",
+        "cue": "following",
+        "sentence": "This model consists of the following layers: Encoding: We embed words using the GloVe embedding [Pennington et al. 2014], and also embed characters of each word with trainable vectors.",
+        "section": "Model- 2: Interactive Architecture",
+        "sectionKind": "method",
+        "ordinal": 15,
+        "title": "2014",
+        "authors": "Pennington, J.; Socher, R.; and Manning, C. D",
+        "year": 2014,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 274.79107666015625,
+              "y0": 650.6083374023438,
+              "x1": 292.50457763671875,
+              "y1": 660.5709228515625
+            },
+            {
+              "x0": 53.99995422363281,
+              "y0": 661.5673828125,
+              "x1": 208.44015502929688,
+              "y1": 671.5299682617188
+            },
+            {
+              "x0": 53.99995422363281,
+              "y0": 672.5263671875,
+              "x1": 292.501220703125,
+              "y1": 682.4889526367188
+            },
+            {
+              "x0": 53.99995422363281,
+              "y0": 683.4853515625,
+              "x1": 71.71345520019531,
+              "y1": 693.4479370117188
+            }
+          ]
+        }
+      },
+      {
+        "key": "Radford18",
+        "stance": "extends",
+        "cue": "we adapt",
+        "sentence": "Then we adapt the recently proposed Generative Pre-trained Transformer (OpenAI GPT) [Radford et al. 2018] to perform the task.",
+        "section": "Model- 1: Sequential Architecture",
+        "sectionKind": "method",
+        "ordinal": 12,
+        "title": "2018",
+        "authors": "Radford, A.; Narasimhan, K.; Salimans, T.; and Sutskever, I",
+        "year": 2018,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 257.0377502441406,
+              "y0": 238.71437072753906,
+              "x1": 292.5046081542969,
+              "y1": 248.67697143554688
+            },
+            {
+              "x0": 54.0,
+              "y0": 249.67335510253906,
+              "x1": 292.504638671875,
+              "y1": 259.6359558105469
+            },
+            {
+              "x0": 54.0,
+              "y0": 260.63232421875,
+              "x1": 144.37074279785156,
+              "y1": 270.5949401855469
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "Through this loss, we expect the model to produce a more confident prediction on no-answer score z without considering the shared-normalization operation.",
+      "anchorText": "Through this loss, we expect the model to produce a more confident prediction on no-answer score",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "we expect",
+      "section": "Independent No-Answer Loss",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 505.04241943359375,
+            "y0": 635.1604614257812,
+            "x1": 558.0037231445312,
+            "y1": 645.123046875
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 646.1184692382812,
+            "x1": 558.0047607421875,
+            "y1": 656.0810546875
+          },
+          {
+            "x0": 319.50006103515625,
+            "y0": 657.0774536132812,
+            "x1": 445.8556213378906,
+            "y1": 667.0400390625
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 1,
+    "cited": 0,
+    "shown": 0,
+    "bare": 1
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 34,
+    "rate": 0.85
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2018-08-17",
+    "authors": [
+      "Minghao Hu",
+      "Furu Wei",
+      "Yuxing Peng",
+      "Zhen Huang",
+      "Nan Yang",
+      "Dongsheng Li"
+    ]
+  }
+}

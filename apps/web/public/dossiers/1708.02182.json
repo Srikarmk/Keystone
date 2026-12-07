@@ -1,0 +1,3859 @@
+{
+  "id": "1708.02182",
+  "title": "Regularizing and Optimizing LSTM Language Models",
+  "keystone": {
+    "table": "Table 1",
+    "caption": "Single model perplexity on validation and test sets for the Penn Treebank language modeling task. Parameter numbers with are estimates based upon our understanding of the model and with reference to . Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+    "supported": 2,
+    "share": 0.5,
+    "summary": "2 of the paper's headline numbers trace to Table 1"
+  },
+  "codeUrl": "",
+  "coverage": {
+    "claims": 4,
+    "supported": 4,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 1.0
+  },
+  "claims": [
+    {
+      "value": "57.3",
+      "section": "abstract",
+      "sentence": "Using these and other regularization strategies, we achieve state-of-the-art word level perplexities on two data sets: 57.3 on Penn Treebank and 65.8 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Single model perplexity on validation and test sets for the Penn Treebank language modeling task. Parameter numbers with are estimates based upon our understanding of the model and with reference to . Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "row": "AWD-LSTM - 3-layer LSTM (tied)",
+      "column": "Test",
+      "cell": "57.3",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 164.28025817871094,
+            "y0": 374.87457275390625,
+            "x1": 269.7174987792969,
+            "y1": 384.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 386.87457275390625,
+            "x1": 269.8899230957031,
+            "y1": 396.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 398.7546691894531,
+            "x1": 269.5816955566406,
+            "y1": 408.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 410.7546691894531,
+            "x1": 239.49124145507812,
+            "y1": 420.7173156738281
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "65.8",
+      "section": "abstract",
+      "sentence": "Using these and other regularization strategies, we achieve state-of-the-art word level perplexities on two data sets: 57.3 on Penn Treebank and 65.8 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 2",
+      "caption": "Single model perplexity over WikiText-2. Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "row": "AWD-LSTM - 3-layer LSTM (tied)",
+      "column": "Test",
+      "cell": "65.8",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 164.28025817871094,
+            "y0": 374.87457275390625,
+            "x1": 269.7174987792969,
+            "y1": 384.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 386.87457275390625,
+            "x1": 269.8899230957031,
+            "y1": 396.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 398.7546691894531,
+            "x1": 269.5816955566406,
+            "y1": 408.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 410.7546691894531,
+            "x1": 239.49124145507812,
+            "y1": 420.7173156738281
+          }
+        ]
+      },
+      "evidenceAnchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "approximate",
+        "rects": [
+          {
+            "x0": 498.6002197265625,
+            "y0": 621.4030151367188,
+            "x1": 516.4217529296875,
+            "y1": 631.5306396484375
+          }
+        ]
+      }
+    },
+    {
+      "value": "52.8",
+      "section": "abstract",
+      "sentence": "In exploring the effectiveness of a neural cache in conjunction with our proposed model, we achieve an even lower state-of-the-art perplexity of 52.8 on Penn Treebank and 52.0 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 1",
+      "caption": "Single model perplexity on validation and test sets for the Penn Treebank language modeling task. Parameter numbers with are estimates based upon our understanding of the model and with reference to . Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "row": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+      "column": "Test",
+      "cell": "52.8",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 245.16075134277344,
+            "y0": 410.7546691894531,
+            "x1": 269.5983581542969,
+            "y1": 420.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 422.7546691894531,
+            "x1": 269.597900390625,
+            "y1": 432.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 434.634765625,
+            "x1": 269.5816955566406,
+            "y1": 444.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 446.634765625,
+            "x1": 269.58251953125,
+            "y1": 456.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 458.634765625,
+            "x1": 234.81118774414062,
+            "y1": 468.597412109375
+          }
+        ]
+      },
+      "evidenceAnchor": null
+    },
+    {
+      "value": "52.0",
+      "section": "abstract",
+      "sentence": "In exploring the effectiveness of a neural cache in conjunction with our proposed model, we achieve an even lower state-of-the-art perplexity of 52.8 on Penn Treebank and 52.0 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 2",
+      "caption": "Single model perplexity over WikiText-2. Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "row": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+      "column": "Test",
+      "cell": "52.0",
+      "evidenceLabel": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 245.16075134277344,
+            "y0": 410.7546691894531,
+            "x1": 269.5983581542969,
+            "y1": 420.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 422.7546691894531,
+            "x1": 269.597900390625,
+            "y1": 432.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 434.634765625,
+            "x1": 269.5816955566406,
+            "y1": 444.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 446.634765625,
+            "x1": 269.58251953125,
+            "y1": 456.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 458.634765625,
+            "x1": 234.81118774414062,
+            "y1": 468.597412109375
+          }
+        ]
+      },
+      "evidenceAnchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "approximate",
+        "rects": [
+          {
+            "x0": 498.6002197265625,
+            "y0": 638.4430541992188,
+            "x1": 516.4217529296875,
+            "y1": 648.5706787109375
+          }
+        ]
+      }
+    }
+  ],
+  "pdfUrl": "https://arxiv.org/pdf/1708.02182",
+  "numbers": [
+    {
+      "value": "57.3",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "Using these and other regularization strategies, we achieve state-of-the-art word level perplexities on two data sets: 57.3 on Penn Treebank and 65.8 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "AWD-LSTM - 3-layer LSTM (tied)",
+      "cell": "57.3",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 164.28025817871094,
+            "y0": 374.87457275390625,
+            "x1": 269.7174987792969,
+            "y1": 384.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 386.87457275390625,
+            "x1": 269.8899230957031,
+            "y1": 396.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 398.7546691894531,
+            "x1": 269.5816955566406,
+            "y1": 408.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 410.7546691894531,
+            "x1": 239.49124145507812,
+            "y1": 420.7173156738281
+          }
+        ]
+      }
+    },
+    {
+      "value": "65.8",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "Using these and other regularization strategies, we achieve state-of-the-art word level perplexities on two data sets: 57.3 on Penn Treebank and 65.8 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "AWD-LSTM - 3-layer LSTM (tied)",
+      "cell": "65.8",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 164.28025817871094,
+            "y0": 374.87457275390625,
+            "x1": 269.7174987792969,
+            "y1": 384.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 386.87457275390625,
+            "x1": 269.8899230957031,
+            "y1": 396.83721923828125
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 398.7546691894531,
+            "x1": 269.5816955566406,
+            "y1": 408.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 410.7546691894531,
+            "x1": 239.49124145507812,
+            "y1": 420.7173156738281
+          }
+        ]
+      }
+    },
+    {
+      "value": "52.8",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "In exploring the effectiveness of a neural cache in conjunction with our proposed model, we achieve an even lower state-of-the-art perplexity of 52.8 on Penn Treebank and 52.0 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+      "cell": "52.8",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 245.16075134277344,
+            "y0": 410.7546691894531,
+            "x1": 269.5983581542969,
+            "y1": 420.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 422.7546691894531,
+            "x1": 269.597900390625,
+            "y1": 432.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 434.634765625,
+            "x1": 269.5816955566406,
+            "y1": 444.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 446.634765625,
+            "x1": 269.58251953125,
+            "y1": 456.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 458.634765625,
+            "x1": 234.81118774414062,
+            "y1": 468.597412109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "52.0",
+      "kind": "result",
+      "section": "abstract",
+      "sentence": "In exploring the effectiveness of a neural cache in conjunction with our proposed model, we achieve an even lower state-of-the-art perplexity of 52.8 on Penn Treebank and 52.0 on WikiText-2.",
+      "status": "exact",
+      "table": "Table 2",
+      "row": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+      "cell": "52.0",
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 245.16075134277344,
+            "y0": 410.7546691894531,
+            "x1": 269.5983581542969,
+            "y1": 420.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 422.7546691894531,
+            "x1": 269.597900390625,
+            "y1": 432.7173156738281
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 434.634765625,
+            "x1": 269.5816955566406,
+            "y1": 444.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 446.634765625,
+            "x1": 269.58251953125,
+            "y1": 456.597412109375
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 458.634765625,
+            "x1": 234.81118774414062,
+            "y1": 468.597412109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "On both data sets we improve the state-of-the-art, with our vanilla LSTM model beating the state of the art by approximately 1 unit on PTB and 0.1 units on WT2.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 488.6395263671875,
+            "y0": 236.9945526123047,
+            "x1": 541.5431518554688,
+            "y1": 246.95718383789062
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 248.8746795654297,
+            "x1": 541.5370483398438,
+            "y1": 258.8373107910156
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 260.8746643066406,
+            "x1": 541.5703735351562,
+            "y1": 270.8373107910156
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 272.7547607421875,
+            "x1": 429.810791015625,
+            "y1": 282.7174072265625
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Single model perplexity on validation and test sets for the Penn Treebank language modeling task. Parameter numbers with are estimates based upon our understanding of the model and with reference to . Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "label": "table:PTBresults",
+      "numericCells": 49,
+      "supports": 2,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Parameters",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Validation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- KN-5",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2M",
+            "value": "2000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "141.2",
+            "value": "141.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- KN5 + cache",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2M",
+            "value": "2000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "125.7",
+            "value": "125.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- RNN",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6M",
+            "value": "6000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "124.7",
+            "value": "124.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- RNN-LDA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "7M",
+            "value": "7000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "113.7",
+            "value": "113.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- RNN-LDA + KN-5 + cache",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "9M",
+            "value": "9000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "92.0",
+            "value": "92.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM (medium)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20M",
+            "value": "20000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "86.2",
+            "value": "86.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "82.7",
+            "value": "82.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM (large)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66M",
+            "value": "66000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "82.2",
+            "value": "82.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "78.4",
+            "value": "78.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (medium)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20M",
+            "value": "20000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (medium, MC)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20M",
+            "value": "20000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (large)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66M",
+            "value": "66000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (large, MC)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66M",
+            "value": "66000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- CharCNN",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "19M",
+            "value": "19000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "78.9",
+            "value": "78.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Pointer Sentinel-LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "21M",
+            "value": "21000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.4",
+            "value": "72.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.9",
+            "value": "70.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "82.3",
+            "value": "82.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM + continuous cache pointer",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "72.1",
+            "value": "72.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (tied) + augmented loss",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75.7",
+            "value": "75.7",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "73.2",
+            "value": "73.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (tied) + augmented loss",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "51M",
+            "value": "51000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.5",
+            "value": "68.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Variational RHN (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "23M",
+            "value": "23000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67.9",
+            "value": "67.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.4",
+            "value": "65.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- NAS Cell (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "25M",
+            "value": "25000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "64.0",
+            "value": "64.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- NAS Cell (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "54M",
+            "value": "54000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "62.4",
+            "value": "62.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- 4-layer skip connection LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "60.9",
+            "value": "60.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "58.3",
+            "value": "58.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AWD-LSTM - 3-layer LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "60.0",
+            "value": "60.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "57.3",
+            "value": "57.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "53.9",
+            "value": "53.9",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "52.8",
+            "value": "52.8",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "Single model perplexity over WikiText-2. Models noting tied use weight tying on the embedding and softmax weights. Our model, AWD-LSTM, stands for ASGD Weight-Dropped LSTM.",
+      "label": "table:SelfWT2results",
+      "numericCells": 20,
+      "supports": 2,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Parameters",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Validation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (tied) ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "28M",
+            "value": "28000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "92.3",
+            "value": "92.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "87.7",
+            "value": "87.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- Variational LSTM (tied) ( ) + augmented loss",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "28M",
+            "value": "28000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "91.5",
+            "value": "91.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "87.0",
+            "value": "87.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "99.3",
+            "value": "99.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- LSTM + continuous cache pointer",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "68.9",
+            "value": "68.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- 1-layer LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "69.3",
+            "value": "69.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.9",
+            "value": "65.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "- 2-layer skip connection LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24M",
+            "value": "24000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "69.1",
+            "value": "69.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.9",
+            "value": "65.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AWD-LSTM - 3-layer LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "33M",
+            "value": "33000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "65.8",
+            "value": "65.8",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "33M",
+            "value": "33000000",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "53.8",
+            "value": "53.8",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "52.0",
+            "value": "52.0",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 86.4000015258789,
+            "y0": 662.4310913085938,
+            "x1": 541.4255981445312,
+            "y1": 671.3974609375
+          },
+          {
+            "x0": 55.439788818359375,
+            "y0": 673.3510131835938,
+            "x1": 286.8811950683594,
+            "y1": 682.3173828125
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 3",
+      "caption": "The sum total difference in loss (log perplexity) that a given word results in over all instances in the validation data set of WikiText-2 when the continuous cache pointer is introduced. The right column contains the words with the twenty best improvements (i.e., where the cache was advantageous), and the left column the twenty most deteriorated (i.e., where the cache was disadvantageous).",
+      "label": "tb:ptranalysis",
+      "numericCells": 81,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "[0.3ex] Word",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Count",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "loss",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Word",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Count",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "loss",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "[0.2ex] .",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "7632",
+            "value": "7632",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-696.45",
+            "value": "-696.45",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "<unk>",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "11540",
+            "value": "11540",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5047.34",
+            "value": "5047.34",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": ",",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "9857",
+            "value": "9857",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-687.49",
+            "value": "-687.49",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Meridian",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "161",
+            "value": "161",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1057.78",
+            "value": "1057.78",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "of",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5816",
+            "value": "5816",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-365.21",
+            "value": "-365.21",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Churchill",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "137",
+            "value": "137",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "849.43",
+            "value": "849.43",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "=",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2884",
+            "value": "2884",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-342.01",
+            "value": "-342.01",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67",
+            "value": "67",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "682.15",
+            "value": "682.15",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "to",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4048",
+            "value": "4048",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-283.10",
+            "value": "-283.10",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Blythe",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "97",
+            "value": "97",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "554.95",
+            "value": "554.95",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "in",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4178",
+            "value": "4178",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-222.94",
+            "value": "-222.94",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Sonic",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75",
+            "value": "75",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "543.85",
+            "value": "543.85",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "<eos>",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3690",
+            "value": "3690",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-216.42",
+            "value": "-216.42",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Richmond",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "101",
+            "value": "101",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "429.18",
+            "value": "429.18",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "and",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5251",
+            "value": "5251",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-215.38",
+            "value": "-215.38",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Starr",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74",
+            "value": "74",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "416.52",
+            "value": "416.52",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "the",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "12481",
+            "value": "12481",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-209.97",
+            "value": "-209.97",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Australian",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "234",
+            "value": "234",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "366.36",
+            "value": "366.36",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "a",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3381",
+            "value": "3381",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-149.78",
+            "value": "-149.78",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Pagan",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "54",
+            "value": "54",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "365.19",
+            "value": "365.19",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "\"",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2540",
+            "value": "2540",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-127.99",
+            "value": "-127.99",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Asahi",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "39",
+            "value": "39",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "316.24",
+            "value": "316.24",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "that",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1365",
+            "value": "1365",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-118.09",
+            "value": "-118.09",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Japanese",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "181",
+            "value": "181",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "295.97",
+            "value": "295.97",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "by",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1252",
+            "value": "1252",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-113.05",
+            "value": "-113.05",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Hu",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "43",
+            "value": "43",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "285.58",
+            "value": "285.58",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "was",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2279",
+            "value": "2279",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-107.95",
+            "value": "-107.95",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Hedgehog",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "29",
+            "value": "29",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "266.48",
+            "value": "266.48",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": ")",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1101",
+            "value": "1101",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-94.74",
+            "value": "-94.74",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Burma",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "35",
+            "value": "35",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "263.65",
+            "value": "263.65",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "with",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1176",
+            "value": "1176",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-93.01",
+            "value": "-93.01",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "29",
+            "value": "29",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "92",
+            "value": "92",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "260.88",
+            "value": "260.88",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "for",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1215",
+            "value": "1215",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-87.68",
+            "value": "-87.68",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Mississippi",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72",
+            "value": "72",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "241.59",
+            "value": "241.59",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "on",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1485",
+            "value": "1485",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-81.55",
+            "value": "-81.55",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "German",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "108",
+            "value": "108",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "241.23",
+            "value": "241.23",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "as",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1338",
+            "value": "1338",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-77.05",
+            "value": "-77.05",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "mill",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67",
+            "value": "67",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "237.76",
+            "value": "237.76",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "at",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "879",
+            "value": "879",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "-59.86",
+            "value": "-59.86",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Cooke",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "33",
+            "value": "33",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "231.11",
+            "value": "231.11",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "[0.3ex]",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 341.3999938964844,
+            "y0": 304.7110900878906,
+            "x1": 541.460693359375,
+            "y1": 313.6774597167969
+          },
+          {
+            "x0": 307.4397888183594,
+            "y0": 315.6309814453125,
+            "x1": 541.412353515625,
+            "y1": 324.59735107421875
+          },
+          {
+            "x0": 307.4398193359375,
+            "y0": 326.6711730957031,
+            "x1": 541.2814331054688,
+            "y1": 335.6375427246094
+          },
+          {
+            "x0": 307.4398193359375,
+            "y0": 337.591064453125,
+            "x1": 541.42578125,
+            "y1": 346.55743408203125
+          },
+          {
+            "x0": 307.4398193359375,
+            "y0": 348.5109558105469,
+            "x1": 541.41259765625,
+            "y1": 357.4773254394531
+          },
+          {
+            "x0": 307.4398193359375,
+            "y0": 359.5507507324219,
+            "x1": 541.44775390625,
+            "y1": 368.5171203613281
+          },
+          {
+            "x0": 307.4398193359375,
+            "y0": 370.4710388183594,
+            "x1": 371.3614196777344,
+            "y1": 379.4374084472656
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 4",
+      "caption": "Model ablations for our best LSTM models reporting results over the validation and test set on Penn Treebank and WikiText-2. Ablations are split into optimization and regularization variants, sorted according to the achieved validation perplexity on WikiText-2.",
+      "label": "table:ablation-ptb",
+      "numericCells": 36,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "PTB",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "WT2",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Validation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Validation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "AWD-LSTM (tied)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "60.0",
+            "value": "60.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "57.3",
+            "value": "57.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.8",
+            "value": "65.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "-- fine-tuning",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "60.7",
+            "value": "60.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "58.8",
+            "value": "58.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "69.1",
+            "value": "69.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "66.0",
+            "value": "66.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "-- NT-ASGD",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "66.3",
+            "value": "66.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "63.7",
+            "value": "63.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.3",
+            "value": "73.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "69.7",
+            "value": "69.7",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "-- variable sequence lengths",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "61.3",
+            "value": "61.3",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "58.9",
+            "value": "58.9",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "69.3",
+            "value": "69.3",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "66.2",
+            "value": "66.2",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "-- embedding dropout",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "65.1",
+            "value": "65.1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "62.7",
+            "value": "62.7",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "68.1",
+            "value": "68.1",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "-- weight decay",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "63.7",
+            "value": "63.7",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "61.0",
+            "value": "61.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "71.9",
+            "value": "71.9",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "68.7",
+            "value": "68.7",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "-- AR/TAR",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "62.7",
+            "value": "62.7",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "60.3",
+            "value": "60.3",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "73.2",
+            "value": "73.2",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "70.1",
+            "value": "70.1",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "-- full sized embedding",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "68.0",
+            "value": "68.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "65.6",
+            "value": "65.6",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "73.7",
+            "value": "73.7",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "70.7",
+            "value": "70.7",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "-- weight-dropping",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "68.9",
+            "value": "68.9",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "78.4",
+            "value": "78.4",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "74.9",
+            "value": "74.9",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 88.4397964477539,
+            "y0": 229.9510955810547,
+            "x1": 541.5213623046875,
+            "y1": 238.91748046875
+          },
+          {
+            "x0": 55.4407958984375,
+            "y0": 240.8713836669922,
+            "x1": 535.4022216796875,
+            "y1": 249.8377685546875
+          }
+        ]
+      }
+    }
+  ],
+  "macros": {
+    "\\theHalgorithm": "\\arabic{algorithm}",
+    "\\ltwo": "$L_2$\\xspace"
+  },
+  "references": [
+    {
+      "key": "Arjovsky2016",
+      "raw": "Arjovsky, M., Shah, A., and Bengio, Y. Unitary evolution recurrent neural networks. In International Conference on Machine Learning, pp.\\ 1120--1128, 2016",
+      "authors": "Arjovsky, M., Shah, A., and Bengio, Y",
+      "title": "Unitary evolution recurrent neural networks",
+      "venue": "In International Conference on Machine Learning, pp.\\ 1120--1128, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Ba2016LayerN",
+      "raw": "Ba, J., Kiros, J., and Hinton, G. E. Layer normalization. CoRR, abs/1607.06450, 2016",
+      "authors": "Ba, J., Kiros, J., and Hinton, G. E",
+      "title": "Layer normalization",
+      "venue": "CoRR, abs/1607.06450, 2016",
+      "year": 2016,
+      "arxivId": "1607.06450",
+      "doi": null
+    },
+    {
+      "key": "Balduzzi2016",
+      "raw": "Balduzzi, D. and Ghifary, M. Strongly-typed recurrent neural networks. arXiv preprint arXiv:1602.02218, 2016",
+      "authors": "Balduzzi, D. and Ghifary, M",
+      "title": "Strongly-typed recurrent neural networks",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1602.02218",
+      "doi": null
+    },
+    {
+      "key": "bottou2016optimization",
+      "raw": "Bottou, L., Curtis, F. E., and Nocedal, J. Optimization methods for large-scale machine learning. arXiv preprint arXiv:1606.04838, 2016",
+      "authors": "Bottou, L., Curtis, F. E., and Nocedal, J",
+      "title": "Optimization methods for large-scale machine learning",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1606.04838",
+      "doi": null
+    },
+    {
+      "key": "Bradbury2016",
+      "raw": "Bradbury, J., Merity, S., Xiong, C., and Socher, R. Quasi-Recurrent Neural Networks. arXiv preprint arXiv:1611.01576, 2016",
+      "authors": "Bradbury, J., Merity, S., Xiong, C., and Socher, R",
+      "title": "Quasi-Recurrent Neural Networks",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1611.01576",
+      "doi": null
+    },
+    {
+      "key": "Cooijmans2016RecurrentBN",
+      "raw": "Cooijmans, T., Ballas, N., Laurent, C., and Courville, A. C. Recurrent batch normalization. CoRR, abs/1603.09025, 2016",
+      "authors": "Cooijmans, T., Ballas, N., Laurent, C., and Courville, A. C",
+      "title": "Recurrent batch normalization",
+      "venue": "CoRR, abs/1603.09025, 2016",
+      "year": 2016,
+      "arxivId": "1603.09025",
+      "doi": null
+    },
+    {
+      "key": "duchi2011adaptive",
+      "raw": "Duchi, J., Hazan, E., and Singer, Y. Adaptive subgradient methods for online learning and stochastic optimization. Journal of Machine Learning Research, 12 0 (Jul): 0 2121--2159, 2011",
+      "authors": "Duchi, J., Hazan, E., and Singer, Y",
+      "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+      "venue": "Journal of Machine Learning Research, 12 0 (Jul): 0 2121--2159, 2011",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Foldiak1991",
+      "raw": "F\\\"oldi\\'ak, P. Learning invariance from transformation sequences. Neural Computation, 3 0 (2): 0 194--200, 1991",
+      "authors": "F\\\"oldi\\'ak, P",
+      "title": "Learning invariance from transformation sequences",
+      "venue": "Neural Computation, 3 0 (2): 0 194--200, 1991",
+      "year": 1991,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Gal2016ATG",
+      "raw": "Gal, Y. and Ghahramani, Z. A theoretically grounded application of dropout in recurrent neural networks. In NIPS, 2016",
+      "authors": "Gal, Y. and Ghahramani, Z",
+      "title": "A theoretically grounded application of dropout in recurrent neural networks",
+      "venue": "In NIPS, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Goyal2017",
+      "raw": "Goyal, P., Doll\\'ar, P., Girshick, R., Noordhuis, P., Wesolowski, L., Kyrola, A., Tulloch, A., Jia, Y., and He, K. Accurate, large minibatch sgd: Training imagenet in 1 hour. arXiv preprint arXiv:1706.02677, 2017",
+      "authors": "Goyal, P., Doll\\'ar, P., Girshick, R., Noordhuis, P., Wesolowski, L., Kyrola, A., Tulloch, A., Jia, Y., and He, K",
+      "title": "Accurate, large minibatch sgd: Training imagenet in 1 hour",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1706.02677",
+      "doi": null
+    },
+    {
+      "key": "Grave2016",
+      "raw": "Grave, E., Joulin, A., and Usunier, N. Improving neural language models with a continuous cache. arXiv preprint arXiv:1612.04426, 2016",
+      "authors": "Grave, E., Joulin, A., and Usunier, N",
+      "title": "Improving neural language models with a continuous cache",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1612.04426",
+      "doi": null
+    },
+    {
+      "key": "hardt2015train",
+      "raw": "Hardt, M., Recht, B., and Singer, Y. Train faster, generalize better: Stability of stochastic gradient descent. arXiv preprint arXiv:1509.01240, 2015",
+      "authors": "Hardt, M., Recht, B., and Singer, Y",
+      "title": "Train faster, generalize better: Stability of stochastic gradient descent",
+      "venue": "arXiv preprint 2015",
+      "year": 2015,
+      "arxivId": "1509.01240",
+      "doi": null
+    },
+    {
+      "key": "Hinton1989",
+      "raw": "Hinton, G. E. Connectionist learning procedures. Artificial intelligence, 40 0 (1-3): 0 185--234, 1989",
+      "authors": "Hinton, G. E",
+      "title": "Connectionist learning procedures",
+      "venue": "Artificial intelligence, 40 0 (1-3): 0 185--234, 1989",
+      "year": 1989,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Inan2016",
+      "raw": "Inan, H., Khosravi, K., and Socher, R. Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling. arXiv preprint arXiv:1611.01462, 2016",
+      "authors": "Inan, H., Khosravi, K., and Socher, R",
+      "title": "Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1611.01462",
+      "doi": null
+    },
+    {
+      "key": "Ioffe2015BatchNA",
+      "raw": "Ioffe, S. and Szegedy, C. Batch normalization: Accelerating deep network training by reducing internal covariate shift. In ICML, 2015",
+      "authors": "Ioffe, S. and Szegedy, C",
+      "title": "Batch normalization: Accelerating deep network training by reducing internal covariate shift",
+      "venue": "In ICML, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Jing2016",
+      "raw": "Jing, L., Shen, Y., Dub cek, T., Peurifoy, J., Skirlo, S., Tegmark, M., and Solja ci\\'c, M. Tunable Efficient Unitary Neural Networks (EUNN) and their application to RNN. arXiv preprint arXiv:1612.05231, 2016",
+      "authors": "Jing, L., Shen, Y., Dub cek, T., Peurifoy, J., Skirlo, S., Tegmark, M., and Solja ci\\'c, M",
+      "title": "Tunable Efficient Unitary Neural Networks (EUNN) and their application to RNN",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1612.05231",
+      "doi": null
+    },
+    {
+      "key": "Jonschkowski2015LearningSR",
+      "raw": "Jonschkowski, R. and Brock, O. Learning state representations with robotic priors. Auton. Robots, 39: 0 407--428, 2015",
+      "authors": "Jonschkowski, R. and Brock, O",
+      "title": "Learning state representations with robotic priors",
+      "venue": "Auton. Robots, 39: 0 407--428, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "keskar2015nonmonotone",
+      "raw": "Keskar, N. and Saon, G. A nonmonotone learning rate strategy for sgd training of deep neural networks. In Acoustics, Speech and Signal Processing (ICASSP), 2015 IEEE International Conference on, pp.\\ 4974--4978. IEEE, 2015",
+      "authors": "Keskar, N. and Saon, G",
+      "title": "A nonmonotone learning rate strategy for sgd training of deep neural networks",
+      "venue": "In Acoustics, Speech and Signal Processing (ICASSP), 2015 IEEE International Conference on, pp.\\ 4974--4978. IEEE, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Kim2016",
+      "raw": "Kim, Y., Jernite, Y., Sontag, D., and Rush, A. M. Character-aware neural language models. In Thirtieth AAAI Conference on Artificial Intelligence, 2016",
+      "authors": "Kim, Y., Jernite, Y., Sontag, D., and Rush, A. M",
+      "title": "Character-aware neural language models",
+      "venue": "In Thirtieth AAAI Conference on Artificial Intelligence, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kingma2014adam",
+      "raw": "Kingma, D. and Ba, J. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980, 2014",
+      "authors": "Kingma, D. and Ba, J",
+      "title": "Adam: A method for stochastic optimization",
+      "venue": "arXiv preprint 2014",
+      "year": 2014,
+      "arxivId": "1412.6980",
+      "doi": null
+    },
+    {
+      "key": "Koehn2007MosesOS",
+      "raw": "Koehn, P., Hoang, H., Birch, A., Callison-Burch, C., Federico, M., Bertoldi, N., Cowan, B., Shen, W., Moran, C., Zens, R., Dyer, C., Bojar, O., Constantin, A., and Herbst, E. Moses: Open source toolkit for statistical machine translation. In ACL, 2007",
+      "authors": "Koehn, P., Hoang, H., Birch, A., Callison-Burch, C., Federico, M., Bertoldi, N., Cowan, B., Shen, W., Moran, C., Zens, R., Dyer, C., Bojar, O., Constantin, A., and Herbst, E",
+      "title": "Moses: Open source toolkit for statistical machine translation",
+      "venue": "In ACL, 2007",
+      "year": 2007,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Krueger2016",
+      "raw": "Krueger, D., Maharaj, T., Kram\\'ar, J., Pezeshki, M., Ballas, N., Ke, N., Goyal, A., Bengio, Y., Larochelle, H., Courville, A., et al. Zoneout: Regularizing RNNss by randomly preserving hidden activations. arXiv preprint arXiv:1606.01305, 2016",
+      "authors": "Krueger, D., Maharaj, T., Kram\\'ar, J., Pezeshki, M., Ballas, N., Ke, N., Goyal, A., Bengio, Y., Larochelle, H., Courville, A., et al",
+      "title": "Zoneout: Regularizing RNNss by randomly preserving hidden activations",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1606.01305",
+      "doi": null
+    },
+    {
+      "key": "Luciw2012",
+      "raw": "Luciw, M. and Schmidhuber, J. Low complexity proto-value function learning from sensory observations with incremental slow feature analysis. Artificial Neural Networks and Machine Learning--ICANN 2012, pp.\\ 279--287, 2012",
+      "authors": "Luciw, M. and Schmidhuber, J",
+      "title": "Low complexity proto-value function learning from sensory observations with incremental slow feature analysis",
+      "venue": "Artificial Neural Networks and Machine Learning--ICANN 2012, pp.\\ 279--287, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mandt2017stochastic",
+      "raw": "Mandt, S., Hoffman, M. D., and Blei, D. M. Stochastic gradient descent as approximate bayesian inference. arXiv preprint arXiv:1704.04289, 2017",
+      "authors": "Mandt, S., Hoffman, M. D., and Blei, D. M",
+      "title": "Stochastic gradient descent as approximate bayesian inference",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1704.04289",
+      "doi": null
+    },
+    {
+      "key": "Melis2017",
+      "raw": "Melis, G., Dyer, C., and Blunsom, P. On the State of the Art of Evaluation in Neural Language Models. arXiv preprint arXiv:1707.05589, 2017",
+      "authors": "Melis, G., Dyer, C., and Blunsom, P",
+      "title": "On the State of the Art of Evaluation in Neural Language Models",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1707.05589",
+      "doi": null
+    },
+    {
+      "key": "Merity2016",
+      "raw": "Merity, S., Xiong, C., Bradbury, J., and Socher, R. Pointer Sentinel Mixture Models. arXiv preprint arXiv:1609.07843, 2016",
+      "authors": "Merity, S., Xiong, C., Bradbury, J., and Socher, R",
+      "title": "Pointer Sentinel Mixture Models",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1609.07843",
+      "doi": null
+    },
+    {
+      "key": "smerity-revisiting",
+      "raw": "Merity, S., McCann, B., and Socher, R. Revisiting activation regularization for language rnns. arXiv preprint arXiv:1708.01009, 2017",
+      "authors": "Merity, S., McCann, B., and Socher, R",
+      "title": "Revisiting activation regularization for language rnns",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1708.01009",
+      "doi": null
+    },
+    {
+      "key": "Mikolov2012",
+      "raw": "Mikolov, T. and Zweig, G. Context dependent recurrent neural network language model. SLT, 12: 0 234--239, 2012",
+      "authors": "Mikolov, T. and Zweig, G",
+      "title": "Context dependent recurrent neural network language model",
+      "venue": "SLT, 12: 0 234--239, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mikolov2010",
+      "raw": "Mikolov, T., Karafi\\'at, M., Burget, L., Cernock\\'y, J., and Khudanpur, S. Recurrent neural network based language model. In INTERSPEECH, 2010",
+      "authors": "Mikolov, T., Karafi\\'at, M., Burget, L., Cernock\\'y, J., and Khudanpur, S",
+      "title": "Recurrent neural network based language model",
+      "venue": "In INTERSPEECH, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "panageas2016gradient",
+      "raw": "Panageas, I. and Piliouras, G. Gradient descent converges to minimizers: The case of non-isolated critical points. CoRR, abs/1605.00405, 2016",
+      "authors": "Panageas, I. and Piliouras, G",
+      "title": "Gradient descent converges to minimizers: The case of non-isolated critical points",
+      "venue": "CoRR, abs/1605.00405, 2016",
+      "year": 2016,
+      "arxivId": "1605.00405",
+      "doi": null
+    },
+    {
+      "key": "polyak1992acceleration",
+      "raw": "Polyak, B. and Juditsky, A. Acceleration of stochastic approximation by averaging. SIAM Journal on Control and Optimization, 30 0 (4): 0 838--855, 1992",
+      "authors": "Polyak, B. and Juditsky, A",
+      "title": "Acceleration of stochastic approximation by averaging",
+      "venue": "SIAM Journal on Control and Optimization, 30 0 (4): 0 838--855, 1992",
+      "year": 1992,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Press2016",
+      "raw": "Press, O. and Wolf, L. Using the output embedding to improve language models. arXiv preprint arXiv:1608.05859, 2016",
+      "authors": "Press, O. and Wolf, L",
+      "title": "Using the output embedding to improve language models",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1608.05859",
+      "doi": null
+    },
+    {
+      "key": "Semeniuta2016RecurrentDW",
+      "raw": "Semeniuta, S., Severyn, A., and Barth, E. Recurrent dropout without memory loss. In COLING, 2016",
+      "authors": "Semeniuta, S., Severyn, A., and Barth, E",
+      "title": "Recurrent dropout without memory loss",
+      "venue": "In COLING, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Seo2016",
+      "raw": "Seo, M., Min, S., Farhadi, A., and Hajishirzi, H. Query-Reduction Networks for Question Answering. arXiv preprint arXiv:1606.04582, 2016",
+      "authors": "Seo, M., Min, S., Farhadi, A., and Hajishirzi, H",
+      "title": "Query-Reduction Networks for Question Answering",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1606.04582",
+      "doi": null
+    },
+    {
+      "key": "Srivastava2014DropoutAS",
+      "raw": "Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., and Salakhutdinov, R. Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Research, 15: 0 1929--1958, 2014",
+      "authors": "Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., and Salakhutdinov, R",
+      "title": "Dropout: a simple way to prevent neural networks from overfitting",
+      "venue": "Journal of Machine Learning Research, 15: 0 1929--1958, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "sutskever2013importance",
+      "raw": "Sutskever, I., Martens, J., Dahl, G., and Hinton, G. On the importance of initialization and momentum in deep learning. In International conference on machine learning, pp.\\ 1139--1147, 2013",
+      "authors": "Sutskever, I., Martens, J., Dahl, G., and Hinton, G",
+      "title": "On the importance of initialization and momentum in deep learning",
+      "venue": "In International conference on machine learning, pp.\\ 1139--1147, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Tallec2017",
+      "raw": "Tallec, C. and Ollivier, Y. Unbiasing truncated backpropagation through time. arXiv preprint arXiv:1705.08209, 2017",
+      "authors": "Tallec, C. and Ollivier, Y",
+      "title": "Unbiasing truncated backpropagation through time",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1705.08209",
+      "doi": null
+    },
+    {
+      "key": "tieleman2012lecture",
+      "raw": "Tieleman, T. and Hinton, G. Lecture 6.5-rmsprop: Divide the gradient by a running average of its recent magnitude. COURSERA: Neural networks for machine learning, 4 0 (2): 0 26--31, 2012",
+      "authors": "Tieleman, T. and Hinton, G",
+      "title": "Lecture 6.5-rmsprop: Divide the gradient by a running average of its recent magnitude",
+      "venue": "COURSERA: Neural networks for machine learning, 4 0 (2): 0 26--31, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "dropconnect",
+      "raw": "Wan, L., Zeiler, M., Zhang, S., LeCun, Y, and Fergus, R. Regularization of neural networks using dropconnect. In Proceedings of the 30th international conference on machine learning (ICML-13), pp.\\ 1058--1066, 2013",
+      "authors": "Wan, L., Zeiler, M., Zhang, S., LeCun, Y, and Fergus, R",
+      "title": "Regularization of neural networks using dropconnect",
+      "venue": "In Proceedings of the 30th international conference on machine learning (ICML-13), pp.\\ 1058--1066, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wilson2017marginal",
+      "raw": "Wilson, A. C, Roelofs, R., Stern, M., Srebro, N., and Recht, B. The marginal value of adaptive gradient methods in machine learning. arXiv preprint arXiv:1705.08292, 2017",
+      "authors": "Wilson, A. C, Roelofs, R., Stern, M., Srebro, N., and Recht, B",
+      "title": "The marginal value of adaptive gradient methods in machine learning",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1705.08292",
+      "doi": null
+    },
+    {
+      "key": "Wisdom2016",
+      "raw": "Wisdom, S., Powers, T., Hershey, J., Le Roux, J., and Atlas, L. Full-capacity unitary recurrent neural networks. In Advances in Neural Information Processing Systems, pp.\\ 4880--4888, 2016",
+      "authors": "Wisdom, S., Powers, T., Hershey, J., Le Roux, J., and Atlas, L",
+      "title": "Full-capacity unitary recurrent neural networks",
+      "venue": "In Advances in Neural Information Processing Systems, pp.\\ 4880--4888, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Zaremba2014",
+      "raw": "Zaremba, W., Sutskever, I., and Vinyals, O. Recurrent neural network regularization. arXiv preprint arXiv:1409.2329, 2014",
+      "authors": "Zaremba, W., Sutskever, I., and Vinyals, O",
+      "title": "Recurrent neural network regularization",
+      "venue": "arXiv preprint 2014",
+      "year": 2014,
+      "arxivId": "1409.2329",
+      "doi": null
+    },
+    {
+      "key": "Zilly2016",
+      "raw": "Zilly, J. G., Srivastava, R. K., Koutn\\' k, J., and Schmidhuber, J. Recurrent highway networks. arXiv preprint arXiv:1607.03474, 2016",
+      "authors": "Zilly, J. G., Srivastava, R. K., Koutn\\' k, J., and Schmidhuber, J",
+      "title": "Recurrent highway networks",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1607.03474",
+      "doi": null
+    },
+    {
+      "key": "Zoph2016",
+      "raw": "Zoph, B. and Le, Q. V. Neural architecture search with reinforcement learning. arXiv preprint arXiv:1611.01578, 2016",
+      "authors": "Zoph, B. and Le, Q. V",
+      "title": "Neural architecture search with reinforcement learning",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1611.01578",
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "i_t &= \\sigma(W^i x_t + U^i h_{t-1}) \\\\\nf_t &= \\sigma(W^f x_t + U^f h_{t-1}) \\\\\no_t &= \\sigma(W^o x_t + U^o h_{t-1}) \\\\\n\\tilde{c}_t &= \\text{tanh}(W^c x_t + U^c h_{t-1}) \\\\\nc_t &= i_t \\odot \\tilde{c}_t + f_t \\odot + \\tilde{c}_{t-1} \\\\\nh_t &= o_t \\odot \\text{tanh}(c_t)",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\min_w \\quad \\frac{1}{N} \\sum_{i=1}^N f_i(w),",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 2,
+      "latex": "w_{k+1} = w_k - \\gamma_k \\hat{\\nabla} f(w_k),",
+      "environment": "align",
+      "labels": [
+        "eq:sgd"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 1067,
+      "numbers": 4,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 75.36029052734375,
+            "y0": 195.5947723388672,
+            "x1": 269.58203125,
+            "y1": 205.55740356445312
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 207.47447204589844,
+            "x1": 269.5558776855469,
+            "y1": 217.43710327148438
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 219.47447204589844,
+            "x1": 269.743408203125,
+            "y1": 229.43710327148438
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 231.47447204589844,
+            "x1": 269.731201171875,
+            "y1": 241.43710327148438
+          },
+          {
+            "x0": 75.36029052734375,
+            "y0": 243.35459899902344,
+            "x1": 256.1710510253906,
+            "y1": 253.31723022460938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 4252,
+      "numbers": 0,
+      "citations": 20,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.43999099731445,
+            "y0": 515.1547241210938,
+            "x1": 289.54339599609375,
+            "y1": 525.1173706054688
+          },
+          {
+            "x0": 55.44000244140625,
+            "y0": 527.1547241210938,
+            "x1": 260.1305236816406,
+            "y1": 537.1173706054688
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Weight-dropped LSTM",
+      "chars": 2170,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.44007873535156,
+            "y0": 458.1544189453125,
+            "x1": 277.4109802246094,
+            "y1": 468.1170654296875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Optimization",
+      "chars": 4015,
+      "numbers": 0,
+      "citations": 11,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.44091796875,
+            "y0": 458.1548156738281,
+            "x1": 541.5022583007812,
+            "y1": 468.1174621582031
+          },
+          {
+            "x0": 307.44091796875,
+            "y0": 470.034912109375,
+            "x1": 541.5186157226562,
+            "y1": 479.99755859375
+          },
+          {
+            "x0": 307.44091796875,
+            "y0": 482.034912109375,
+            "x1": 541.7592163085938,
+            "y1": 491.99755859375
+          },
+          {
+            "x0": 307.44091796875,
+            "y0": 494.034912109375,
+            "x1": 365.13153076171875,
+            "y1": 503.99755859375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Extended regularization techniques",
+      "chars": 216,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.43988037109375,
+            "y0": 422.2745361328125,
+            "x1": 541.517822265625,
+            "y1": 432.2371826171875
+          },
+          {
+            "x0": 307.43988037109375,
+            "y0": 434.1546325683594,
+            "x1": 541.5172119140625,
+            "y1": 444.1172790527344
+          },
+          {
+            "x0": 307.43988037109375,
+            "y0": 446.1546325683594,
+            "x1": 541.6217041015625,
+            "y1": 456.1172790527344
+          },
+          {
+            "x0": 307.43988037109375,
+            "y0": 458.1546325683594,
+            "x1": 486.8103332519531,
+            "y1": 468.1172790527344
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Variable length backpropagation sequences",
+      "chars": 2089,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.43988037109375,
+            "y0": 501.95465087890625,
+            "x1": 541.5432739257812,
+            "y1": 511.91729736328125
+          },
+          {
+            "x0": 307.43988037109375,
+            "y0": 513.8347778320312,
+            "x1": 541.501708984375,
+            "y1": 523.7974243164062
+          },
+          {
+            "x0": 307.43988037109375,
+            "y0": 525.8347778320312,
+            "x1": 328.2904968261719,
+            "y1": 535.7974243164062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Variational dropout",
+      "chars": 1003,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.43989944458008,
+            "y0": 382.1949462890625,
+            "x1": 289.5014953613281,
+            "y1": 392.1575927734375
+          },
+          {
+            "x0": 55.43989944458008,
+            "y0": 394.1949462890625,
+            "x1": 264.810302734375,
+            "y1": 404.1575927734375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Embedding dropout",
+      "chars": 600,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 179.0399932861328,
+            "y0": 647.154541015625,
+            "x1": 289.6380920410156,
+            "y1": 657.1171875
+          },
+          {
+            "x0": 55.44000244140625,
+            "y0": 659.154541015625,
+            "x1": 109.77059936523438,
+            "y1": 669.1171875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Weight tying",
+      "chars": 353,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 516.599853515625,
+            "y0": 173.03453063964844,
+            "x1": 541.5953979492188,
+            "y1": 182.99716186523438
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 184.91465759277344,
+            "x1": 541.51806640625,
+            "y1": 194.87728881835938
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 196.91465759277344,
+            "x1": 541.65087890625,
+            "y1": 206.87728881835938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Independent embedding size and hidden size",
+      "chars": 649,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.44000244140625,
+            "y0": 300.474365234375,
+            "x1": 541.5176391601562,
+            "y1": 310.43701171875
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 312.474365234375,
+            "x1": 541.5530395507812,
+            "y1": 322.43701171875
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 324.3544616699219,
+            "x1": 541.6378173828125,
+            "y1": 334.3171081542969
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 336.3544616699219,
+            "x1": 360.9306335449219,
+            "y1": 346.3171081542969
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Activation Regularization (AR) and Temporal Activation Regularization (TAR)",
+      "chars": 944,
+      "numbers": 0,
+      "citations": 6,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.44000244140625,
+            "y0": 487.79437255859375,
+            "x1": 541.5181274414062,
+            "y1": 497.75701904296875
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 499.6744689941406,
+            "x1": 541.663818359375,
+            "y1": 509.6371154785156
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 511.6744689941406,
+            "x1": 351.4505615234375,
+            "y1": 521.6371459960938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiment Details",
+      "chars": 4298,
+      "numbers": 3,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.43998718261719,
+            "y0": 186.2346649169922,
+            "x1": 289.7507629394531,
+            "y1": 196.19729614257812
+          },
+          {
+            "x0": 55.43998718261719,
+            "y0": 198.2346649169922,
+            "x1": 289.5007019042969,
+            "y1": 208.19729614257812
+          },
+          {
+            "x0": 55.43998718261719,
+            "y0": 210.1147918701172,
+            "x1": 120.07787322998047,
+            "y1": 220.07742309570312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experimental Analysis",
+      "chars": 1710,
+      "numbers": 2,
+      "citations": 5,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.44073486328125,
+            "y0": 212.99485778808594,
+            "x1": 541.5181274414062,
+            "y1": 222.95748901367188
+          },
+          {
+            "x0": 307.44073486328125,
+            "y0": 224.99485778808594,
+            "x1": 541.397705078125,
+            "y1": 234.95748901367188
+          },
+          {
+            "x0": 307.44073486328125,
+            "y0": 236.99485778808594,
+            "x1": 319.6641540527344,
+            "y1": 246.95748901367188
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Pointer models",
+      "chars": 4384,
+      "numbers": 5,
+      "citations": 4,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.439697265625,
+            "y0": 673.4346923828125,
+            "x1": 541.5006713867188,
+            "y1": 683.3973388671875
+          },
+          {
+            "x0": 307.439697265625,
+            "y0": 685.4346923828125,
+            "x1": 541.6375732421875,
+            "y1": 695.3973388671875
+          },
+          {
+            "x0": 307.439697265625,
+            "y0": 697.3147583007812,
+            "x1": 327.4210510253906,
+            "y1": 707.2774047851562
+          }
+        ]
+      }
+    },
+    {
+      "kind": "results",
+      "title": "Model Ablation Analysis",
+      "chars": 3069,
+      "numbers": 2,
+      "citations": 2,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 345.3599853515625,
+            "y0": 480.35455322265625,
+            "x1": 541.39697265625,
+            "y1": 490.31719970703125
+          },
+          {
+            "x0": 307.4397888183594,
+            "y0": 492.35455322265625,
+            "x1": 541.8611450195312,
+            "y1": 502.31719970703125
+          },
+          {
+            "x0": 307.4397888183594,
+            "y0": 504.2346496582031,
+            "x1": 363.570556640625,
+            "y1": 514.1973266601562
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 1191,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.43946838378906,
+            "y0": 612.71533203125,
+            "x1": 289.62127685546875,
+            "y1": 622.677978515625
+          },
+          {
+            "x0": 55.43946838378906,
+            "y0": 624.71533203125,
+            "x1": 214.7700958251953,
+            "y1": 634.677978515625
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 1,
+      "extends": 0,
+      "contests": 0,
+      "compares": 0,
+      "background": 41,
+      "traversable": 0
+    },
+    "foundation": {
+      "key": "Gal2016ATG",
+      "stance": "inherits",
+      "cue": "Following",
+      "sentence": "Following [Gal et al. 2016], we employ embedding dropout.",
+      "section": "Embedding dropout",
+      "sectionKind": "method",
+      "ordinal": 31,
+      "title": "A theoretically grounded application of dropout in recurrent neural networks",
+      "authors": "Gal, Y. and Ghahramani, Z",
+      "year": 2016,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 179.0399932861328,
+            "y0": 647.154541015625,
+            "x1": 289.6380920410156,
+            "y1": 657.1171875
+          },
+          {
+            "x0": 55.44000244140625,
+            "y0": 659.154541015625,
+            "x1": 109.77059936523438,
+            "y1": 669.1171875
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Gal2016ATG",
+        "stance": "inherits",
+        "cue": "Following",
+        "sentence": "Following [Gal et al. 2016], we employ embedding dropout.",
+        "section": "Embedding dropout",
+        "sectionKind": "method",
+        "ordinal": 31,
+        "title": "A theoretically grounded application of dropout in recurrent neural networks",
+        "authors": "Gal, Y. and Ghahramani, Z",
+        "year": 2016,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 179.0399932861328,
+              "y0": 647.154541015625,
+              "x1": 289.6380920410156,
+              "y1": 657.1171875
+            },
+            {
+              "x0": 55.44000244140625,
+              "y0": 659.154541015625,
+              "x1": 109.77059936523438,
+              "y1": 669.1171875
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "These hyperparameters were chosen through trial and error and we expect further improvements may be possible if a fine-grained hyperparameter search were to be conducted.",
+      "anchorText": "These hyperparameters were chosen through trial and error and we expect further improvements may be possible if a fine-grained hyperparameter search were to be conducted.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "we expect",
+      "section": "Experiment Details",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 363.6009216308594,
+            "y0": 117.23503112792969,
+            "x1": 541.742431640625,
+            "y1": 127.19766998291016
+          },
+          {
+            "x0": 307.44073486328125,
+            "y0": 129.2350311279297,
+            "x1": 541.544189453125,
+            "y1": 139.19766235351562
+          },
+          {
+            "x0": 307.44073486328125,
+            "y0": 141.2350311279297,
+            "x1": 541.544189453125,
+            "y1": 151.19766235351562
+          },
+          {
+            "x0": 307.44073486328125,
+            "y0": 153.1151580810547,
+            "x1": 351.2113342285156,
+            "y1": 163.07778930664062
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "In all of the cases, the model suffers a perplexity increase of 2\u20136 points which we hypothesize is due to insufficient regularization in the network.",
+      "anchorText": "points which we hypothesize is due to insufficient regularization in the network.",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "we hypothesize",
+      "section": "Model Ablation Analysis",
+      "sectionKind": "results",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 85.19886779785156,
+            "y0": 552.835205078125,
+            "x1": 289.56842041015625,
+            "y1": 562.7978515625
+          },
+          {
+            "x0": 55.43946838378906,
+            "y0": 564.835205078125,
+            "x1": 173.24984741210938,
+            "y1": 574.7978515625
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "While the regularization and optimization strategies proposed are demonstrated on the task of language modeling, we anticipate that they would be generally applicable across other sequence learning tasks.",
+      "anchorText": "While the regularization and optimization strategies proposed are demonstrated on the task of language modeling, we anticipate that they would be generally applicable across other sequence learning tasks.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "we anticipate",
+      "section": "Conclusion",
+      "sectionKind": "conclusion",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 413.7594909667969,
+            "y0": 379.5550231933594,
+            "x1": 541.5170288085938,
+            "y1": 389.5176696777344
+          },
+          {
+            "x0": 307.4394836425781,
+            "y0": 391.43511962890625,
+            "x1": 541.3807983398438,
+            "y1": 401.39776611328125
+          },
+          {
+            "x0": 307.439453125,
+            "y0": 403.43511962890625,
+            "x1": 541.54296875,
+            "y1": 413.39776611328125
+          },
+          {
+            "x0": 307.439453125,
+            "y0": 415.43511962890625,
+            "x1": 537.3301391601562,
+            "y1": 425.39776611328125
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 0,
+    "shown": 0,
+    "bare": 3
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 37,
+    "rate": 0.925
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "published": "2017-08-07",
+    "authors": [
+      "Stephen Merity",
+      "Nitish Shirish Keskar",
+      "Richard Socher"
+    ]
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "id": "1611.04051",
+  "title": "GANS for Sequences of Discrete Elements with the Gumbel-softmax Distribution",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1611.04051",
+  "numbers": [],
+  "tables": [],
+  "macros": {
+    "\\argmin": "\\operatornamewithlimits{argmin}",
+    "\\x": "\\mathbf{x}",
+    "\\z": "\\mathbf{z}",
+    "\\ica": "\\hspace{0.15cm}",
+    "\\arraystretch": "1.00"
+  },
+  "references": [
+    {
+      "key": "Bowman2016",
+      "raw": "S. R. Bowman, L. Vilnis, O. Vinyals, A. M. Dai, R. Jozefowicz, and S. Bengio. Generating sentences from a continuous space. In SIGNLL Conference on Computational Natural Language Learning, CONLL, 2016",
+      "authors": "S. R. Bowman, L. Vilnis, O. Vinyals, A. M. Dai, R. Jozefowicz, and S. Bengio",
+      "title": "Generating sentences from a continuous space",
+      "venue": "In SIGNLL Conference on Computational Natural Language Learning, CONLL, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "denton2015deep",
+      "raw": "Emily L Denton, Soumith Chintala, Rob Fergus, et al. Deep generative image models using a Laplacian pyramid of adversarial networks. In Advances in neural information processing systems, pages 1486--1494, 2015",
+      "authors": "Emily L Denton, Soumith Chintala, Rob Fergus, et al",
+      "title": "Deep generative image models using a Laplacian pyramid of adversarial networks",
+      "venue": "In Advances in neural information processing systems, pages 1486--1494, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "dosovitskiy2016generating",
+      "raw": "Alexey Dosovitskiy and Thomas Brox. Generating images with perceptual similarity metrics based on deep networks. arXiv preprint arXiv:1602.02644, 2016",
+      "authors": "Alexey Dosovitskiy and Thomas Brox",
+      "title": "Generating images with perceptual similarity metrics based on deep networks",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1602.02644",
+      "doi": null
+    },
+    {
+      "key": "gomez2016automatic",
+      "raw": "Rafael G\\'omez-Bombarelli, David Duvenaud, Jos\\'e Miguel Hern\\'andez-Lobato, Jorge Aguilera-Iparraguirre, Timothy D Hirzel, Ryan P Adams, and Al\\'an Aspuru-Guzik. Automatic chemical design using a data-driven continuous representation of molecules. arXiv preprint arXiv:1610.02415, 2016",
+      "authors": "Rafael G\\'omez-Bombarelli, David Duvenaud, Jos\\'e Miguel Hern\\'andez-Lobato, Jorge Aguilera-Iparraguirre, Timothy D Hirzel, Ryan P Adams, and Al\\'an Aspuru-Guzik",
+      "title": "Automatic chemical design using a data-driven continuous representation of molecules",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1610.02415",
+      "doi": null
+    },
+    {
+      "key": "goodfellow2014generative",
+      "raw": "Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. Generative adversarial nets. In Advances in Neural Information Processing Systems, pages 2672--2680, 2014",
+      "authors": "Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio",
+      "title": "Generative adversarial nets",
+      "venue": "In Advances in Neural Information Processing Systems, pages 2672--2680, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hochreiter1997long",
+      "raw": "Sepp Hochreiter and J\\\"urgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735--1780, 1997",
+      "authors": "Sepp Hochreiter and J\\\"urgen Schmidhuber",
+      "title": "Long short-term memory",
+      "venue": "Neural computation, 9(8):1735--1780, 1997",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "huszar2015not",
+      "raw": "Ferenc Husz\\'ar. How (not) to train your generative model: Scheduled sampling, likelihood, adversary? arXiv preprint arXiv:1511.05101, 2015",
+      "authors": "Ferenc Husz\\'ar",
+      "title": "How (not) to train your generative model: Scheduled sampling, likelihood, adversary?",
+      "venue": "arXiv preprint 2015",
+      "year": 2015,
+      "arxivId": "1511.05101",
+      "doi": null
+    },
+    {
+      "key": "jang2016categorical",
+      "raw": "Eric Jang, Shixiang Gu, and Ben Poole. Categorical reparameterization with gumbel-softmax. arXiv preprint arXiv:1611.01144, 2016",
+      "authors": "Eric Jang, Shixiang Gu, and Ben Poole",
+      "title": "Categorical reparameterization with gumbel-softmax",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1611.01144",
+      "doi": null
+    },
+    {
+      "key": "kingma2014adam",
+      "raw": "Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980, 2014",
+      "authors": "Diederik Kingma and Jimmy Ba",
+      "title": "Adam: A method for stochastic optimization",
+      "venue": "arXiv preprint 2014",
+      "year": 2014,
+      "arxivId": "1412.6980",
+      "doi": null
+    },
+    {
+      "key": "nowozin2016f",
+      "raw": "Sebastian Nowozin, Botond Cseke, and Ryota Tomioka. f-gan: Training generative neural samplers using variational divergence minimization. arXiv preprint arXiv:1606.00709, 2016",
+      "authors": "Sebastian Nowozin, Botond Cseke, and Ryota Tomioka",
+      "title": "f-gan: Training generative neural samplers using variational divergence minimization",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1606.00709",
+      "doi": null
+    },
+    {
+      "key": "radford2016",
+      "raw": "Alec Radford, Luke Metz, and Soumith Chintala. Unsupervised representation learning with deep convolutional generative adversarial networks. In ICLR, 2016",
+      "authors": "Alec Radford, Luke Metz, and Soumith Chintala",
+      "title": "Unsupervised representation learning with deep convolutional generative adversarial networks",
+      "venue": "In ICLR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "sonderby2016amortised",
+      "raw": "Casper Kaae S nderby, Jose Caballero, Lucas Theis, Wenzhe Shi, and Ferenc Husz\\'ar. Amortised map inference for image super-resolution. arXiv preprint arXiv:1610.04490, 2016",
+      "authors": "Casper Kaae S nderby, Jose Caballero, Lucas Theis, Wenzhe Shi, and Ferenc Husz\\'ar",
+      "title": "Amortised map inference for image super-resolution",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1610.04490",
+      "doi": null
+    },
+    {
+      "key": "uehara2016generative",
+      "raw": "Masatoshi Uehara, Issei Sato, Masahiro Suzuki, Kotaro Nakayama, and Yutaka Matsuo. Generative adversarial nets from a density ratio estimation perspective. arXiv preprint arXiv:1610.02920, 2016",
+      "authors": "Masatoshi Uehara, Issei Sato, Masahiro Suzuki, Kotaro Nakayama, and Yutaka Matsuo",
+      "title": "Generative adversarial nets from a density ratio estimation perspective",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1610.02920",
+      "doi": null
+    },
+    {
+      "key": "yu2016seqgan",
+      "raw": "Lantao Yu, Weinan Zhang, Jun Wang, and Yong Yu. Seqgan: Sequence generative adversarial nets with policy gradient. arXiv preprint arXiv:1609.05473, 2016",
+      "authors": "Lantao Yu, Weinan Zhang, Jun Wang, and Yong Yu",
+      "title": "Seqgan: Sequence generative adversarial nets with policy gradient",
+      "venue": "arXiv preprint 2016",
+      "year": 2016,
+      "arxivId": "1609.05473",
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "\\mathbf{p} = \\text{softmax}(\\mathbf{h})\\,",
+      "environment": "align",
+      "labels": [
+        "sec:gumbel:eq:0"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\left[\\text{softmax}(\\mathbf{h})\\right]_i = \\frac{\\exp(\\mathbf{h}_i)}{\\sum_{j=1}^K\\exp(\\mathbf{h}_j)}\\,,\\quad\\text{for}\\quad i = 1,\\ldots,d\\,.",
+      "environment": "align",
+      "labels": [
+        "sec:gumbel:eq:softmax_dim"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "\\mathbf{y} = \\text{one\\_hot}(\\underset{i}{\\arg\\max} (h_i + g_i))\\,,",
+      "environment": "align",
+      "labels": [
+        "sec:gumbel:eq:1"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "latex": "\\mathbf{y} = \\text{softmax}(1 / \\tau (\\mathbf{h} + \\mathbf{g})))\\,,",
+      "environment": "align",
+      "labels": [
+        "sec:gumbel:eq:2"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "latex": "S \\rightarrow \\! x \\! \\mid \\mid  \\! S + S \\! \\mid \\mid  \\! S - S \\! \\mid \\mid  \\! S * S \\! \\mid \\mid  \\! S / S \\! \\nonumber",
+      "environment": "align",
+      "labels": []
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 651,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 143.86599731445312,
+            "y0": 265.2303161621094,
+            "x1": 468.130615234375,
+            "y1": 275.29205322265625
+          },
+          {
+            "x0": 143.86599731445312,
+            "y0": 276.18804931640625,
+            "x1": 306.1591491699219,
+            "y1": 286.1854553222656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 1797,
+      "numbers": 0,
+      "citations": 9,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 411.7292785644531,
+            "x1": 504.1701354980469,
+            "y1": 421.791015625
+          },
+          {
+            "x0": 108.0,
+            "y0": 422.6457824707031,
+            "x1": 250.0175018310547,
+            "y1": 432.6976623535156
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Gumbel-softmax distribution",
+      "chars": 1529,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.69100189208984,
+            "y0": 689.0151977539062,
+            "x1": 503.99530029296875,
+            "y1": 698.8977661132812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "A recurrent neural network for discrete sequences",
+      "chars": 917,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 429.3153076171875,
+            "x1": 503.9972839355469,
+            "y1": 439.3770446777344
+          },
+          {
+            "x0": 108.0,
+            "y0": 440.22430419921875,
+            "x1": 289.86669921875,
+            "y1": 450.2860412597656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "An example",
+      "chars": 1477,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 498.4305114746094,
+            "x1": 504.0042724609375,
+            "y1": 508.4576721191406
+          },
+          {
+            "x0": 108.0,
+            "y0": 509.388427734375,
+            "x1": 288.00421142578125,
+            "y1": 519.3510131835938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Generative adversarial modeling",
+      "chars": 1642,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 305.9779968261719,
+            "y0": 425.0093078613281,
+            "x1": 492.68182373046875,
+            "y1": 435.071044921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Using the Gumbel-softmax distribution",
+      "chars": 1541,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 192.58700561523438,
+            "y0": 657.8843994140625,
+            "x1": 324.7493896484375,
+            "y1": 667.8668823242188
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 358,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.53199768066406,
+            "y0": 592.0443725585938,
+            "x1": 490.938720703125,
+            "y1": 601.9068603515625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Optimization details",
+      "chars": 1288,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.53199768066406,
+            "y0": 668.7332763671875,
+            "x1": 350.3292541503906,
+            "y1": 678.7950439453125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Learning a CFG",
+      "chars": 1663,
+      "numbers": 3,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 144.822998046875,
+            "y0": 657.8242797851562,
+            "x1": 487.10858154296875,
+            "y1": 667.8860473632812
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 5,
+      "extends": 1,
+      "contests": 0,
+      "compares": 0,
+      "background": 8,
+      "traversable": 0
+    },
+    "foundation": {
+      "key": "jang2016categorical",
+      "stance": "inherits",
+      "cue": "based on",
+      "sentence": "We propose to approximate this operator with a differentiable function based on the soft-max transformation [Jang et al. 2016].",
+      "section": "Gumbel-softmax distribution",
+      "sectionKind": "method",
+      "ordinal": 8,
+      "title": "Categorical reparameterization with gumbel-softmax",
+      "authors": "Eric Jang, Shixiang Gu, and Ben Poole",
+      "year": 2016,
+      "arxivId": "1611.01144",
+      "inCorpus": false,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 225.89126586914062,
+            "y0": 253.4691162109375,
+            "x1": 504.0023193359375,
+            "y1": 263.37677001953125
+          },
+          {
+            "x0": 108.0,
+            "y0": 264.33648681640625,
+            "x1": 256.8611755371094,
+            "y1": 274.2991027832031
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "hochreiter1997long",
+        "stance": "inherits",
+        "cue": "based on",
+        "sentence": "Our generative model is based on a Long Short Term Memory (LSTM) recurrent neural network [Hochreiter et al. 1997], shown in the top of Figure [ref].",
+        "section": "An example",
+        "sectionKind": "method",
+        "ordinal": 10,
+        "title": "Long short-term memory",
+        "authors": "Sepp Hochreiter and J\\\"urgen Schmidhuber",
+        "year": 1997,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 108.0,
+              "y0": 575.980224609375,
+              "x1": 504.25140380859375,
+              "y1": 586.0419921875
+            }
+          ]
+        }
+      },
+      {
+        "key": "jang2016categorical",
+        "stance": "inherits",
+        "cue": "based on",
+        "sentence": "We propose to approximate this operator with a differentiable function based on the soft-max transformation [Jang et al. 2016].",
+        "section": "Gumbel-softmax distribution",
+        "sectionKind": "method",
+        "ordinal": 8,
+        "title": "Categorical reparameterization with gumbel-softmax",
+        "authors": "Eric Jang, Shixiang Gu, and Ben Poole",
+        "year": 2016,
+        "arxivId": "1611.01144",
+        "inCorpus": false,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 225.89126586914062,
+              "y0": 253.4691162109375,
+              "x1": 504.0023193359375,
+              "y1": 263.37677001953125
+            },
+            {
+              "x0": 108.0,
+              "y0": 264.33648681640625,
+              "x1": 256.8611755371094,
+              "y1": 274.2991027832031
+            }
+          ]
+        }
+      },
+      {
+        "key": "kingma2014adam",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "We train both the discriminator and generator using ADAM [Kingma et al. 2014] with a fixed learning rate of 0.001 and a mini-batch size of m=200.",
+        "section": "Optimization details",
+        "sectionKind": "experiments",
+        "ordinal": 12,
+        "title": "Adam: A method for stochastic optimization",
+        "authors": "Diederik Kingma and Jimmy Ba",
+        "year": 2014,
+        "arxivId": "1412.6980",
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 107.53199768066406,
+              "y0": 668.7332763671875,
+              "x1": 350.3292541503906,
+              "y1": 678.7950439453125
+            }
+          ]
+        }
+      },
+      {
+        "key": "nowozin2016f",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "Further, we believe that incorporating recent advances in GANs such as training GANs using variational divergence minimization [Nowozin et al. 2016] or via density ratio estimation [Uehara et al. 2016] could yield further improvements.",
+        "section": "Learning a CFG",
+        "sectionKind": "experiments",
+        "ordinal": 15,
+        "title": "f-gan: Training generative neural samplers using variational divergence minimization",
+        "authors": "Sebastian Nowozin, Botond Cseke, and Ryota Tomioka",
+        "year": 2016,
+        "arxivId": "1606.00709",
+        "inCorpus": false,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 243.0814666748047,
+              "y0": 167.08432006835938,
+              "x1": 503.9972229003906,
+              "y1": 177.14605712890625
+            },
+            {
+              "x0": 108.0,
+              "y0": 178.12538146972656,
+              "x1": 365.08526611328125,
+              "y1": 188.01296997070312
+            }
+          ]
+        }
+      },
+      {
+        "key": "sonderby2016amortised",
+        "stance": "extends",
+        "cue": "inspired by",
+        "sentence": "We describe our adversarial training procedure in Algorithm [ref], inspired by recent work on GANs [Kaae et al. 2016].",
+        "section": "Using the Gumbel-softmax distribution",
+        "sectionKind": "method",
+        "ordinal": 11,
+        "title": "Amortised map inference for image super-resolution",
+        "authors": "Casper Kaae S nderby, Jose Caballero, Lucas Theis, Wenzhe Shi, and Ferenc Husz\\'ar",
+        "year": 2016,
+        "arxivId": "1610.04490",
+        "inCorpus": false,
+        "anchor": null
+      },
+      {
+        "key": "uehara2016generative",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "Further, we believe that incorporating recent advances in GANs such as training GANs using variational divergence minimization [Nowozin et al. 2016] or via density ratio estimation [Uehara et al. 2016] could yield further improvements.",
+        "section": "Learning a CFG",
+        "sectionKind": "experiments",
+        "ordinal": 16,
+        "title": "Generative adversarial nets from a density ratio estimation perspective",
+        "authors": "Masatoshi Uehara, Issei Sato, Masahiro Suzuki, Kotaro Nakayama, and Yutaka Matsuo",
+        "year": 2016,
+        "arxivId": "1610.02920",
+        "inCorpus": false,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 243.0814666748047,
+              "y0": 167.08432006835938,
+              "x1": 503.9972229003906,
+              "y1": 177.14605712890625
+            },
+            {
+              "x0": 108.0,
+              "y0": 178.12538146972656,
+              "x1": 365.08526611328125,
+              "y1": 188.01296997070312
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "We believe that these results, as a proof of concept, show strong promise for training GANs to generate discrete sequence data.",
+      "anchorText": "We believe that these results, as a proof of concept, show strong promise for training GANs to generate discrete sequence data.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "We believe",
+      "section": "Learning a CFG",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.53199768066406,
+            "y0": 156.17532348632812,
+            "x1": 503.9969482421875,
+            "y1": 166.237060546875
+          },
+          {
+            "x0": 108.0,
+            "y0": 167.08432006835938,
+            "x1": 239.0980224609375,
+            "y1": 177.14605712890625
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "Further, we believe that incorporating recent advances in GANs such as training GANs using variational divergence minimization [Nowozin et al. 2016] or via density ratio estimation [Uehara et al. 2016] could yield further improvements.",
+      "anchorText": "Further, we believe that incorporating recent advances in GANs such as training GANs using variational divergence minimization",
+      "kind": "conjectural",
+      "support": "cited",
+      "cue": "we believe",
+      "section": "Learning a CFG",
+      "sectionKind": "experiments",
+      "cites": [
+        "nowozin2016f",
+        "uehara2016generative"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 243.0814666748047,
+            "y0": 167.08432006835938,
+            "x1": 503.9972229003906,
+            "y1": 177.14605712890625
+          },
+          {
+            "x0": 108.0,
+            "y0": 178.12538146972656,
+            "x1": 365.08526611328125,
+            "y1": 188.01296997070312
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 2,
+    "cited": 1,
+    "shown": 0,
+    "bare": 1
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "stat.ML",
+    "primaryName": "Machine Learning (Statistics)",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "published": "2016-11-12",
+    "authors": [
+      "Matt J. Kusner",
+      "Jos\u00e9 Miguel Hern\u00e1ndez-Lobato"
+    ]
+  }
+}

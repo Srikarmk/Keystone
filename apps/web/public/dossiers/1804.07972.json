@@ -1,0 +1,2528 @@
+{
+  "id": "1804.07972",
+  "title": "Eval all, trust a few, do wrong to none: Comparing sentence generation models",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1804.07972",
+  "numbers": [
+    {
+      "value": "0.4",
+      "kind": "result",
+      "section": "method",
+      "sentence": "To further regularize the decoder, we apply dropout with a keep probability of 0.4 on the LSTM inputs and states .",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "real data",
+      "cell": "0.4193",
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 318.1849670410156,
+            "y0": 79.07687377929688,
+            "x1": 525.5449829101562,
+            "y1": 89.98597717285156
+          },
+          {
+            "x0": 307.2759704589844,
+            "y0": 92.62588500976562,
+            "x1": 525.545166015625,
+            "y1": 103.53498840332031
+          },
+          {
+            "x0": 307.2759704589844,
+            "y0": 106.17489624023438,
+            "x1": 418.39605712890625,
+            "y1": 117.08399963378906
+          }
+        ]
+      }
+    },
+    {
+      "value": "84%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "For 84% of the items, there was a majority score, i.e. at least two of the three raters chose the same of the 5 possible scores for the item.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 109.00366973876953,
+            "y0": 337.1118469238281,
+            "x1": 290.26922607421875,
+            "y1": 348.02093505859375
+          },
+          {
+            "x0": 72.0,
+            "y0": 350.6608581542969,
+            "x1": 290.2693176269531,
+            "y1": 361.5699462890625
+          },
+          {
+            "x0": 72.0,
+            "y0": 364.2098693847656,
+            "x1": 271.36376953125,
+            "y1": 375.11895751953125
+          }
+        ]
+      }
+    },
+    {
+      "value": "3 layers",
+      "kind": "configuration",
+      "section": "method",
+      "sentence": "The discriminator (if present) is a fully connected network with 3 layers of size 300.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 254.7055206298828,
+            "y0": 280.2397766113281,
+            "x1": 290.2691650390625,
+            "y1": 291.14886474609375
+          },
+          {
+            "x0": 71.99996185302734,
+            "y0": 293.7887878417969,
+            "x1": 290.2691955566406,
+            "y1": 304.6978759765625
+          },
+          {
+            "x0": 71.99996185302734,
+            "y0": 307.3377990722656,
+            "x1": 181.68006896972656,
+            "y1": 318.24688720703125
+          }
+        ]
+      }
+    },
+    {
+      "value": "16,000 tokens",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "We perform unsupervised sub-word tokenization using SentencePiece with a vocabulary of 16,000 tokens.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 343.188720703125,
+            "y0": 558.97314453125,
+            "x1": 525.5452270507812,
+            "y1": 569.8822021484375
+          },
+          {
+            "x0": 307.27593994140625,
+            "y0": 572.5221557617188,
+            "x1": 443.8509826660156,
+            "y1": 583.4312133789062
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Automatic evaluation results. Forward: `forward cross entropy', i.e. the negative log-likelihood (NLL) of a LM trained on the samples from each model and evaluated on the test set; Reverse: `reverse cross entropy', i.e. the NLL of a LM trained on real data and evaluated on the model samples; FID: Fr\\'echet InferSent Distance. The reconstruction section reports the NLL, BLEU and ROUGE w.r.t. the input sentence. denotes the standard deviation of the noise added to the sentence embeddings during training. and denote the RNN dropout and word dropout keep probability in the decoder, respectively ( means no dropout). `Real data' corresponds to samples from the training set.",
+      "label": "table:nll_on_eval_set",
+      "numericCells": 84,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Sampling",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Reconstruction",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Forward",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "Reverse",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "FID",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "BLEU",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "ROUGE",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "NLL",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "real data",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.11",
+            "value": "73.11",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.38",
+            "value": "75.38",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.4193",
+            "value": "0.4193",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LM",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "78.50",
+            "value": "78.50",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "88.75",
+            "value": "88.75",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6267",
+            "value": "0.6267",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "VAE ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "79.75",
+            "value": "79.75",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "65.46",
+            "value": "65.46",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6562",
+            "value": "0.6562",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "10.27",
+            "value": "10.27",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "20.52",
+            "value": "20.52",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "66.3",
+            "value": "66.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.01",
+            "value": "74.01",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "82.34",
+            "value": "82.34",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6622",
+            "value": "0.6622",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "50.90",
+            "value": "50.90",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "59.93",
+            "value": "59.93",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "36.0",
+            "value": "36.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "76.28",
+            "value": "76.28",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "66.73",
+            "value": "66.73",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6632",
+            "value": "0.6632",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "35.19",
+            "value": "35.19",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "46.53",
+            "value": "46.53",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "42.1",
+            "value": "42.1",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.77",
+            "value": "75.77",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "67.98",
+            "value": "67.98",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6635",
+            "value": "0.6635",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "37.56",
+            "value": "37.56",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "49.42",
+            "value": "49.42",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "26.3",
+            "value": "26.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.28",
+            "value": "74.28",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "103.33",
+            "value": "103.33",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6749",
+            "value": "0.6749",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "60.39",
+            "value": "60.39",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "68.14",
+            "value": "68.14",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "31.3",
+            "value": "31.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.69",
+            "value": "74.69",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "101.27",
+            "value": "101.27",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7403",
+            "value": "0.7403",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "63.22",
+            "value": "63.22",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "70.08",
+            "value": "70.08",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "14.3",
+            "value": "14.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "ARAE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "80.48",
+            "value": "80.48",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "94.51",
+            "value": "94.51",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7871",
+            "value": "0.7871",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "72.21",
+            "value": "72.21",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "75.11",
+            "value": "75.11",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "7.1",
+            "value": "7.1",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "79.62",
+            "value": "79.62",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "117.911",
+            "value": "117.911",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8748",
+            "value": "0.8748",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "11.75",
+            "value": "11.75",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "20.80",
+            "value": "20.80",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "105.8",
+            "value": "105.8",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "ARAE (default)",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "99.67",
+            "value": "99.67",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.37",
+            "value": "73.37",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8860",
+            "value": "0.8860",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "18.38",
+            "value": "18.38",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "26.08",
+            "value": "26.08",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "33.4",
+            "value": "33.4",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "VAE-bow ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "87.75",
+            "value": "87.75",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "63.06",
+            "value": "63.06",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "1.0150",
+            "value": "1.0150",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2.03",
+            "value": "2.03",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "11.43",
+            "value": "11.43",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "88.9",
+            "value": "88.9",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AAE-gauss-det ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "88.49",
+            "value": "88.49",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "116.18",
+            "value": "116.18",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "1.1433",
+            "value": "1.1433",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "68.01",
+            "value": "68.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "73.29",
+            "value": "73.29",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "23.6",
+            "value": "23.6",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "VAE ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "112.16",
+            "value": "112.16",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "59.59",
+            "value": "59.59",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "1.2440",
+            "value": "1.2440",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2.04",
+            "value": "2.04",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "11.30",
+            "value": "11.30",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "70.5",
+            "value": "70.5",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AE-gauss-det ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "107.16",
+            "value": "107.16",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.12",
+            "value": "71.12",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.0839",
+            "value": "3.0839",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.14",
+            "value": "71.14",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "76.25",
+            "value": "76.25",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "9.9",
+            "value": "9.9",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "Human evaluation results for the reconstruction task. Each score is on a scale of 1 to 5. The readability score for real data from is included for comparison.",
+      "label": "table:human_reconstruction",
+      "numericCells": 17,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Relevance",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Fluency",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "real data",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.42",
+            "value": "4.42",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-gauss-det ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.54",
+            "value": "3.54",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "3.71",
+            "value": "3.71",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ARAE",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.35",
+            "value": "3.35",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.56",
+            "value": "3.56",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.76",
+            "value": "2.76",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.53",
+            "value": "3.53",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.54",
+            "value": "2.54",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.53",
+            "value": "3.53",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.40",
+            "value": "2.40",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.54",
+            "value": "3.54",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.73",
+            "value": "1.73",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.33",
+            "value": "2.33",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ARAE (default)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.48",
+            "value": "1.48",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.51",
+            "value": "2.51",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "VAE ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.39",
+            "value": "1.39",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.87",
+            "value": "3.87",
+            "emphasised": true,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 3",
+      "caption": "Human evaluation results for the sampling task. Each score is on a scale of 1 to 5.",
+      "label": "table:human_sampling",
+      "numericCells": 10,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Fluency",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "real data",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.42",
+            "value": "4.42",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "VAE ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.46",
+            "value": "3.46",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.07",
+            "value": "3.07",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.83",
+            "value": "2.83",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.69",
+            "value": "2.69",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-sph ( )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.61",
+            "value": "2.61",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ARAE (default)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.08",
+            "value": "2.08",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AE-sph ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.85",
+            "value": "1.85",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ARAE",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.68",
+            "value": "1.68",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "AAE-gauss-det ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.53",
+            "value": "1.53",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 115.56005096435547,
+            "y0": 535.649658203125,
+            "x1": 290.26922607421875,
+            "y1": 546.5587158203125
+          },
+          {
+            "x0": 72.0,
+            "y0": 549.19970703125,
+            "x1": 266.25836181640625,
+            "y1": 560.1087646484375
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 4",
+      "caption": "Sentences generated by interpolating between the encodings of \"A Doncaster man suffered life threatening injuries after a collision.\" and \"Barcelona will appeal the transfer ban.\".",
+      "label": "fig:interpolations1",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [],
+      "anchor": {
+        "page": 10,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 114.7636947631836,
+            "y0": 645.1889038085938,
+            "x1": 525.5455932617188,
+            "y1": 656.0979614257812
+          },
+          {
+            "x0": 72.00001525878906,
+            "y0": 658.7379150390625,
+            "x1": 435.8836975097656,
+            "y1": 669.64697265625
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 5",
+      "caption": "Sentences generated by interpolating between the encodings of \"A woman is accused of leaving her children at home.\" and \"The Union Buildings have been declared a national heritage site.\".",
+      "label": "fig:interpolations2",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [],
+      "anchor": {
+        "page": 11,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 114.31642150878906,
+            "y0": 645.1889038085938,
+            "x1": 525.5457153320312,
+            "y1": 656.0979614257812
+          },
+          {
+            "x0": 72.00001525878906,
+            "y0": 658.7379150390625,
+            "x1": 484.2873229980469,
+            "y1": 669.64697265625
+          }
+        ]
+      }
+    }
+  ],
+  "macros": {
+    "\\note": "\\textcolor{red}{[#1]}"
+  },
+  "references": [
+    {
+      "key": "unsupervised-MT",
+      "raw": "Mikel Artetxe, Gorka Labaka, Eneko Agirre, and Kyunghyun Cho. 2017. Unsupervised neural machine translation. volume abs/1710.11041",
+      "authors": "Mikel Artetxe, Gorka Labaka, Eneko Agirre, and Kyunghyun Cho. 2017",
+      "title": "Unsupervised neural machine translation",
+      "venue": "volume abs/1710.11041",
+      "year": 2017,
+      "arxivId": "1710.11041",
+      "doi": null
+    },
+    {
+      "key": "Vegan",
+      "raw": "Olivier Bousquet, Sylvain Gelly, Ilya Tolstikhin, Carl-Johann Simon-Gabriel, and Bernhard Schoelkopf. 2017. From optimal transport to generative modeling: the VEGAN cookbook",
+      "authors": "Olivier Bousquet, Sylvain Gelly, Ilya Tolstikhin, Carl-Johann Simon-Gabriel, and Bernhard Schoelkopf. 2017",
+      "title": "From optimal transport to generative modeling: the VEGAN cookbook",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Bowman2016GeneratingSF",
+      "raw": "Samuel R. Bowman, Luke Vilnis, Oriol Vinyals, Andrew M. Dai, Rafal J\\'ozefowicz, and Samy Bengio. 2016. Generating sentences from a continuous space. In CoNLL",
+      "authors": "Samuel R. Bowman, Luke Vilnis, Oriol Vinyals, Andrew M. Dai, Rafal J\\'ozefowicz, and Samy Bengio. 2016",
+      "title": "Generating sentences from a continuous space",
+      "venue": "In CoNLL",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Chen16",
+      "raw": "Xi Chen, Diederik P. Kingma, Tim Salimans, Yan Duan, Prafulla Dhariwal, John Schulman, Ilya Sutskever, and Pieter Abbeel. 2016. Variational lossy autoencoder. volume abs/1611.02731",
+      "authors": "Xi Chen, Diederik P. Kingma, Tim Salimans, Yan Duan, Prafulla Dhariwal, John Schulman, Ilya Sutskever, and Pieter Abbeel. 2016",
+      "title": "Variational lossy autoencoder",
+      "venue": "volume abs/1611.02731",
+      "year": 2016,
+      "arxivId": "1611.02731",
+      "doi": null
+    },
+    {
+      "key": "infersent",
+      "raw": "Alexis Conneau, Douwe Kiela, Holger Schwenk, Loic Barrault, and Antoine Bordes. 2017. Supervised learning of universal sentence representations from natural language inference data. arXiv preprint arXiv:1705.02364",
+      "authors": "Alexis Conneau, Douwe Kiela, Holger Schwenk, Loic Barrault, and Antoine Bordes. 2017",
+      "title": "Supervised learning of universal sentence representations from natural language inference data",
+      "venue": "arXiv preprint",
+      "year": 2017,
+      "arxivId": "1705.02364",
+      "doi": null
+    },
+    {
+      "key": "semi-supervised-vae",
+      "raw": "Andrew M. Dai and Quoc V. Le. 2015. http://arxiv.org/abs/1511.01432 Semi-supervised sequence learning. volume abs/1511.01432",
+      "authors": "Andrew M. Dai and Quoc V. Le. 2015",
+      "title": "Semi-supervised sequence learning",
+      "venue": "volume abs/1511.01432",
+      "year": 2015,
+      "arxivId": "1511.01432",
+      "doi": null
+    },
+    {
+      "key": "Filippova2013OvercomingTL",
+      "raw": "Katja Filippova and Yasemin Altun. 2013. Overcoming the lack of parallel data in sentence compression. In EMNLP",
+      "authors": "Katja Filippova and Yasemin Altun. 2013",
+      "title": "Overcoming the lack of parallel data in sentence compression",
+      "venue": "In EMNLP",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "recurrent-dropout",
+      "raw": "Yarin Gal and Zoubin Ghahramani. 2016. A theoretically grounded application of dropout in recurrent neural networks. In Advances in Neural Information Processing Systems 29, pages 1019--1027. Curran Associates, Inc",
+      "authors": "Yarin Gal and Zoubin Ghahramani. 2016",
+      "title": "A theoretically grounded application of dropout in recurrent neural networks",
+      "venue": "In Advances in Neural Information Processing Systems 29, pages 1019--1027. Curran Associates, Inc",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Guu2017GeneratingSB",
+      "raw": "Kelvin Guu, Tatsunori B. Hashimoto, Yonatan Oren, and Percy Liang. 2017. Generating sentences by editing prototypes. CoRR, abs/1709.08878",
+      "authors": "Kelvin Guu, Tatsunori B. Hashimoto, Yonatan Oren, and Percy Liang. 2017",
+      "title": "Generating sentences by editing prototypes",
+      "venue": "CoRR, abs/1709.08878",
+      "year": 2017,
+      "arxivId": "1709.08878",
+      "doi": null
+    },
+    {
+      "key": "heusel17",
+      "raw": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, and Sepp Hochreiter. 2017. GANs trained by a two time-scale update rule converge to a local Nash equilibrium",
+      "authors": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, and Sepp Hochreiter. 2017",
+      "title": "GANs trained by a two time-scale update rule converge to a local Nash equilibrium",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hochreiter1997LongSM",
+      "raw": "Sepp Hochreiter and J\\\"urgen Schmidhuber. 1997. Long short-term memory. Neural computation, 9 8:1735--80",
+      "authors": "Sepp Hochreiter and J\\\"urgen Schmidhuber. 1997",
+      "title": "Long short-term memory",
+      "venue": "Neural computation, 9 8:1735--80",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hu2017TowardCG",
+      "raw": "Zhiting Hu, Zichao Yang, Xiaodan Liang, Ruslan Salakhutdinov, and Eric P. Xing. 2017. Toward controlled generation of text. In ICML",
+      "authors": "Zhiting Hu, Zichao Yang, Xiaodan Liang, Ruslan Salakhutdinov, and Eric P. Xing. 2017",
+      "title": "Toward controlled generation of text",
+      "venue": "In ICML",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ByteNet",
+      "raw": "Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, A\\\"aron van den Oord, Alex Graves, and Koray Kavukcuoglu. 2016. Neural machine translation in linear time. volume abs/1610.10099",
+      "authors": "Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, A\\\"aron van den Oord, Alex Graves, and Koray Kavukcuoglu. 2016",
+      "title": "Neural machine translation in linear time",
+      "venue": "volume abs/1610.10099",
+      "year": 2016,
+      "arxivId": "1610.10099",
+      "doi": null
+    },
+    {
+      "key": "Kingma2014AdamAM",
+      "raw": "Diederik P. Kingma and Jimmy Ba. 2014. Adam: A method for stochastic optimization. CoRR, abs/1412.6980",
+      "authors": "Diederik P. Kingma and Jimmy Ba. 2014",
+      "title": "Adam: A method for stochastic optimization",
+      "venue": "CoRR, abs/1412.6980",
+      "year": 2014,
+      "arxivId": "1412.6980",
+      "doi": null
+    },
+    {
+      "key": "Kingma2013AutoEncodingVB",
+      "raw": "Diederik P. Kingma and Max Welling. 2013. Auto-encoding variational Bayes. CoRR, abs/1312.6114",
+      "authors": "Diederik P. Kingma and Max Welling. 2013",
+      "title": "Auto-encoding variational Bayes",
+      "venue": "CoRR, abs/1312.6114",
+      "year": 2013,
+      "arxivId": "1312.6114",
+      "doi": null
+    },
+    {
+      "key": "unsupervised-MT-facebook",
+      "raw": "Guillaume Lample, Ludovic Denoyer, and Marc'Aurelio Ranzato. 2017. http://arxiv.org/abs/1711.00043 Unsupervised machine translation using monolingual corpora only. volume abs/1711.00043",
+      "authors": "Guillaume Lample, Ludovic Denoyer, and Marc'Aurelio Ranzato. 2017",
+      "title": "Unsupervised machine translation using monolingual corpora only",
+      "venue": "volume abs/1711.00043",
+      "year": 2017,
+      "arxivId": "1711.00043",
+      "doi": null
+    },
+    {
+      "key": "gans-study",
+      "raw": "Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, and Olivier Bousquet. 2017. http://arxiv.org/abs/1711.10337 Are GANs created equal? A large-scale study. volume abs/1711.10337",
+      "authors": "Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, and Olivier Bousquet. 2017",
+      "title": "Are GANs created equal? A large-scale study",
+      "venue": "volume abs/1711.10337",
+      "year": 2017,
+      "arxivId": "1711.10337",
+      "doi": null
+    },
+    {
+      "key": "tsne",
+      "raw": "Laurens van der Maaten and Geoffrey Hinton. 2008. Visualizing data using t-sne. In Journal of Machine Learning Research",
+      "authors": "Laurens van der Maaten and Geoffrey Hinton. 2008",
+      "title": "Visualizing data using t-sne",
+      "venue": "In Journal of Machine Learning Research",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Makhzani2015AdversarialA",
+      "raw": "Alireza Makhzani, Jonathon Shlens, Navdeep Jaitly, and Ian J. Goodfellow. 2015. Adversarial autoencoders. CoRR, abs/1511.05644",
+      "authors": "Alireza Makhzani, Jonathon Shlens, Navdeep Jaitly, and Ian J. Goodfellow. 2015",
+      "title": "Adversarial autoencoders",
+      "venue": "CoRR, abs/1511.05644",
+      "year": 2015,
+      "arxivId": "1511.05644",
+      "doi": null
+    },
+    {
+      "key": "reiter00",
+      "raw": "Ehud Reiter and Robert Dale. 2000. Building Natural Language Generation Systems. Cambridge, U.K.: Cambridge University Press",
+      "authors": "Ehud Reiter and Robert Dale. 2000",
+      "title": "Building Natural Language Generation Systems",
+      "venue": "Cambridge, U.K.: Cambridge University Press",
+      "year": 2000,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "incepction-score",
+      "raw": "Tim Salimans, Ian J. Goodfellow, Wojciech Zaremba, Vicki Cheung, Alec Radford, and Xi Chen. 2016. http://arxiv.org/abs/1606.03498 Improved techniques for training GANs. volume abs/1606.03498",
+      "authors": "Tim Salimans, Ian J. Goodfellow, Wojciech Zaremba, Vicki Cheung, Alec Radford, and Xi Chen. 2016",
+      "title": "Improved techniques for training GANs",
+      "venue": "volume abs/1606.03498",
+      "year": 2016,
+      "arxivId": "1606.03498",
+      "doi": null
+    },
+    {
+      "key": "Semeniuta2017AHC",
+      "raw": "Stanislau Semeniuta, Aliaksei Severyn, and Erhardt Barth. 2017. A hybrid convolutional variational autoencoder for text generation. In EMNLP",
+      "authors": "Stanislau Semeniuta, Aliaksei Severyn, and Erhardt Barth. 2017",
+      "title": "A hybrid convolutional variational autoencoder for text generation",
+      "venue": "In EMNLP",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Shoemake1985AnimatingRW",
+      "raw": "Ken Shoemake. 1985. Animating rotation with quaternion curves. In SIGGRAPH",
+      "authors": "Ken Shoemake. 1985",
+      "title": "Animating rotation with quaternion curves",
+      "venue": "In SIGGRAPH",
+      "year": 1985,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Vaserstein1969Markov",
+      "raw": "Leonid Nisonovich Vaserstein. 1969. Markov processes over denumerable products of spaces, describing large systems of automata. Problemy Peredachi Informatsii, 5(3):64--72",
+      "authors": "Leonid Nisonovich Vaserstein. 1969",
+      "title": "Markov processes over denumerable products of spaces, describing large systems of automata",
+      "venue": "Problemy Peredachi Informatsii, 5(3):64--72",
+      "year": 1969,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Yang2017ImprovedVA",
+      "raw": "Zichao Yang, Zhiting Hu, Ruslan Salakhutdinov, and Taylor Berg-Kirkpatrick. 2017. Improved variational autoencoders for text modeling using dilated convolutions. In ICML",
+      "authors": "Zichao Yang, Zhiting Hu, Ruslan Salakhutdinov, and Taylor Berg-Kirkpatrick. 2017",
+      "title": "Improved variational autoencoders for text modeling using dilated convolutions",
+      "venue": "In ICML",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "VariationalMT",
+      "raw": "Biao Zhang, Deyi Xiong, and Jinsong Su. 2016. Variational neural machine translation. volume abs/1605.07869",
+      "authors": "Biao Zhang, Deyi Xiong, and Jinsong Su. 2016",
+      "title": "Variational neural machine translation",
+      "venue": "volume abs/1605.07869",
+      "year": 2016,
+      "arxivId": "1605.07869",
+      "doi": null
+    },
+    {
+      "key": "Zhao2017AdversariallyRA",
+      "raw": "Junbo Jake Zhao, Yoon Kim, Kelly Zhang, Alexander M. Rush, and Yann LeCun. 2017. Adversarially regularized autoencoders for generating discrete structures. CoRR, abs/1706.04223",
+      "authors": "Junbo Jake Zhao, Yoon Kim, Kelly Zhang, Alexander M. Rush, and Yann LeCun. 2017",
+      "title": "Adversarially regularized autoencoders for generating discrete structures",
+      "venue": "CoRR, abs/1706.04223",
+      "year": 2017,
+      "arxivId": "1706.04223",
+      "doi": null
+    },
+    {
+      "key": "Zhao2017LearningDD",
+      "raw": "Tiancheng Zhao, Ran Zhao, and Maxine Esk\\'enazi. 2017. Learning discourse-level diversity for neural dialog models using conditional variational autoencoders. In ACL",
+      "authors": "Tiancheng Zhao, Ran Zhao, and Maxine Esk\\'enazi. 2017",
+      "title": "Learning discourse-level diversity for neural dialog models using conditional variational autoencoders",
+      "venue": "In ACL",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "\\begin{split}\n\\log p_G(x) \\geq \\mathbb{E}_{p_E(z|x)}[\\log p_G(x|z)] \\\\\n- \\mathrm{KL}(p_E(z|x) \\:||\\: p(z)).\n\\end{split}",
+      "environment": "equation*",
+      "labels": []
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\begin{split}\n\\max_{D} \\mathbb{E}_{p(z)}[\\log p_D(z)] + \\\\\n\\mathbb{E}_{p_E(z|x)p_\\text{data}(x)}\n[\\log (1-p_D(z))].\n\\end{split}",
+      "environment": "equation*",
+      "labels": []
+    },
+    {
+      "ordinal": 2,
+      "latex": "\\max_{E,G} \\mathbb{E}_{p_E(z|x)p_\\text{data}(x)}[\\log p_G(x|z)].",
+      "environment": "equation*",
+      "labels": []
+    },
+    {
+      "ordinal": 3,
+      "latex": "\\max_{E} \\mathbb{E}_{p_E(z|x)p_\\text{data}(x)}[\\log p_D(z)].",
+      "environment": "equation*",
+      "labels": []
+    },
+    {
+      "ordinal": 4,
+      "latex": "\\max_{E,G} \\mathbb{E}_{p_E(z|x)p_\\text{data}(x)}\n[\\log p_G(x|z) + \\lambda\\log p_D(z)].",
+      "environment": "equation*",
+      "labels": []
+    },
+    {
+      "ordinal": 5,
+      "latex": "\\mathbb{E}_{p_\\text{data}(x)}[-\\log p_G(x)].",
+      "environment": "equation",
+      "labels": [
+        "eq:cross-entropy"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "latex": "\\mathbb{E}_{p_G(x)}[-\\log p_\\text{data}(x)].",
+      "environment": "equation",
+      "labels": [
+        "eq:rev-cross-entropy"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 639,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 89.00798797607422,
+            "y0": 288.0297546386719,
+            "x1": 273.26263427734375,
+            "y1": 298.9388427734375
+          },
+          {
+            "x0": 89.00798797607422,
+            "y0": 301.5787658691406,
+            "x1": 273.2626647949219,
+            "y1": 312.48785400390625
+          },
+          {
+            "x0": 89.00798797607422,
+            "y0": 315.1287536621094,
+            "x1": 199.25535583496094,
+            "y1": 326.037841796875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 3981,
+      "numbers": 8,
+      "citations": 14,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 71.99998474121094,
+            "y0": 537.0198974609375,
+            "x1": 290.26922607421875,
+            "y1": 547.928955078125
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 550.5689086914062,
+            "x1": 290.269287109375,
+            "y1": 561.4779663085938
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 564.117919921875,
+            "x1": 138.076416015625,
+            "y1": 575.0269775390625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related work",
+      "chars": 3488,
+      "numbers": 0,
+      "citations": 18,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.2760009765625,
+            "y0": 129.48867797851562,
+            "x1": 465.70880126953125,
+            "y1": 140.3977813720703
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Background",
+      "chars": 645,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 577.77783203125,
+            "x1": 290.2693176269531,
+            "y1": 588.6868896484375
+          },
+          {
+            "x0": 72.0,
+            "y0": 591.3267822265625,
+            "x1": 290.2692565917969,
+            "y1": 602.23583984375
+          },
+          {
+            "x0": 72.0,
+            "y0": 604.8757934570312,
+            "x1": 290.26922607421875,
+            "y1": 615.7848510742188
+          },
+          {
+            "x0": 72.0,
+            "y0": 618.4248046875,
+            "x1": 121.98550415039062,
+            "y1": 629.3338623046875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Variational autoencoder",
+      "chars": 992,
+      "numbers": 2,
+      "citations": 2,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.2760009765625,
+            "y0": 118.66846466064453,
+            "x1": 424.41253662109375,
+            "y1": 129.5775604248047
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Adversarial autoencoder",
+      "chars": 947,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 242.57447814941406,
+            "y0": 388.1838073730469,
+            "x1": 290.26898193359375,
+            "y1": 399.0928955078125
+          },
+          {
+            "x0": 93.81800079345703,
+            "y0": 401.7328186035156,
+            "x1": 151.37442016601562,
+            "y1": 412.64190673828125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Models",
+      "chars": 2827,
+      "numbers": 7,
+      "citations": 6,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 71.99996185302734,
+            "y0": 212.49374389648438,
+            "x1": 290.2691955566406,
+            "y1": 223.40284729003906
+          },
+          {
+            "x0": 71.99996185302734,
+            "y0": 226.04275512695312,
+            "x1": 290.2691955566406,
+            "y1": 236.9518585205078
+          },
+          {
+            "x0": 71.99996185302734,
+            "y0": 239.59176635742188,
+            "x1": 236.4764404296875,
+            "y1": 250.50086975097656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experimental setup",
+      "chars": 962,
+      "numbers": 4,
+      "citations": 2,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.27593994140625,
+            "y0": 518.3261108398438,
+            "x1": 525.5451049804688,
+            "y1": 529.2351684570312
+          },
+          {
+            "x0": 307.27593994140625,
+            "y0": 531.8751220703125,
+            "x1": 525.5452880859375,
+            "y1": 542.7841796875
+          },
+          {
+            "x0": 307.27593994140625,
+            "y0": 545.4241333007812,
+            "x1": 426.2469787597656,
+            "y1": 556.3331909179688
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Sampling evaluation",
+      "chars": 2723,
+      "numbers": 3,
+      "citations": 6,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 71.99998474121094,
+            "y0": 260.3597106933594,
+            "x1": 290.26922607421875,
+            "y1": 271.268798828125
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 273.9087219238281,
+            "x1": 290.269287109375,
+            "y1": 284.81781005859375
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 287.4577331542969,
+            "x1": 290.2692565917969,
+            "y1": 298.3668212890625
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 301.0077209472656,
+            "x1": 290.2692565917969,
+            "y1": 311.91680908203125
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 314.5567321777344,
+            "x1": 290.269287109375,
+            "y1": 325.4658203125
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 328.1057434082031,
+            "x1": 290.2692565917969,
+            "y1": 339.01483154296875
+          },
+          {
+            "x0": 71.99998474121094,
+            "y0": 341.6547546386719,
+            "x1": 110.47638702392578,
+            "y1": 352.5638427734375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Reconstruction evaluation",
+      "chars": 434,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.2760314941406,
+            "y0": 525.2619018554688,
+            "x1": 525.5451049804688,
+            "y1": 536.1709594726562
+          },
+          {
+            "x0": 307.2760314941406,
+            "y0": 538.8109130859375,
+            "x1": 525.5451049804688,
+            "y1": 549.719970703125
+          },
+          {
+            "x0": 307.2760314941406,
+            "y0": 552.3599243164062,
+            "x1": 525.5451049804688,
+            "y1": 563.2689819335938
+          },
+          {
+            "x0": 307.2760314941406,
+            "y0": 565.908935546875,
+            "x1": 328.4833068847656,
+            "y1": 576.8179931640625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Human evaluation",
+      "chars": 1318,
+      "numbers": 11,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.2760925292969,
+            "y0": 686.9468994140625,
+            "x1": 525.545166015625,
+            "y1": 697.85595703125
+          },
+          {
+            "x0": 307.2760925292969,
+            "y0": 700.4959106445312,
+            "x1": 525.54541015625,
+            "y1": 711.4049682617188
+          },
+          {
+            "x0": 307.2760925292969,
+            "y0": 714.044921875,
+            "x1": 495.763427734375,
+            "y1": 724.9539794921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "results",
+      "title": "Results",
+      "chars": 2404,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "results",
+      "title": "Quantitative evaluation",
+      "chars": 2798,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 428.87786865234375,
+            "x1": 177.46917724609375,
+            "y1": 439.7869567871094
+          }
+        ]
+      }
+    },
+    {
+      "kind": "results",
+      "title": "Embedding visualization",
+      "chars": 1307,
+      "numbers": 3,
+      "citations": 1,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 336.9051513671875,
+            "y0": 686.9461669921875,
+            "x1": 525.5452270507812,
+            "y1": 697.855224609375
+          },
+          {
+            "x0": 307.2760009765625,
+            "y0": 700.4961547851562,
+            "x1": 460.1778564453125,
+            "y1": 711.4052124023438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusions",
+      "chars": 796,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.2760009765625,
+            "y0": 507.4776306152344,
+            "x1": 525.545166015625,
+            "y1": 518.38671875
+          },
+          {
+            "x0": 307.2760009765625,
+            "y0": 521.0276489257812,
+            "x1": 427.3741455078125,
+            "y1": 531.9367065429688
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 3,
+      "extends": 2,
+      "contests": 2,
+      "compares": 0,
+      "background": 20,
+      "traversable": 2
+    },
+    "foundation": {
+      "key": "Bowman2016GeneratingSF",
+      "stance": "inherits",
+      "cue": "We employ",
+      "sentence": "We employ KL term annealing and word dropout as in [Bowman et al. 2016].",
+      "section": "Models",
+      "sectionKind": "method",
+      "ordinal": 30,
+      "title": "Generating sentences from a continuous space",
+      "authors": "Samuel R. Bowman, Luke Vilnis, Oriol Vinyals, Andrew M. Dai, Rafal J\\'ozefowicz, and Samy Bengio. 2016",
+      "year": 2016,
+      "arxivId": "1511.06349",
+      "inCorpus": true,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 158.1382293701172,
+            "y0": 355.00482177734375,
+            "x1": 290.2691955566406,
+            "y1": 365.9139099121094
+          },
+          {
+            "x0": 71.99996185302734,
+            "y0": 368.5548095703125,
+            "x1": 174.30548095703125,
+            "y1": 379.4638977050781
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Bowman2016GeneratingSF",
+        "stance": "inherits",
+        "cue": "We employ",
+        "sentence": "We employ KL term annealing and word dropout as in [Bowman et al. 2016].",
+        "section": "Models",
+        "sectionKind": "method",
+        "ordinal": 30,
+        "title": "Generating sentences from a continuous space",
+        "authors": "Samuel R. Bowman, Luke Vilnis, Oriol Vinyals, Andrew M. Dai, Rafal J\\'ozefowicz, and Samy Bengio. 2016",
+        "year": 2016,
+        "arxivId": "1511.06349",
+        "inCorpus": true,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 595.2760009765625,
+          "pageHeight": 841.8900146484375,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 158.1382293701172,
+              "y0": 355.00482177734375,
+              "x1": 290.2691955566406,
+              "y1": 365.9139099121094
+            },
+            {
+              "x0": 71.99996185302734,
+              "y0": 368.5548095703125,
+              "x1": 174.30548095703125,
+              "y1": 379.4638977050781
+            }
+          ]
+        }
+      },
+      {
+        "key": "Makhzani2015AdversarialA",
+        "stance": "contests",
+        "cue": "Unlike",
+        "sentence": "Unlike [Makhzani et al. 2015], we combine the reconstruction and regularization phase in one training objective: We use \u03bb=20 except where stated otherwise.",
+        "section": "Models",
+        "sectionKind": "method",
+        "ordinal": 32,
+        "title": "Adversarial autoencoders",
+        "authors": "Alireza Makhzani, Jonathon Shlens, Navdeep Jaitly, and Ian J. Goodfellow. 2015",
+        "year": 2015,
+        "arxivId": "1511.05644",
+        "inCorpus": true,
+        "anchor": null
+      },
+      {
+        "key": "Zhao2017AdversariallyRA",
+        "stance": "contests",
+        "cue": ", these studies do not consider",
+        "sentence": "With the exception of [Zhao et al. 2017], these studies do not consider the reconstruction task. [Bowman et al. 2016] report negative results of variational autoencoders on language modeling, which suggests that the reconstruction error of these models will be high.",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 5,
+        "title": "Adversarially regularized autoencoders for generating discrete structures",
+        "authors": "Junbo Jake Zhao, Yoon Kim, Kelly Zhang, Alexander M. Rush, and Yann LeCun. 2017",
+        "year": 2017,
+        "arxivId": "1706.04223",
+        "inCorpus": false,
+        "anchor": {
+          "page": 0,
+          "pageWidth": 595.2760009765625,
+          "pageHeight": 841.8900146484375,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 412.04693603515625,
+              "y0": 700.2667846679688,
+              "x1": 525.5451049804688,
+              "y1": 711.1758422851562
+            },
+            {
+              "x0": 307.2760009765625,
+              "y0": 713.8157958984375,
+              "x1": 525.5451049804688,
+              "y1": 724.724853515625
+            },
+            {
+              "x0": 307.2760009765625,
+              "y0": 727.3657836914062,
+              "x1": 525.545166015625,
+              "y1": 738.2748413085938
+            },
+            {
+              "x0": 307.2760009765625,
+              "y0": 740.914794921875,
+              "x1": 421.5159912109375,
+              "y1": 751.8238525390625
+            }
+          ]
+        }
+      },
+      {
+        "key": "gans-study",
+        "stance": "extends",
+        "cue": "motivated by",
+        "sentence": "The model is trained on a large news corpus from the English Gigaword.[<https://catalog.ldc.upenn.edu/ldc2003t05>] Fr\u00e9chet distance. In addition, motivated by a comprehensive study of various GAN models [Lucic et al. 2017] where the authors use Fr\u00e9chet Inception Distance [Heusel et al. 2017] extensively and demonstrate that it is superior to the Inception Score [Salimans et al. 2016], we experiment with an equivalent metric for text \u2013 Fr\u00e9chet InferSent Distance (FID) \u2013 to measure the distance between the generative distribution and the data distribution.",
+        "section": "Sampling evaluation",
+        "sectionKind": "experiments",
+        "ordinal": 40,
+        "title": "Are GANs created equal? A large-scale study",
+        "authors": "Mario Lucic, Karol Kurach, Marcin Michalski, Sylvain Gelly, and Olivier Bousquet. 2017",
+        "year": 2017,
+        "arxivId": "1711.10337",
+        "inCorpus": false,
+        "anchor": null
+      },
+      {
+        "key": "heusel17",
+        "stance": "extends",
+        "cue": "inspired by",
+        "sentence": "In particular, we introduce a novel technique for automatically measuring the quality of generated texts \u2013 Fr\u00e9chet InferSent Distance (inspired by the recent work on image generation by [Heusel et al. 2017]).",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 9,
+        "title": "GANs trained by a two time-scale update rule converge to a local Nash equilibrium",
+        "authors": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, and Sepp Hochreiter. 2017",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": null
+      },
+      {
+        "key": "infersent",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "To obtain their embeddings, we use a pre-trained general purpose sentence embedding model, InferSent [Conneau et al. 2017], which encodes each sentence as a 4,096-dimensional vector.",
+        "section": "Sampling evaluation",
+        "sectionKind": "experiments",
+        "ordinal": 44,
+        "title": "Supervised learning of universal sentence representations from natural language inference data",
+        "authors": "Alexis Conneau, Douwe Kiela, Holger Schwenk, Loic Barrault, and Antoine Bordes. 2017",
+        "year": 2017,
+        "arxivId": "1705.02364",
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 595.2760009765625,
+          "pageHeight": 841.8900146484375,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 394.7559814453125,
+              "y0": 377.1258239746094,
+              "x1": 525.5451049804688,
+              "y1": 388.034912109375
+            },
+            {
+              "x0": 307.2760314941406,
+              "y0": 390.6748352050781,
+              "x1": 525.5452270507812,
+              "y1": 401.58392333984375
+            },
+            {
+              "x0": 307.2760314941406,
+              "y0": 404.2238464355469,
+              "x1": 441.20697021484375,
+              "y1": 415.1329345703125
+            }
+          ]
+        }
+      },
+      {
+        "key": "recurrent-dropout",
+        "stance": "inherits",
+        "cue": "we apply",
+        "sentence": "To further regularize the decoder, we apply dropout with a keep probability of 0.4 on the LSTM inputs and states [Gal et al. 2016]. ARAE. Adversarially regularized autoencoders [Zhao et al. 2017] are similar to AAEs, but instead of imposing a prior distribution on the embeddings, they learn a flexible prior and employ adversarial training to match it to the aggregated posterior.",
+        "section": "Models",
+        "sectionKind": "method",
+        "ordinal": 33,
+        "title": "A theoretically grounded application of dropout in recurrent neural networks",
+        "authors": "Yarin Gal and Zoubin Ghahramani. 2016",
+        "year": 2016,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 595.2760009765625,
+          "pageHeight": 841.8900146484375,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 399.55596923828125,
+              "y0": 154.30294799804688,
+              "x1": 525.5451049804688,
+              "y1": 165.21205139160156
+            },
+            {
+              "x0": 307.27593994140625,
+              "y0": 167.85195922851562,
+              "x1": 525.5452270507812,
+              "y1": 178.7610626220703
+            },
+            {
+              "x0": 307.27593994140625,
+              "y0": 181.40097045898438,
+              "x1": 525.545166015625,
+              "y1": 192.31007385253906
+            },
+            {
+              "x0": 307.27593994140625,
+              "y0": 194.94998168945312,
+              "x1": 525.5450439453125,
+              "y1": 205.8590850830078
+            },
+            {
+              "x0": 307.27593994140625,
+              "y0": 208.49899291992188,
+              "x1": 348.1850280761719,
+              "y1": 219.40809631347656
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "We focus on neural generative models from the autoencoder family and their performance on tasks (1) and (2), because we feel that this is an area that hasn't been sufficiently explored and deserves a proper treatment before one moves on to more complex setups.",
+      "anchorText": "We focus on neural generative models from the autoencoder family and their performance on tasks (1) and (2), because we feel that this is an area that hasn't been sufficiently explored and deserves a proper treatment before one moves on to more complex setups.",
+      "kind": "simplifying",
+      "support": "bare",
+      "cue": "We focus on",
+      "section": "Introduction",
+      "sectionKind": "introduction",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 595.2760009765625,
+        "pageHeight": 841.8900146484375,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 152.89097595214844,
+            "y0": 214.88375854492188,
+            "x1": 290.2691650390625,
+            "y1": 225.79286193847656
+          },
+          {
+            "x0": 72.0,
+            "y0": 228.43276977539062,
+            "x1": 290.2691955566406,
+            "y1": 239.3418731689453
+          },
+          {
+            "x0": 72.0,
+            "y0": 241.98178100585938,
+            "x1": 290.26922607421875,
+            "y1": 252.89088439941406
+          },
+          {
+            "x0": 72.0,
+            "y0": 255.53176879882812,
+            "x1": 290.269287109375,
+            "y1": 266.44085693359375
+          },
+          {
+            "x0": 72.0,
+            "y0": 269.0807800292969,
+            "x1": 290.269287109375,
+            "y1": 279.9898681640625
+          },
+          {
+            "x0": 72.0,
+            "y0": 282.6297912597656,
+            "x1": 223.01466369628906,
+            "y1": 293.53887939453125
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "In particular, our contributions are as follows: We focus on several most recent autoencoder models for sentence generation, namely plain (AE), variational (VAE) and adversarially regularized (ARAE) autoencoders [Kingma et al. 2013; Bowman et al. 2016; Zhao et al. 2017], as well as adversarial autoencoders (AAE, [Makhzani et al. 2015]), and compare them on equal footing.",
+      "anchorText": "In particular, our contributions are as follows: We focus on several most recent autoencoder models for sentence generation, namely plain (AE), variational (VAE) and adversarially regularized (ARAE) autoencoders",
+      "kind": "simplifying",
+      "support": "cited",
+      "cue": "We focus on",
+      "section": "Introduction",
+      "sectionKind": "introduction",
+      "cites": [
+        "Kingma2013AutoEncodingVB",
+        "Bowman2016GeneratingSF",
+        "Zhao2017AdversariallyRA",
+        "Makhzani2015AdversarialA"
+      ],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "Meanwhile, the autoencoder is trained in two alternating optimization steps: In the reconstruction phase, we optimize the standard reconstruction objective: In the regularization phase, the encoder is trained to fool the discriminator so that the latter is unable to distinguish the encoder outputs from the samples coming from p(z): Note that p(z) can now be an arbitrary distribution, as long as we can sample from it.",
+      "anchorText": "Meanwhile, the autoencoder is trained in two alternating optimization steps: In the reconstruction phase, we optimize the standard reconstruction objective: In the regularization phase, the encoder is trained to fool the discriminator so that the latter is unable to distinguish the encoder outputs from the samples coming from",
+      "kind": "conditional",
+      "support": "bare",
+      "cue": "as long as",
+      "section": "Adversarial autoencoder",
+      "sectionKind": "related",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 1,
+    "shown": 0,
+    "bare": 2
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 37,
+    "rate": 0.925
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2018-04-21",
+    "authors": [
+      "Ond\u0159ej C\u00edfka",
+      "Aliaksei Severyn",
+      "Enrique Alfonseca",
+      "Katja Filippova"
+    ]
+  }
+}

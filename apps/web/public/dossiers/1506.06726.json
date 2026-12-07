@@ -1,0 +1,3864 @@
+{
+  "id": "1506.06726",
+  "title": "Skip-Thought Vectors",
+  "keystone": null,
+  "codeUrl": "https://github.com/mesnilgr/nbsvm",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1506.06726",
+  "numbers": [
+    {
+      "value": "-0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Non-recurrent weights are initialized from a uniform distribution in [-0.1,0.1].",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 247.80508422851562,
+            "y0": 711.8956298828125,
+            "x1": 504.0030822753906,
+            "y1": 721.8582153320312
+          },
+          {
+            "x0": 107.99992370605469,
+            "y0": 722.3065795898438,
+            "x1": 157.5737762451172,
+            "y1": 732.2691650390625
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Non-recurrent weights are initialized from a uniform distribution in [-0.1,0.1].",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 247.80508422851562,
+            "y0": 711.8956298828125,
+            "x1": 504.0030822753906,
+            "y1": 721.8582153320312
+          },
+          {
+            "x0": 107.99992370605469,
+            "y0": 722.3065795898438,
+            "x1": 157.5737762451172,
+            "y1": 732.2691650390625
+          }
+        ]
+      }
+    },
+    {
+      "value": "15 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "We trained for 15 epochs and saved our model anytime the performance improved on the development set.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 310.97454833984375,
+            "y0": 643.45263671875,
+            "x1": 503.99981689453125,
+            "y1": 653.4152221679688
+          },
+          {
+            "x0": 108.00003814697266,
+            "y0": 653.8636474609375,
+            "x1": 344.552001953125,
+            "y1": 663.8262329101562
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Summary statistics of the BookCorpus dataset . We use this corpus to training our model.",
+      "label": "tab:bookdata",
+      "numericCells": 5,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "# of books",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "# of sentences",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "# of words",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "# of unique words",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "mean # of words per sentence",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "11,038",
+            "value": "11038",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74,004,228",
+            "value": "74004228",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "984,846,357",
+            "value": "984846357",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1,316,420",
+            "value": "1316420",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "13",
+            "value": "13",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "In each example, the first sentence is a query while the second sentence is its nearest neighbour. Nearest neighbours were scored by cosine similarity from a random sample of 500,000 sentences from our corpus.",
+      "label": "tab:nearest",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Query and nearest sentence",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "he ran his hand inside his coat , double-checking that the unopened letter was still there .",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "he slipped his hand between his coat and his shirt , where the folded copies lay in a brown envelope .",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "im sure youll have a glamorous evening , she said , giving an exaggerated wink .",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "im really glad you came to the party tonight , he said , turning to her .",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "although she could tell he had n't been too invested in any of their other chitchat , he seemed genuinely curious about this .",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "although he had n't been following her career with a microscope , he 'd definitely taken notice of her appearances .",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "an annoying buzz started to ring in my ears , becoming louder and louder as my vision began to swim .",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "a weighty pressure landed on my lungs and my vision blurred at the edges , threatening my consciousness altogether .",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "if he had a weapon , he could maybe take out their last imp , and then beat up errol and vanessa .",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          }
+        ],
+        [
+          {
+            "text": "if he could ram them from behind , send them sailing over the far side of the levee , he had a chance of stopping them .",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          }
+        ],
+        [
+          {
+            "text": "then , with a stroke of luck , they saw the pair head together towards the portaloos .",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          }
+        ],
+        [
+          {
+            "text": "then , from out back of the house , they heard a horse scream probably in answer to a pair of sharp spurs digging deep into its flanks .",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          }
+        ],
+        [
+          {
+            "text": "\" i 'll take care of it , \" goodman said , taking the phonebook .",
+            "value": null,
+            "emphasised": false,
+            "block": 7
+          }
+        ],
+        [
+          {
+            "text": "\" i 'll do that , \" julia said , coming in .",
+            "value": null,
+            "emphasised": false,
+            "block": 7
+          }
+        ],
+        [
+          {
+            "text": "he finished rolling up scrolls and , placing them to one side , began the more urgent task of finding ale and tankards .",
+            "value": null,
+            "emphasised": false,
+            "block": 8
+          }
+        ],
+        [
+          {
+            "text": "he righted the table , set the candle on a piece of broken plate , and reached for his flint , steel , and tinder .",
+            "value": null,
+            "emphasised": false,
+            "block": 8
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 147.24267578125,
+            "y0": 266.8394775390625,
+            "x1": 504.0033874511719,
+            "y1": 276.8020935058594
+          },
+          {
+            "x0": 108.0,
+            "y0": 277.25048828125,
+            "x1": 504.0031433105469,
+            "y1": 287.2131042480469
+          },
+          {
+            "x0": 108.0,
+            "y0": 287.6614990234375,
+            "x1": 215.3470001220703,
+            "y1": 297.6241149902344
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 3",
+      "caption": "Nearest neighbours of words after vocabulary expansion. Each query is a word that does not appear in our 20,000 word training vocabulary.",
+      "label": "tab:nnwords",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "choreograph",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "modulation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "vindicate",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "neuronal",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "screwy",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Mykonos",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Tupac",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "choreography",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "transimpedance",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "vindicates",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "synaptic",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "wacky",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Glyfada",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2Pac",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "choreographs",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "harmonics",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "exonerate",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "neural",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "nutty",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Santorini",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Cormega",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "choreographing",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Modulation",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "exculpate",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "axonal",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "iffy",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Dubrovnik",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Biggie",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "rehearse",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "##QAM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "absolve",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "glial",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "loopy",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Seminyak",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Gridlock'd",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "choreographed",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "amplitude",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "undermine",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "neuron",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "zany",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Skiathos",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Nas",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Choreography",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "upmixing",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "invalidate",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "apoptotic",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "kooky",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Hersonissos",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Cent",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "choreographer",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "modulations",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "refute",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "endogenous",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "dodgy",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Kefalonia",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Shakur",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 144.6225128173828,
+            "y0": 178.8324737548828,
+            "x1": 504.00323486328125,
+            "y1": 188.79507446289062
+          },
+          {
+            "x0": 108.0,
+            "y0": 189.2434844970703,
+            "x1": 310.22076416015625,
+            "y1": 199.20608520507812
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 4",
+      "caption": "Left: Test set results on the SICK semantic relatedness subtask. The evaluation metrics are Pearson's , Spearman's , and mean squared error. The first group of results are SemEval 2014 submissions, while the second group are results reported by . Right: Test set results on the Microsoft Paraphrase Corpus. The evaluation metrics are classification accuracy and F1 score. Top: recursive autoencoder variants. Middle: the best published results on this dataset.",
+      "label": "tab:semanticsim-results",
+      "numericCells": 40,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "MSE",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Illinois-LH",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.7993",
+            "value": "0.7993",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.7538",
+            "value": "0.7538",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.3692",
+            "value": "0.3692",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "UNAL-NLP",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.8070",
+            "value": "0.8070",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.7489",
+            "value": "0.7489",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.3550",
+            "value": "0.3550",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Meaning Factory",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.8268",
+            "value": "0.8268",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.7721",
+            "value": "0.7721",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.3224",
+            "value": "0.3224",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ECNU",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.8414",
+            "value": "0.8414",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "--",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "--",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Mean vectors",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7577",
+            "value": "0.7577",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6738",
+            "value": "0.6738",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.4557",
+            "value": "0.4557",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "DT-RNN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7923",
+            "value": "0.7923",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7319",
+            "value": "0.7319",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3822",
+            "value": "0.3822",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "SDT-RNN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7900",
+            "value": "0.7900",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7304",
+            "value": "0.7304",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3848",
+            "value": "0.3848",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8528",
+            "value": "0.8528",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7911",
+            "value": "0.7911",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2831",
+            "value": "0.2831",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Bidirectional LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8567",
+            "value": "0.8567",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.7966",
+            "value": "0.7966",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2736",
+            "value": "0.2736",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Dependency Tree-LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8676",
+            "value": "0.8676",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.8083",
+            "value": "0.8083",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.2532",
+            "value": "0.2532",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "uni-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.8477",
+            "value": "0.8477",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.7780",
+            "value": "0.7780",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.2872",
+            "value": "0.2872",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "bi-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.8405",
+            "value": "0.8405",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.7696",
+            "value": "0.7696",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.2995",
+            "value": "0.2995",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "combine-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.8584",
+            "value": "0.8584",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.7916",
+            "value": "0.7916",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.2687",
+            "value": "0.2687",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "combine-skip+COCO",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.8655",
+            "value": "0.8655",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.7995",
+            "value": "0.7995",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.2561",
+            "value": "0.2561",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 5",
+      "caption": "Left: Test set results on the SICK semantic relatedness subtask. The evaluation metrics are Pearson's , Spearman's , and mean squared error. The first group of results are SemEval 2014 submissions, while the second group are results reported by . Right: Test set results on the Microsoft Paraphrase Corpus. The evaluation metrics are classification accuracy and F1 score. Top: recursive autoencoder variants. Middle: the best published results on this dataset.",
+      "label": "tab:semanticsim-results",
+      "numericCells": 21,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Acc",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "F1",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "feats",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "73.2",
+            "value": "73.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RAE+DP",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "72.6",
+            "value": "72.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RAE+feats",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74.2",
+            "value": "74.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "RAE+DP+feats",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76.8",
+            "value": "76.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "83.6",
+            "value": "83.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FHS",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.0",
+            "value": "75.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.7",
+            "value": "82.7",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "PE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "76.1",
+            "value": "76.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.7",
+            "value": "82.7",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "WDDP",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.6",
+            "value": "75.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "83.0",
+            "value": "83.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "MTMETRICS",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "77.4",
+            "value": "77.4",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "84.1",
+            "value": "84.1",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "uni-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "73.0",
+            "value": "73.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "81.9",
+            "value": "81.9",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "bi-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "71.2",
+            "value": "71.2",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "81.2",
+            "value": "81.2",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "combine-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "73.0",
+            "value": "73.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "82.0",
+            "value": "82.0",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "combine-skip + feats",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "75.8",
+            "value": "75.8",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "83.0",
+            "value": "83.0",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 6",
+      "caption": "Example predictions from the SICK test set. GT is the ground truth relatedness, scored between 1 and 5. The last few results show examples where slight changes in sentence structure result in large changes in relatedness which our model was unable to score correctly.",
+      "label": "tab:relatedness",
+      "numericCells": 28,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Sentence 1",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Sentence 2",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "GT",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "pred",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "A little girl is looking at a woman in costume",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "A young girl is looking at a woman in costume",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.7",
+            "value": "4.7",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.5",
+            "value": "4.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "A little girl is looking at a woman in costume",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "The little girl is looking at a man in costume",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.8",
+            "value": "3.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.0",
+            "value": "4.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "A little girl is looking at a woman in costume",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "A little girl in costume looks like a woman",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.9",
+            "value": "2.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.5",
+            "value": "3.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "A sea turtle is hunting for fish",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "A sea turtle is hunting for food",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.5",
+            "value": "4.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.5",
+            "value": "4.5",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "A sea turtle is not hunting for fish",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "A sea turtle is hunting for fish",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.4",
+            "value": "3.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.8",
+            "value": "3.8",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "A man is driving a car",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "The car is being driven by a man",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "4.9",
+            "value": "4.9",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "There is no man driving the car",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "A man is driving a car",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3.6",
+            "value": "3.6",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3.5",
+            "value": "3.5",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "A large duck is flying over a rocky stream",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "A duck, which is large, is flying over a rocky stream",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "4.8",
+            "value": "4.8",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "4.9",
+            "value": "4.9",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "A large duck is flying over a rocky stream",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "A large stream is full of rocks, ducks and flies",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "2.7",
+            "value": "2.7",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.1",
+            "value": "3.1",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "A person is performing acrobatics on a motorcycle",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "A person is performing tricks on a motorcycle",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "4.3",
+            "value": "4.3",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "4.4",
+            "value": "4.4",
+            "emphasised": false,
+            "block": 5
+          }
+        ],
+        [
+          {
+            "text": "A person is performing tricks on a motorcycle",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "The performer is tricking a person on a motorcycle",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "2.6",
+            "value": "2.6",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "4.4",
+            "value": "4.4",
+            "emphasised": false,
+            "block": 5
+          }
+        ],
+        [
+          {
+            "text": "Someone is pouring ingredients into a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "Someone is adding ingredients to a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "4.4",
+            "value": "4.4",
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "4.0",
+            "value": "4.0",
+            "emphasised": false,
+            "block": 6
+          }
+        ],
+        [
+          {
+            "text": "Nobody is pouring ingredients into a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "Someone is pouring ingredients into a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "3.5",
+            "value": "3.5",
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "4.2",
+            "value": "4.2",
+            "emphasised": false,
+            "block": 6
+          }
+        ],
+        [
+          {
+            "text": "Someone is pouring ingredients into a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "A man is removing vegetables from a pot",
+            "value": null,
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "2.4",
+            "value": "2.4",
+            "emphasised": false,
+            "block": 6
+          },
+          {
+            "text": "3.6",
+            "value": "3.6",
+            "emphasised": false,
+            "block": 6
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 145.6187744140625,
+            "y0": 241.69447326660156,
+            "x1": 504.0032653808594,
+            "y1": 251.65707397460938
+          },
+          {
+            "x0": 108.0,
+            "y0": 252.10548400878906,
+            "x1": 504.0033874511719,
+            "y1": 262.0680847167969
+          },
+          {
+            "x0": 108.0,
+            "y0": 262.5164794921875,
+            "x1": 444.6163024902344,
+            "y1": 272.4790954589844
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 7",
+      "caption": "Classification accuracies on several standard benchmarks. Results are grouped as follows: (a): bag-of-words models; (b): supervised compositional models; (c) Paragraph Vector (unsupervised learning of sentence representations); (d) ours. Best results overall are bold while best results outside of group (b) are underlined.",
+      "label": "tab:classification",
+      "numericCells": 62,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "MR",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "CR",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "SUBJ",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "MPQA",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "TREC",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "NB-SVM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "79.4",
+            "value": "79.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "81.8",
+            "value": "81.8",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "93.2",
+            "value": "93.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "86.3",
+            "value": "86.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "MNB",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "79.0",
+            "value": "79.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "80.0",
+            "value": "80.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "93.6",
+            "value": "93.6",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "86.3",
+            "value": "86.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "cBoW",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "77.2",
+            "value": "77.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "79.9",
+            "value": "79.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "91.3",
+            "value": "91.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "86.4",
+            "value": "86.4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "87.3",
+            "value": "87.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "GrConv",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "76.3",
+            "value": "76.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "81.3",
+            "value": "81.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "89.5",
+            "value": "89.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "84.5",
+            "value": "84.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "88.4",
+            "value": "88.4",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "RNN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "77.2",
+            "value": "77.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.3",
+            "value": "82.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "93.7",
+            "value": "93.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "90.1",
+            "value": "90.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "90.2",
+            "value": "90.2",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BRNN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.3",
+            "value": "82.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.6",
+            "value": "82.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "94.2",
+            "value": "94.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "90.3",
+            "value": "90.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "91.0",
+            "value": "91.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CNN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "81.5",
+            "value": "81.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "85.0",
+            "value": "85.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "93.4",
+            "value": "93.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "89.6",
+            "value": "89.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "93.6",
+            "value": "93.6",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AdaSent",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "83.1",
+            "value": "83.1",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "86.3",
+            "value": "86.3",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "95.5",
+            "value": "95.5",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "93.3",
+            "value": "93.3",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "92.4",
+            "value": "92.4",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Paragraph-vector",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "74.8",
+            "value": "74.8",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "78.1",
+            "value": "78.1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "90.5",
+            "value": "90.5",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "74.2",
+            "value": "74.2",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "91.8",
+            "value": "91.8",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "uni-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "75.5",
+            "value": "75.5",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "79.3",
+            "value": "79.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "92.1",
+            "value": "92.1",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "86.9",
+            "value": "86.9",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "91.4",
+            "value": "91.4",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "bi-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "73.9",
+            "value": "73.9",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "77.9",
+            "value": "77.9",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "92.5",
+            "value": "92.5",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "83.3",
+            "value": "83.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "89.4",
+            "value": "89.4",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "combine-skip",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "76.5",
+            "value": "76.5",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "80.1",
+            "value": "80.1",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "93.6",
+            "value": "93.6",
+            "emphasised": true,
+            "block": 4
+          },
+          {
+            "text": "87.1",
+            "value": "87.1",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "92.2",
+            "value": "92.2",
+            "emphasised": true,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "combine-skip + NB",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "80.4",
+            "value": "80.4",
+            "emphasised": true,
+            "block": 4
+          },
+          {
+            "text": "81.3",
+            "value": "81.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "93.6",
+            "value": "93.6",
+            "emphasised": true,
+            "block": 4
+          },
+          {
+            "text": "87.5",
+            "value": "87.5",
+            "emphasised": true,
+            "block": 4
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 145.38299560546875,
+            "y0": 500.02398681640625,
+            "x1": 334.7712097167969,
+            "y1": 508.9903869628906
+          },
+          {
+            "x0": 108.0,
+            "y0": 509.4879455566406,
+            "x1": 334.7692565917969,
+            "y1": 518.454345703125
+          },
+          {
+            "x0": 108.0,
+            "y0": 518.9529418945312,
+            "x1": 334.7691955566406,
+            "y1": 527.9193725585938
+          },
+          {
+            "x0": 108.0,
+            "y0": 528.4169311523438,
+            "x1": 334.7691650390625,
+            "y1": 537.3833618164062
+          },
+          {
+            "x0": 108.0,
+            "y0": 537.8819580078125,
+            "x1": 334.7752685546875,
+            "y1": 546.848388671875
+          },
+          {
+            "x0": 108.00000762939453,
+            "y0": 547.345947265625,
+            "x1": 176.71759033203125,
+            "y1": 556.3123779296875
+          }
+        ]
+      }
+    }
+  ],
+  "macros": {
+    "\\fix": "\\marginpar{FIX}",
+    "\\new": "\\marginpar{NEW}"
+  },
+  "references": [
+    {
+      "key": "socher2013recursive",
+      "raw": "Richard Socher, Alex Perelygin, Jean Y Wu, Jason Chuang, Christopher D Manning, Andrew Y Ng, and Christopher Potts. Recursive deep models for semantic compositionality over a sentiment treebank. In EMNLP, 2013",
+      "authors": "Richard Socher, Alex Perelygin, Jean Y Wu, Jason Chuang, Christopher D Manning, Andrew Y Ng, and Christopher Potts",
+      "title": "Recursive deep models for semantic compositionality over a sentiment treebank",
+      "venue": "In EMNLP, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hochreiter1997long",
+      "raw": "Sepp Hochreiter and J\\\"urgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735--1780, 1997",
+      "authors": "Sepp Hochreiter and J\\\"urgen Schmidhuber",
+      "title": "Long short-term memory",
+      "venue": "Neural computation, 9(8):1735--1780, 1997",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kalchbrenner2014convolutional",
+      "raw": "Nal Kalchbrenner, Edward Grefenstette, and Phil Blunsom. A convolutional neural network for modelling sentences. ACL, 2014",
+      "authors": "Nal Kalchbrenner, Edward Grefenstette, and Phil Blunsom",
+      "title": "A convolutional neural network for modelling sentences",
+      "venue": "ACL, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kim2014convolutional",
+      "raw": "Yoon Kim. Convolutional neural networks for sentence classification. EMNLP, 2014",
+      "authors": "Yoon Kim",
+      "title": "Convolutional neural networks for sentence classification",
+      "venue": "EMNLP, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cho2014properties",
+      "raw": "Kyunghyun Cho, Bart van Merri\\\"enboer, Dzmitry Bahdanau, and Yoshua Bengio. On the properties of neural machine translation: Encoder-decoder approaches. SSST-8, 2014",
+      "authors": "Kyunghyun Cho, Bart van Merri\\\"enboer, Dzmitry Bahdanau, and Yoshua Bengio",
+      "title": "On the properties of neural machine translation: Encoder-decoder approaches",
+      "venue": "SSST-8, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "zhao2015self",
+      "raw": "Han Zhao, Zhengdong Lu, and Pascal Poupart. Self-adaptive hierarchical sentence model. IJCAI, 2015",
+      "authors": "Han Zhao, Zhengdong Lu, and Pascal Poupart",
+      "title": "Self-adaptive hierarchical sentence model",
+      "venue": "IJCAI, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "le2014distributed",
+      "raw": "Quoc V Le and Tomas Mikolov. Distributed representations of sentences and documents. ICML, 2014",
+      "authors": "Quoc V Le and Tomas Mikolov",
+      "title": "Distributed representations of sentences and documents",
+      "venue": "ICML, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mikolov2013efficient",
+      "raw": "Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR, 2013",
+      "authors": "Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean",
+      "title": "Efficient estimation of word representations in vector space",
+      "venue": "ICLR, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "moviebook15",
+      "raw": "Yukun Zhu, Ryan Kiros, Richard S. Zemel, Ruslan Salakhutdinov, Raquel Urtasun, Antonio Torralba, and Sanja Fidler. Aligning books and movies: Towards story-like visual explanations by watching movies and reading books. In Arxiv, 2015",
+      "authors": "Yukun Zhu, Ryan Kiros, Richard S. Zemel, Ruslan Salakhutdinov, Raquel Urtasun, Antonio Torralba, and Sanja Fidler",
+      "title": "Aligning books and movies: Towards story-like visual explanations by watching movies and reading books",
+      "venue": "In Arxiv, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kalchbrenner2013recurrent",
+      "raw": "Nal Kalchbrenner and Phil Blunsom. Recurrent continuous translation models. In EMNLP, pages 1700--1709, 2013",
+      "authors": "Nal Kalchbrenner and Phil Blunsom",
+      "title": "Recurrent continuous translation models",
+      "venue": "In EMNLP, pages 1700--1709, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cho2014learning",
+      "raw": "Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. EMNLP, 2014",
+      "authors": "Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio",
+      "title": "Learning phrase representations using rnn encoder-decoder for statistical machine translation",
+      "venue": "EMNLP, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "sutskever2014sequence",
+      "raw": "Ilya Sutskever, Oriol Vinyals, and Quoc VV Le. Sequence to sequence learning with neural networks. In NIPS, 2014",
+      "authors": "Ilya Sutskever, Oriol Vinyals, and Quoc VV Le",
+      "title": "Sequence to sequence learning with neural networks",
+      "venue": "In NIPS, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bahdanau2014neural",
+      "raw": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. ICLR, 2015",
+      "authors": "Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio",
+      "title": "Neural machine translation by jointly learning to align and translate",
+      "venue": "ICLR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "chung2014empirical",
+      "raw": "Junyoung Chung, Caglar Gulcehre, KyungHyun Cho, and Yoshua Bengio. Empirical evaluation of gated recurrent neural networks on sequence modeling. NIPS Deep Learning Workshop, 2014",
+      "authors": "Junyoung Chung, Caglar Gulcehre, KyungHyun Cho, and Yoshua Bengio",
+      "title": "Empirical evaluation of gated recurrent neural networks on sequence modeling",
+      "venue": "NIPS Deep Learning Workshop, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mikolov2013exploiting",
+      "raw": "Tomas Mikolov, Quoc V Le, and Ilya Sutskever. Exploiting similarities among languages for machine translation. arXiv preprint arXiv:1309.4168, 2013",
+      "authors": "Tomas Mikolov, Quoc V Le, and Ilya Sutskever",
+      "title": "Exploiting similarities among languages for machine translation",
+      "venue": "arXiv preprint 2013",
+      "year": 2013,
+      "arxivId": "1309.4168",
+      "doi": null
+    },
+    {
+      "key": "saxe2013exact",
+      "raw": "Andrew M Saxe, James L McClelland, and Surya Ganguli. Exact solutions to the nonlinear dynamics of learning in deep linear neural networks. ICLR, 2014",
+      "authors": "Andrew M Saxe, James L McClelland, and Surya Ganguli",
+      "title": "Exact solutions to the nonlinear dynamics of learning in deep linear neural networks",
+      "venue": "ICLR, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kingma2014adam",
+      "raw": "Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. ICLR, 2015",
+      "authors": "Diederik Kingma and Jimmy Ba",
+      "title": "Adam: A method for stochastic optimization",
+      "venue": "ICLR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lai2014illinois",
+      "raw": "Alice Lai and Julia Hockenmaier. Illinois-lh: A denotational and distributional approach to semantics. SemEval 2014, 2014",
+      "authors": "Alice Lai and Julia Hockenmaier",
+      "title": "Illinois-lh: A denotational and distributional approach to semantics",
+      "venue": "SemEval 2014, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "jimenez2014unal",
+      "raw": "Sergio Jimenez, George Duenas, Julia Baquero, Alexander Gelbukh, Av Juan Dios B\\'atiz, and Av Mendiz\\'abal. Unal-nlp: Combining soft cardinality features for semantic textual similarity, relatedness and entailment. SemEval 2014, 2014",
+      "authors": "Sergio Jimenez, George Duenas, Julia Baquero, Alexander Gelbukh, Av Juan Dios B\\'atiz, and Av Mendiz\\'abal",
+      "title": "Unal-nlp: Combining soft cardinality features for semantic textual similarity, relatedness and entailment",
+      "venue": "SemEval 2014, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bjerva2014meaning",
+      "raw": "Johannes Bjerva, Johan Bos, Rob van der Goot, and Malvina Nissim. The meaning factory: Formal semantics for recognizing textual entailment and determining semantic similarity. SemEval 2014, page 642, 2014",
+      "authors": "Johannes Bjerva, Johan Bos, Rob van der Goot, and Malvina Nissim",
+      "title": "The meaning factory: Formal semantics for recognizing textual entailment and determining semantic similarity",
+      "venue": "SemEval 2014, page 642, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "zhao2014ecnu",
+      "raw": "Jiang Zhao, Tian Tian Zhu, and Man Lan. Ecnu: One stone two birds: Ensemble of heterogenous measures for semantic relatedness and textual entailment. SemEval 2014, 2014",
+      "authors": "Jiang Zhao, Tian Tian Zhu, and Man Lan",
+      "title": "Ecnu: One stone two birds: Ensemble of heterogenous measures for semantic relatedness and textual entailment",
+      "venue": "SemEval 2014, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "tai2015improved",
+      "raw": "Kai Sheng Tai, Richard Socher, and Christopher D Manning. Improved semantic representations from tree-structured long short-term memory networks. ACL, 2015",
+      "authors": "Kai Sheng Tai, Richard Socher, and Christopher D Manning",
+      "title": "Improved semantic representations from tree-structured long short-term memory networks",
+      "venue": "ACL, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "socher2014grounded",
+      "raw": "Richard Socher, Andrej Karpathy, Quoc V Le, Christopher D Manning, and Andrew Y Ng. Grounded compositional semantics for finding and describing images with sentences. TACL, 2014",
+      "authors": "Richard Socher, Andrej Karpathy, Quoc V Le, Christopher D Manning, and Andrew Y Ng",
+      "title": "Grounded compositional semantics for finding and describing images with sentences",
+      "venue": "TACL, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "socher2011dynamic",
+      "raw": "Richard Socher, Eric H Huang, Jeffrey Pennin, Christopher D Manning, and Andrew Y Ng. Dynamic pooling and unfolding recursive autoencoders for paraphrase detection. In NIPS, 2011",
+      "authors": "Richard Socher, Eric H Huang, Jeffrey Pennin, Christopher D Manning, and Andrew Y Ng",
+      "title": "Dynamic pooling and unfolding recursive autoencoders for paraphrase detection",
+      "venue": "In NIPS, 2011",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "finch2005using",
+      "raw": "Andrew Finch, Young-Sook Hwang, and Eiichiro Sumita. Using machine translation evaluation techniques to determine sentence-level semantic equivalence. In IWP, 2005",
+      "authors": "Andrew Finch, Young-Sook Hwang, and Eiichiro Sumita",
+      "title": "Using machine translation evaluation techniques to determine sentence-level semantic equivalence",
+      "venue": "In IWP, 2005",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "das2009paraphrase",
+      "raw": "Dipanjan Das and Noah A Smith. Paraphrase identification as probabilistic quasi-synchronous recognition. In ACL, 2009",
+      "authors": "Dipanjan Das and Noah A Smith",
+      "title": "Paraphrase identification as probabilistic quasi-synchronous recognition",
+      "venue": "In ACL, 2009",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wan2006using",
+      "raw": "Stephen Wan, Mark Dras, Robert Dale, and C\\'ecile Paris. Using dependency-based features to take the \u201cpara-farce\u201d out of paraphrase. In Proceedings of the Australasian Language Technology Workshop, 2006",
+      "authors": "Stephen Wan, Mark Dras, Robert Dale, and C\\'ecile Paris",
+      "title": "Using dependency-based features to take the \u201cpara-farce\u201d out of paraphrase",
+      "venue": "In Proceedings of the Australasian Language Technology Workshop, 2006",
+      "year": 2006,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "madnani2012re",
+      "raw": "Nitin Madnani, Joel Tetreault, and Martin Chodorow. Re-examining machine translation metrics for paraphrase identification. In NAACL, 2012",
+      "authors": "Nitin Madnani, Joel Tetreault, and Martin Chodorow",
+      "title": "Re-examining machine translation metrics for paraphrase identification",
+      "venue": "In NAACL, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "marelli2014semeval",
+      "raw": "Marco Marelli, Luisa Bentivogli, Marco Baroni, Raffaella Bernardi, Stefano Menini, and Roberto Zamparelli. Semeval-2014 task 1: Evaluation of compositional distributional semantic models on full sentences through semantic relatedness and textual entailment. SemEval-2014, 2014",
+      "authors": "Marco Marelli, Luisa Bentivogli, Marco Baroni, Raffaella Bernardi, Stefano Menini, and Roberto Zamparelli",
+      "title": "Semeval-2014 task 1: Evaluation of compositional distributional semantic models on full sentences through semantic relatedness and textual entailment",
+      "venue": "SemEval-2014, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "dolan2004unsupervised",
+      "raw": "Bill Dolan, Chris Quirk, and Chris Brockett. Unsupervised construction of large paraphrase corpora: Exploiting massively parallel news sources. In Proceedings of the 20th international conference on Computational Linguistics, 2004",
+      "authors": "Bill Dolan, Chris Quirk, and Chris Brockett",
+      "title": "Unsupervised construction of large paraphrase corpora: Exploiting massively parallel news sources",
+      "venue": "In Proceedings of the 20th international conference on Computational Linguistics, 2004",
+      "year": 2004,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Karpathy15",
+      "raw": "A. Karpathy and L. Fei-Fei. Deep visual-semantic alignments for generating image descriptions. In CVPR, 2015",
+      "authors": "A. Karpathy and L. Fei-Fei",
+      "title": "Deep visual-semantic alignments for generating image descriptions",
+      "venue": "In CVPR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "klein2015associating",
+      "raw": "Benjamin Klein, Guy Lev, Gil Sadeh, and Lior Wolf. Associating neural word embeddings with deep image representations using fisher vectors. In CVPR, 2015",
+      "authors": "Benjamin Klein, Guy Lev, Gil Sadeh, and Lior Wolf",
+      "title": "Associating neural word embeddings with deep image representations using fisher vectors",
+      "venue": "In CVPR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mao2014deep",
+      "raw": "Junhua Mao, Wei Xu, Yi Yang, Jiang Wang, and Alan Yuille. Deep captioning with multimodal recurrent neural networks (m-rnn). ICLR, 2015",
+      "authors": "Junhua Mao, Wei Xu, Yi Yang, Jiang Wang, and Alan Yuille",
+      "title": "Deep captioning with multimodal recurrent neural networks (m-rnn)",
+      "venue": "ICLR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lin2014microsoft",
+      "raw": "Tsung-Yi Lin, Michael Maire, Serge Belongie, James Hays, Pietro Perona, Deva Ramanan, Piotr Doll\\'ar, and C Lawrence Zitnick. Microsoft coco: Common objects in context. In ECCV, pages 740--755. 2014",
+      "authors": "Tsung-Yi Lin, Michael Maire, Serge Belongie, James Hays, Pietro Perona, Deva Ramanan, Piotr Doll\\'ar, and C Lawrence Zitnick",
+      "title": "Microsoft coco: Common objects in context",
+      "venue": "In ECCV, pages 740--755. 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "simonyan2014very",
+      "raw": "Karen Simonyan and Andrew Zisserman. Very deep convolutional networks for large-scale image recognition. ICLR, 2015",
+      "authors": "Karen Simonyan and Andrew Zisserman",
+      "title": "Very deep convolutional networks for large-scale image recognition",
+      "venue": "ICLR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "pang2005seeing",
+      "raw": "Bo Pang and Lillian Lee. Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales. In ACL, pages 115--124, 2005",
+      "authors": "Bo Pang and Lillian Lee",
+      "title": "Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales",
+      "venue": "In ACL, pages 115--124, 2005",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hu2004mining",
+      "raw": "Minqing Hu and Bing Liu. Mining and summarizing customer reviews. In Proceedings of the tenth ACM SIGKDD international conference on Knowledge discovery and data mining, pages 168--177, 2004",
+      "authors": "Minqing Hu and Bing Liu",
+      "title": "Mining and summarizing customer reviews",
+      "venue": "In Proceedings of the tenth ACM SIGKDD international conference on Knowledge discovery and data mining, pages 168--177, 2004",
+      "year": 2004,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "pang2004sentimental",
+      "raw": "Bo Pang and Lillian Lee. A sentimental education: Sentiment analysis using subjectivity summarization based on minimum cuts. In ACL, 2004",
+      "authors": "Bo Pang and Lillian Lee",
+      "title": "A sentimental education: Sentiment analysis using subjectivity summarization based on minimum cuts",
+      "venue": "In ACL, 2004",
+      "year": 2004,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wiebe2005annotating",
+      "raw": "Janyce Wiebe, Theresa Wilson, and Claire Cardie. Annotating expressions of opinions and emotions in language. Language resources and evaluation, 2005",
+      "authors": "Janyce Wiebe, Theresa Wilson, and Claire Cardie",
+      "title": "Annotating expressions of opinions and emotions in language",
+      "venue": "Language resources and evaluation, 2005",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "li2002learning",
+      "raw": "Xin Li and Dan Roth. Learning question classifiers. In Proceedings of the 19th international conference on Computational linguistics, 2002",
+      "authors": "Xin Li and Dan Roth",
+      "title": "Learning question classifiers",
+      "venue": "In Proceedings of the 19th international conference on Computational linguistics, 2002",
+      "year": 2002,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wang2012baselines",
+      "raw": "Sida Wang and Christopher D Manning. Baselines and bigrams: Simple, good sentiment and topic classification. In ACL, 2012",
+      "authors": "Sida Wang and Christopher D Manning",
+      "title": "Baselines and bigrams: Simple, good sentiment and topic classification",
+      "venue": "In ACL, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "van2008visualizing",
+      "raw": "Laurens Van der Maaten and Geoffrey Hinton. Visualizing data using t-sne. JMLR, 2008",
+      "authors": "Laurens Van der Maaten and Geoffrey Hinton",
+      "title": "Visualizing data using t-sne",
+      "venue": "JMLR, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "{\\bf r}^t &=& \\sigma ( {\\bf W}_r {\\bf x}^t + {\\bf U}_r {\\bf h}^{t-1} ) \\\\\n{\\bf z}^t &=& \\sigma ( {\\bf W}_z {\\bf x}^t + {\\bf U}_z {\\bf h}^{t-1} ) \\\\\n\\bar{{\\bf h}}^t &=& \\text{tanh} ( {\\bf W} {\\bf x}^t + {\\bf U} ( {\\bf r}^t \\odot {\\bf h}^{t-1} )) \\\\\n{\\bf h}^t &=& (1 - {\\bf z}^t) \\odot {\\bf h}^{t-1} + {\\bf z}^t \\odot \\bar{{\\bf h}}^t",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 1,
+      "latex": "{\\bf r}^t &=& \\sigma ( {\\bf W}_r^d {\\bf x}^{t-1} + {\\bf U}_r^d {\\bf h}^{t-1} + {\\bf C}_r {\\bf h}_i ) \\\\\n{\\bf z}^t &=& \\sigma ( {\\bf W}_z^d {\\bf x}^{t-1} + {\\bf U}_z^d {\\bf h}^{t-1} + {\\bf C}_z {\\bf h}_i ) \\\\\n\\bar{{\\bf h}}^t &=& \\text{tanh} ( {\\bf W}^d {\\bf x}^{t-1} + {\\bf U}^d ( {\\bf r}^t \\odot {\\bf h}^{t-1} ) + {\\bf C} {\\bf h}_i) \\\\\n{\\bf h}^t_{i+1} &=& (1 - {\\bf z}^t) \\odot {\\bf h}^{t-1} + {\\bf z}^t \\odot \\bar{{\\bf h}}^t",
+      "environment": "eqnarray",
+      "labels": []
+    },
+    {
+      "ordinal": 2,
+      "latex": "P(w_{i+1}^t | w_{i+1}^{<t}, {\\bf h}_i) \\propto \\text{exp} ( {\\bf v}_{w_{i+1}^t} {\\bf h}^t_{i+1} )",
+      "environment": "equation",
+      "labels": []
+    },
+    {
+      "ordinal": 3,
+      "latex": "\\sum_t \\text{log} P(w_{i+1}^t | w_{i+1}^{<t}, {\\bf h}_i) + \\sum_t \\text{log} P(w_{i-1}^t | w_{i-1}^{<t}, {\\bf h}_i)",
+      "environment": "equation",
+      "labels": []
+    },
+    {
+      "ordinal": 4,
+      "latex": "\\small{\n\n\n\\sum_{\\bf x} \\sum_k \\text{max}\\{0, \\alpha - s({\\bf Ux}, {\\bf Vy}) + s({\\bf Ux}, {\\bf Vy}_k)\\} + \\sum_{\\bf y} \\sum_k \\text{max}\\{0, \\alpha - s({\\bf Vy}, {\\bf Ux}) + s({\\bf Vy}, {\\bf Ux}_k)\\}, }\n\\nonumber",
+      "environment": "eqnarray",
+      "labels": [
+        "eq:rank"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 951,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 143.86605834960938,
+            "y0": 279.85260009765625,
+            "x1": 468.1385498046875,
+            "y1": 289.8152160644531
+          },
+          {
+            "x0": 143.86605834960938,
+            "y0": 290.2626037597656,
+            "x1": 202.26683044433594,
+            "y1": 300.2252197265625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 4207,
+      "numbers": 7,
+      "citations": 10,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00006103515625,
+            "y0": 450.0787048339844,
+            "x1": 504.00323486328125,
+            "y1": 460.04132080078125
+          },
+          {
+            "x0": 108.00006103515625,
+            "y0": 460.48870849609375,
+            "x1": 466.4143981933594,
+            "y1": 470.4513244628906
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Approach",
+      "chars": 2551,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "method",
+      "title": "Inducing skip-thought vectors",
+      "chars": 3721,
+      "numbers": 1,
+      "citations": 9,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00003051757812,
+            "y0": 527.0225830078125,
+            "x1": 384.4023742675781,
+            "y1": 536.9851684570312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Vocabulary expansion",
+      "chars": 1994,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 266.939453125,
+            "x1": 504.0030822753906,
+            "y1": 276.9020690917969
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 1104,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99993896484375,
+            "y0": 460.4176025390625,
+            "x1": 504.00311279296875,
+            "y1": 470.3802185058594
+          },
+          {
+            "x0": 107.99993896484375,
+            "y0": 470.82861328125,
+            "x1": 251.62071228027344,
+            "y1": 480.7912292480469
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Details of training",
+      "chars": 2167,
+      "numbers": 12,
+      "citations": 2,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99994659423828,
+            "y0": 649.4306030273438,
+            "x1": 439.53521728515625,
+            "y1": 659.3931884765625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Semantic relatedness",
+      "chars": 6308,
+      "numbers": 12,
+      "citations": 5,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00006103515625,
+            "y0": 533.66357421875,
+            "x1": 455.585205078125,
+            "y1": 543.6261596679688
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Paraphrase detection",
+      "chars": 1739,
+      "numbers": 7,
+      "citations": 3,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00009155273438,
+            "y0": 575.0096435546875,
+            "x1": 504.0032958984375,
+            "y1": 584.9722290039062
+          },
+          {
+            "x0": 108.00009155273438,
+            "y0": 585.420654296875,
+            "x1": 121.83814239501953,
+            "y1": 595.3832397460938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Image-sentence ranking",
+      "chars": 3728,
+      "numbers": 10,
+      "citations": 8,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 324.32049560546875,
+            "x1": 420.4669494628906,
+            "y1": 334.2831115722656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Classification benchmarks",
+      "chars": 2724,
+      "numbers": 4,
+      "citations": 6,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 248.53150939941406,
+            "x1": 504.0033264160156,
+            "y1": 258.4941101074219
+          },
+          {
+            "x0": 108.0,
+            "y0": 258.9425048828125,
+            "x1": 413.2340393066406,
+            "y1": 268.9051208496094
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Visualizing skip-thoughts and generating stories",
+      "chars": 2121,
+      "numbers": 1,
+      "citations": 1,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99998474121094,
+            "y0": 647.8355712890625,
+            "x1": 271.19732666015625,
+            "y1": 657.7981567382812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 732,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 255.60047912597656,
+            "x1": 504.003173828125,
+            "y1": 265.5630798339844
+          },
+          {
+            "x0": 108.0,
+            "y0": 266.011474609375,
+            "x1": 252.3979949951172,
+            "y1": 275.9740905761719
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Acknowledgments",
+      "chars": 260,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 375.9615478515625,
+            "x1": 371.4707946777344,
+            "y1": 385.9241638183594
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 12,
+      "extends": 1,
+      "contests": 0,
+      "compares": 1,
+      "background": 18,
+      "traversable": 3
+    },
+    "foundation": {
+      "key": "chung2014empirical",
+      "stance": "inherits",
+      "cue": "we use",
+      "sentence": "In our model, we use an RNN encoder with GRU [Chung et al. 2014] activations and an RNN decoder with a conditional GRU.",
+      "section": "Inducing skip-thought vectors",
+      "sectionKind": "method",
+      "ordinal": 14,
+      "title": "Empirical evaluation of gated recurrent neural networks on sequence modeling",
+      "authors": "Junyoung Chung, Caglar Gulcehre, KyungHyun Cho, and Yoshua Bengio",
+      "year": 2014,
+      "arxivId": "1412.3555",
+      "inCorpus": true,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 300.1685791015625,
+            "y0": 610.310546875,
+            "x1": 504.003173828125,
+            "y1": 620.2731323242188
+          },
+          {
+            "x0": 108.00003051757812,
+            "y0": 620.7215576171875,
+            "x1": 131.12322998046875,
+            "y1": 630.6841430664062
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Karpathy15",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "For development and testing we use the same splits as[Karpathy et al. 2015].",
+        "section": "Image-sentence ranking",
+        "sectionKind": "experiments",
+        "ordinal": 30,
+        "title": "Deep visual-semantic alignments for generating image descriptions",
+        "authors": "A. Karpathy and L. Fei-Fei",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 146.7644805908203,
+              "y0": 397.19757080078125,
+              "x1": 361.1296691894531,
+              "y1": 407.1601867675781
+            }
+          ]
+        }
+      },
+      {
+        "key": "chung2014empirical",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "In our model, we use an RNN encoder with GRU [Chung et al. 2014] activations and an RNN decoder with a conditional GRU.",
+        "section": "Inducing skip-thought vectors",
+        "sectionKind": "method",
+        "ordinal": 14,
+        "title": "Empirical evaluation of gated recurrent neural networks on sequence modeling",
+        "authors": "Junyoung Chung, Caglar Gulcehre, KyungHyun Cho, and Yoshua Bengio",
+        "year": 2014,
+        "arxivId": "1412.3555",
+        "inCorpus": true,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 300.1685791015625,
+              "y0": 610.310546875,
+              "x1": 504.003173828125,
+              "y1": 620.2731323242188
+            },
+            {
+              "x0": 108.00003051757812,
+              "y0": 620.7215576171875,
+              "x1": 131.12322998046875,
+              "y1": 630.6841430664062
+            }
+          ]
+        }
+      },
+      {
+        "key": "hu2004mining",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use 5 datasets: movie review sentiment (MR) [Pang et al. 2005], customer product reviews (CR) [Hu et al. 2004], subjectivity/objectivity classification (SUBJ) [Pang et al. 2004], opinion polarity (MPQA) [Wiebe et al. 2005] and question-type classification (TREC) [Li et al. 2002].",
+        "section": "Classification benchmarks",
+        "sectionKind": "experiments",
+        "ordinal": 38,
+        "title": "Mining and summarizing customer reviews",
+        "authors": "Minqing Hu and Bing Liu",
+        "year": 2004,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 464.4617004394531,
+              "y0": 275.3315124511719,
+              "x1": 504.0032043457031,
+              "y1": 285.29412841796875
+            },
+            {
+              "x0": 108.0,
+              "y0": 285.7425231933594,
+              "x1": 275.2421875,
+              "y1": 295.70513916015625
+            }
+          ]
+        }
+      },
+      {
+        "key": "kingma2014adam",
+        "stance": "inherits",
+        "cue": "We used",
+        "sentence": "We used the Adam algorithm [Kingma et al. 2015] for optimization.",
+        "section": "Details of training",
+        "sectionKind": "experiments",
+        "ordinal": 20,
+        "title": "Adam: A method for stochastic optimization",
+        "authors": "Diederik Kingma and Jimmy Ba",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 187.02337646484375,
+              "y0": 329.4864807128906,
+              "x1": 305.4388122558594,
+              "y1": 339.4490966796875
+            }
+          ]
+        }
+      },
+      {
+        "key": "klein2015associating",
+        "stance": "compares",
+        "cue": "on par with",
+        "sentence": "Using skip-thought vectors for sentences, we get performance that is on par with both [Karpathy et al. 2015] and [Klein et al. 2015] except for R@1 on image annotation, where other methods perform much better.",
+        "section": "Image-sentence ranking",
+        "sectionKind": "experiments",
+        "ordinal": 35,
+        "title": "Associating neural word embeddings with deep image representations using fisher vectors",
+        "authors": "Benjamin Klein, Guy Lev, Gil Sadeh, and Lior Wolf",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 278.594970703125,
+              "y0": 670.2516479492188,
+              "x1": 503.9986267089844,
+              "y1": 680.2142333984375
+            },
+            {
+              "x0": 108.00004577636719,
+              "y0": 680.6626586914062,
+              "x1": 226.18637084960938,
+              "y1": 690.625244140625
+            }
+          ]
+        }
+      },
+      {
+        "key": "lin2014microsoft",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "For this experiment, we use the Microsoft COCO dataset[Lin et al. 2014] which is the largest publicly available dataset of images with high-quality sentence descriptions.",
+        "section": "Image-sentence ranking",
+        "sectionKind": "experiments",
+        "ordinal": 29,
+        "title": "Microsoft coco: Common objects in context",
+        "authors": "Tsung-Yi Lin, Michael Maire, Serge Belongie, James Hays, Pietro Perona, Deva Ramanan, Piotr Doll\\'ar, and C Lawrence Zitnick",
+        "year": 2014,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 277.0830078125,
+              "y0": 334.73150634765625,
+              "x1": 504.0010681152344,
+              "y1": 344.6941223144531
+            },
+            {
+              "x0": 108.00001525878906,
+              "y0": 345.14251708984375,
+              "x1": 269.1152038574219,
+              "y1": 355.1051330566406
+            }
+          ]
+        }
+      },
+      {
+        "key": "mikolov2013efficient",
+        "stance": "inherits",
+        "cue": "Using",
+        "sentence": "Using pre-trained word2vec representations learned with a continuous bag-of-words model [Mikolov et al. 2013], we learn a linear mapping from a word in word2vec space to a word in the encoder's vocabulary space.",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 8,
+        "title": "Efficient estimation of word representations in vector space",
+        "authors": "Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean",
+        "year": 2013,
+        "arxivId": "1301.3781",
+        "inCorpus": true,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 442.38458251953125,
+              "y0": 421.5115966796875,
+              "x1": 504.00323486328125,
+              "y1": 431.4742126464844
+            },
+            {
+              "x0": 108.00003051757812,
+              "y0": 431.922607421875,
+              "x1": 483.6995849609375,
+              "y1": 441.8852233886719
+            }
+          ]
+        }
+      },
+      {
+        "key": "mikolov2013exploiting",
+        "stance": "extends",
+        "cue": "Inspired by",
+        "sentence": "Inspired by [Mikolov et al. 2013], which learned linear mappings between translation word spaces, we solve an un-regularized L2 linear regression loss for the matrix W.",
+        "section": "Vocabulary expansion",
+        "sectionKind": "method",
+        "ordinal": 18,
+        "title": "Exploiting similarities among languages for machine translation",
+        "authors": "Tomas Mikolov, Quoc V Le, and Ilya Sutskever",
+        "year": 2013,
+        "arxivId": "1309.4168",
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 278.3755798339844,
+              "y0": 318.9945068359375,
+              "x1": 503.9984436035156,
+              "y1": 328.9571228027344
+            },
+            {
+              "x0": 107.9999008178711,
+              "y0": 329.4045104980469,
+              "x1": 439.28607177734375,
+              "y1": 339.36712646484375
+            }
+          ]
+        }
+      },
+      {
+        "key": "pang2004sentimental",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use 5 datasets: movie review sentiment (MR) [Pang et al. 2005], customer product reviews (CR) [Hu et al. 2004], subjectivity/objectivity classification (SUBJ) [Pang et al. 2004], opinion polarity (MPQA) [Wiebe et al. 2005] and question-type classification (TREC) [Li et al. 2002].",
+        "section": "Classification benchmarks",
+        "sectionKind": "experiments",
+        "ordinal": 39,
+        "title": "A sentimental education: Sentiment analysis using subjectivity summarization based on minimum cuts",
+        "authors": "Bo Pang and Lillian Lee",
+        "year": 2004,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 464.4617004394531,
+              "y0": 275.3315124511719,
+              "x1": 504.0032043457031,
+              "y1": 285.29412841796875
+            },
+            {
+              "x0": 108.0,
+              "y0": 285.7425231933594,
+              "x1": 275.2421875,
+              "y1": 295.70513916015625
+            }
+          ]
+        }
+      },
+      {
+        "key": "pang2005seeing",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use 5 datasets: movie review sentiment (MR) [Pang et al. 2005], customer product reviews (CR) [Hu et al. 2004], subjectivity/objectivity classification (SUBJ) [Pang et al. 2004], opinion polarity (MPQA) [Wiebe et al. 2005] and question-type classification (TREC) [Li et al. 2002].",
+        "section": "Classification benchmarks",
+        "sectionKind": "experiments",
+        "ordinal": 37,
+        "title": "Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales",
+        "authors": "Bo Pang and Lillian Lee",
+        "year": 2005,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 464.4617004394531,
+              "y0": 275.3315124511719,
+              "x1": 504.0032043457031,
+              "y1": 285.29412841796875
+            },
+            {
+              "x0": 108.0,
+              "y0": 285.7425231933594,
+              "x1": 275.2421875,
+              "y1": 295.70513916015625
+            }
+          ]
+        }
+      },
+      {
+        "key": "simonyan2014very",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "For our experiments, we represent images using 4096-dimensional OxfordNet features from their 19-layer model [Simonyan et al. 2015].",
+        "section": "Image-sentence ranking",
+        "sectionKind": "experiments",
+        "ordinal": 33,
+        "title": "Very deep convolutional networks for large-scale image recognition",
+        "authors": "Karen Simonyan and Andrew Zisserman",
+        "year": 2015,
+        "arxivId": "1409.1556",
+        "inCorpus": true,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 193.93739318847656,
+              "y0": 496.8736572265625,
+              "x1": 504.00323486328125,
+              "y1": 506.8362731933594
+            },
+            {
+              "x0": 108.0,
+              "y0": 507.28466796875,
+              "x1": 246.79898071289062,
+              "y1": 517.2472534179688
+            }
+          ]
+        }
+      },
+      {
+        "key": "socher2011dynamic",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "We report experiments in two settings: one using the features as above and the other incorporating basic statistics between sentence pairs, the same features used by [Socher et al. 2011].",
+        "section": "Paraphrase detection",
+        "sectionKind": "experiments",
+        "ordinal": 27,
+        "title": "Dynamic pooling and unfolding recursive autoencoders for paraphrase detection",
+        "authors": "Richard Socher, Eric H Huang, Jeffrey Pennin, Christopher D Manning, and Andrew Y Ng",
+        "year": 2011,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 437.632568359375,
+              "y0": 664.274658203125,
+              "x1": 504.00335693359375,
+              "y1": 674.2372436523438
+            },
+            {
+              "x0": 108.00009155273438,
+              "y0": 674.6856689453125,
+              "x1": 504.0033264160156,
+              "y1": 684.6482543945312
+            },
+            {
+              "x0": 108.00009155273438,
+              "y0": 685.0966796875,
+              "x1": 307.3218994140625,
+              "y1": 695.0592651367188
+            }
+          ]
+        }
+      },
+      {
+        "key": "tai2015improved",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "To predict a score, we use the same setup as [Tai et al. 2015].",
+        "section": "Semantic relatedness",
+        "sectionKind": "experiments",
+        "ordinal": 24,
+        "title": "Improved semantic representations from tree-structured long short-term memory networks",
+        "authors": "Kai Sheng Tai, Richard Socher, and Christopher D Manning",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 355.7598876953125,
+              "y0": 297.9294738769531,
+              "x1": 504.0033874511719,
+              "y1": 307.89208984375
+            },
+            {
+              "x0": 108.0,
+              "y0": 309.54046630859375,
+              "x1": 140.438232421875,
+              "y1": 319.5030822753906
+            }
+          ]
+        }
+      },
+      {
+        "key": "van2008visualizing",
+        "stance": "inherits",
+        "cue": "we applied",
+        "sentence": "As a final experiment, we applied t-SNE [Maaten et al. 2008] to skip-thought vectors extracted from TREC, SUBJ and SICK datasets and the visualizations are shown in Figure [ref].",
+        "section": "Visualizing skip-thoughts and generating stories",
+        "sectionKind": "experiments",
+        "ordinal": 43,
+        "title": "Visualizing data using t-sne",
+        "authors": "Laurens Van der Maaten and Geoffrey Hinton",
+        "year": 2008,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 293.4238586425781,
+              "y0": 647.8355712890625,
+              "x1": 504.00323486328125,
+              "y1": 657.7981567382812
+            },
+            {
+              "x0": 107.99998474121094,
+              "y0": 658.24658203125,
+              "x1": 355.1422119140625,
+              "y1": 668.2091674804688
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "While we use RNNs for our model, any encoder and decoder can be used so long as we can backpropagate through it.",
+      "anchorText": "While we use RNNs for our model, any encoder and decoder can be used so long as we can backpropagate through it.",
+      "kind": "conditional",
+      "support": "bare",
+      "cue": "so long as",
+      "section": "Inducing skip-thought vectors",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 147.89028930664062,
+            "y0": 651.9535522460938,
+            "x1": 504.0033874511719,
+            "y1": 661.9161376953125
+          },
+          {
+            "x0": 108.00003051757812,
+            "y0": 662.3645629882812,
+            "x1": 226.3656463623047,
+            "y1": 672.3271484375
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We assume the vocabulary of \ud835\udcb1_w2v is much larger than that of \ud835\udcb1_rnn.",
+      "anchorText": "We assume the vocabulary of",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "We assume",
+      "section": "Vocabulary expansion",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 207.24742126464844,
+            "y0": 298.1724853515625,
+            "x1": 325.4337158203125,
+            "y1": 308.1351013183594
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "Combined with the results of [Klein et al. 2015], it also highlights that simple, scalable embedding techniques perform very well provided that high-quality image and sentence vectors are available.",
+      "anchorText": ", it also highlights that simple, scalable embedding techniques perform very well provided that high-quality image and sentence vectors are available.",
+      "kind": "conditional",
+      "support": "cited",
+      "cue": "provided that",
+      "section": "Image-sentence ranking",
+      "sectionKind": "experiments",
+      "cites": [
+        "klein2015associating"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 183.19778442382812,
+            "y0": 711.8956909179688,
+            "x1": 504.0032958984375,
+            "y1": 721.8582763671875
+          },
+          {
+            "x0": 108.00004577636719,
+            "y0": 722.3067016601562,
+            "x1": 398.3201599121094,
+            "y1": 732.269287109375
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We believe our model for learning skip-thought vectors only scratches the surface of possible objectives.",
+      "anchorText": "We believe our model for learning skip-thought vectors only scratches the surface of possible objectives.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "We believe",
+      "section": "Conclusion",
+      "sectionKind": "conclusion",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 303.22149658203125,
+            "x1": 504.003173828125,
+            "y1": 313.1841125488281
+          },
+          {
+            "x0": 108.0,
+            "y0": 313.63250732421875,
+            "x1": 128.9114990234375,
+            "y1": 323.5951232910156
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 4,
+    "cited": 1,
+    "shown": 0,
+    "bare": 3
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2015-06-22",
+    "authors": [
+      "Ryan Kiros",
+      "Yukun Zhu",
+      "Ruslan Salakhutdinov",
+      "Richard S. Zemel",
+      "Antonio Torralba",
+      "Raquel Urtasun",
+      "Sanja Fidler"
+    ]
+  }
+}

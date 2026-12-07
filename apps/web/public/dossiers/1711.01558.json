@@ -1,0 +1,1270 @@
+{
+  "id": "1711.01558",
+  "title": "Wasserstein Auto-Encoders",
+  "keystone": null,
+  "codeUrl": "https://github.com/tolstikhin/wae",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1711.01558",
+  "numbers": [],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "FID (smaller is better) and sharpness (larger is better) scores for samples of various models for CelebA.",
+      "label": "t:fid",
+      "numericCells": 7,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Algorithm",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "FID",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Sharpness",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "VAE",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "63",
+            "value": "63",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "WAE-MMD",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "55",
+            "value": "55",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "WAE-GAN",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "42",
+            "value": "42",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "bigVAE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "45",
+            "value": "45",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "bigWAE-MMD",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "37",
+            "value": "37",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "bigWAE-GAN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "35",
+            "value": "35",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "---",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "True data",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "2",
+            "value": "2",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 9,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 405.1225280761719,
+            "y0": 312.05718994140625,
+            "x1": 541.4534301757812,
+            "y1": 322.96630859375
+          },
+          {
+            "x0": 357.18798828125,
+            "y0": 325.606201171875,
+            "x1": 541.4426879882812,
+            "y1": 336.51531982421875
+          },
+          {
+            "x0": 357.18798828125,
+            "y0": 339.15521240234375,
+            "x1": 538.0062866210938,
+            "y1": 350.0643310546875
+          }
+        ]
+      }
+    }
+  ],
+  "macros": {
+    "\\ilya": "{\\color{cyan} Ilya: #1}",
+    "\\mg": "{\\color{magenta}#1}",
+    "\\bs": "{\\color{green} B: #1}",
+    "\\olivier": "{\\color{blue} Olivier: #1}",
+    "\\sylvain": "{\\color{sylvain} Sylvain: #1}",
+    "\\todo": "{\\color{red} TODO: #1}",
+    "\\oo": "\\text{\\sf 1}_{[#1]}",
+    "\\p": "\\mathbb{P}\\left[#1 \\right]",
+    "\\pp": "\\mathbb{P}_{#1}\\left[#2 \\right]",
+    "\\e": "\\mathbb{E}\\left[#1 \\right]",
+    "\\ee": "\\mathbb{E}_{#1}\\left[#2 \\right]",
+    "\\var": "\\text{\\sf Var}\\left[#1 \\right]",
+    "\\halmos": "\\rule[-0.4mm]{2.0mm}{3.2mm}",
+    "\\independent": "\\protect\\mathpalette{\\protect\\independenT}{\\perp}",
+    "\\fix": "\\marginpar{FIX}",
+    "\\new": "\\marginpar{NEW}",
+    "\\algorithmicensure": "\\textbf{Output:}"
+  },
+  "references": [
+    {
+      "key": "KW14",
+      "raw": "D. P. Kingma and M. Welling. Auto-encoding variational Bayes. In ICLR, 2014",
+      "authors": "D. P. Kingma and M. Welling",
+      "title": "Auto-encoding variational Bayes",
+      "venue": "In ICLR, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "MSJ+16",
+      "raw": "A. Makhzani, J. Shlens, N. Jaitly, and I. Goodfellow. Adversarial autoencoders. In ICLR, 2016",
+      "authors": "A. Makhzani, J. Shlens, N. Jaitly, and I. Goodfellow",
+      "title": "Adversarial autoencoders",
+      "venue": "In ICLR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "goodfellow2014generative",
+      "raw": "Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. Generative adversarial nets. In NIPS, pages 2672--2680, 2014",
+      "authors": "Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio",
+      "title": "Generative adversarial nets",
+      "venue": "In NIPS, pages 2672--2680, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "BGT+17",
+      "raw": "O. Bousquet, S. Gelly, I. Tolstikhin, C. J. Simon-Gabriel, and B. Sch\\\"olkopf. From optimal transport to generative modeling: the VEGAN cookbook, 2017",
+      "authors": "O. Bousquet, S. Gelly, I. Tolstikhin, C. J. Simon-Gabriel, and B. Sch\\\"olkopf",
+      "title": "From optimal transport to generative modeling: the VEGAN cookbook, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "AB17",
+      "raw": "M. Arjovsky, S. Chintala, and L. Bottou. Wasserstein GAN, 2017",
+      "authors": "M. Arjovsky, S. Chintala, and L. Bottou",
+      "title": "Wasserstein GAN, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "V03",
+      "raw": "C. Villani. Topics in Optimal Transportation. AMS Graduate Studies in Mathematics, 2003",
+      "authors": "C. Villani",
+      "title": "Topics in Optimal Transportation",
+      "venue": "AMS Graduate Studies in Mathematics, 2003",
+      "year": 2003,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nowozin2016f",
+      "raw": "Sebastian Nowozin, Botond Cseke, and Ryota Tomioka. f-GAN: Training generative neural samplers using variational divergence minimization. In NIPS, 2016",
+      "authors": "Sebastian Nowozin, Botond Cseke, and Ryota Tomioka",
+      "title": "f-GAN: Training generative neural samplers using variational divergence minimization",
+      "venue": "In NIPS, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "GAA+17",
+      "raw": "I. Gulrajani, F. Ahmed, M. Arjovsky, V. Domoulin, and A. Courville. Improved training of wasserstein GANs, 2017",
+      "authors": "I. Gulrajani, F. Ahmed, M. Arjovsky, V. Domoulin, and A. Courville",
+      "title": "Improved training of wasserstein GANs, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Gretton12",
+      "raw": "A. Gretton, K. M. Borgwardt, M. J. Rasch, B. Sch\\\"olkopf, and A. J. Smola. A kernel two-sample test. Journal of Machine Learning Research, 13:723--773, 2012",
+      "authors": "A. Gretton, K. M. Borgwardt, M. J. Rasch, B. Sch\\\"olkopf, and A. J. Smola",
+      "title": "A kernel two-sample test",
+      "venue": "Journal of Machine Learning Research, 13:723--773, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "LM08",
+      "raw": "F. Liese and K.-J. Miescke. Statistical Decision Theory. Springer, 2008",
+      "authors": "F. Liese and K.-J. Miescke",
+      "title": "Statistical Decision Theory",
+      "venue": "Springer, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "MNG17",
+      "raw": "L. Mescheder, S. Nowozin, and A. Geiger. Adversarial variational bayes: Unifying variational autoencoders and generative adversarial networks, 2017",
+      "authors": "L. Mescheder, S. Nowozin, and A. Geiger",
+      "title": "Adversarial variational bayes: Unifying variational autoencoders and generative adversarial networks, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "BCV13",
+      "raw": "Y. Bengio, A. Courville, and P. Vincent. Representation learning: A review and new perspectives. Pattern Analysis and Machine Intelligence, 35, 2013",
+      "authors": "Y. Bengio, A. Courville, and P. Vincent",
+      "title": "Representation learning: A review and new perspectives",
+      "venue": "Pattern Analysis and Machine Intelligence, 35, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "HJ16",
+      "raw": "M. D. Hoffman and M. Johnson. Elbo surgery: yet another way to carve up the variational evidence lower bound. In NIPS Workshop on Advances in Approximate Bayesian Inference, 2016",
+      "authors": "M. D. Hoffman and M. Johnson",
+      "title": "Elbo surgery: yet another way to carve up the variational evidence lower bound",
+      "venue": "In NIPS Workshop on Advances in Approximate Bayesian Inference, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ZSE17",
+      "raw": "S. Zhao, J. Song, and S. Ermon. InfoVAE: Information maximizing variational autoencoders, 2017",
+      "authors": "S. Zhao, J. Song, and S. Ermon",
+      "title": "InfoVAE: Information maximizing variational autoencoders, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "GCPB16",
+      "raw": "A. Genevay, M. Cuturi, G. Peyr\\'e, and F. R. Bach. Stochastic optimization for large-scale optimal transport. In Advances in Neural Information Processing Systems, pages 3432--3440, 2016",
+      "authors": "A. Genevay, M. Cuturi, G. Peyr\\'e, and F. R. Bach",
+      "title": "Stochastic optimization for large-scale optimal transport",
+      "venue": "In Advances in Neural Information Processing Systems, pages 3432--3440, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "C13",
+      "raw": "M. Cuturi. Sinkhorn distances: Lightspeed computation of optimal transport. In Advances in Neural Information Processing Systems, pages 2292--2300, 2013",
+      "authors": "M. Cuturi",
+      "title": "Sinkhorn distances: Lightspeed computation of optimal transport",
+      "venue": "In Advances in Neural Information Processing Systems, pages 2292--2300, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "chizat2015unbalanced",
+      "raw": "Lenaic Chizat, Gabriel Peyr\\'e, Bernhard Schmitzer, and Fran cois-Xavier Vialard. Unbalanced optimal transport: geometry and kantorovich formulation. arXiv preprint arXiv:1508.05216, 2015",
+      "authors": "Lenaic Chizat, Gabriel Peyr\\'e, Bernhard Schmitzer, and Fran cois-Xavier Vialard",
+      "title": "Unbalanced optimal transport: geometry and kantorovich formulation",
+      "venue": "arXiv preprint 2015",
+      "year": 2015,
+      "arxivId": "1508.05216",
+      "doi": null
+    },
+    {
+      "key": "liero2015optimal",
+      "raw": "Matthias Liero, Alexander Mielke, and Giuseppe Savar\\'e. Optimal entropy-transport problems and a new hellinger-kantorovich distance between positive measures. arXiv preprint arXiv:1508.07941, 2015",
+      "authors": "Matthias Liero, Alexander Mielke, and Giuseppe Savar\\'e",
+      "title": "Optimal entropy-transport problems and a new hellinger-kantorovich distance between positive measures",
+      "venue": "arXiv preprint 2015",
+      "year": 2015,
+      "arxivId": "1508.07941",
+      "doi": null
+    },
+    {
+      "key": "EBGAN17",
+      "raw": "J. Zhao, M. Mathieu, and Y. LeCun. Energy-based generative adversarial network. In ICLR, 2017",
+      "authors": "J. Zhao, M. Mathieu, and Y. LeCun",
+      "title": "Energy-based generative adversarial network",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ALI17",
+      "raw": "V. Dumoulin, I. Belghazi, B. Poole, A. Lamb, M. Arjovsky, O. Mastropietro, and A. Courville. Adversarially learned inference. In ICLR, 2017",
+      "authors": "V. Dumoulin, I. Belghazi, B. Poole, A. Lamb, M. Arjovsky, O. Mastropietro, and A. Courville",
+      "title": "Adversarially learned inference",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "AGE17",
+      "raw": "D. Ulyanov, A. Vedaldi, and V. Lempitsky. It takes (only) two: Adversarial generator-encoder networks, 2017",
+      "authors": "D. Ulyanov, A. Vedaldi, and V. Lempitsky",
+      "title": "It takes (only) two: Adversarial generator-encoder networks, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "BEGAN17",
+      "raw": "D. Berthelot, T. Schumm, and L. Metz. Began: Boundary equilibrium generative adversarial networks, 2017",
+      "authors": "D. Berthelot, T. Schumm, and L. Metz",
+      "title": "Began: Boundary equilibrium generative adversarial networks, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "LSZ15",
+      "raw": "Y. Li, K. Swersky, and R. Zemel. Generative moment matching networks. In ICML, 2015",
+      "authors": "Y. Li, K. Swersky, and R. Zemel",
+      "title": "Generative moment matching networks",
+      "venue": "In ICML, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DRG15",
+      "raw": "G. K. Dziugaite, D. M. Roy, and Z. Ghahramani. Training generative neural networks via maximum mean discrepancy optimization. In UAI, 2015",
+      "authors": "G. K. Dziugaite, D. M. Roy, and Z. Ghahramani",
+      "title": "Training generative neural networks via maximum mean discrepancy optimization",
+      "venue": "In UAI, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "RRS15",
+      "raw": "R. Reddi, A. Ramdas, A. Singh, B. Poczos, and L. Wasserman. On the high-dimensional power of a linear-time two sample test under mean-shift alternatives. In AISTATS, 2015",
+      "authors": "R. Reddi, A. Ramdas, A. Singh, B. Poczos, and L. Wasserman",
+      "title": "On the high-dimensional power of a linear-time two sample test under mean-shift alternatives",
+      "venue": "In AISTATS, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "MMDGAN17",
+      "raw": "C. L. Li, W. C. Chang, Y. Cheng, Y. Yang, and B. Poczos. Mmd gan: Towards deeper understanding of moment matching network, 2017",
+      "authors": "C. L. Li, W. C. Chang, Y. Cheng, Y. Yang, and B. Poczos",
+      "title": "Mmd gan: Towards deeper understanding of moment matching network, 2017",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mnist",
+      "raw": "Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. Gradient-based learning applied to document recognition. In Proceedings of the IEEE, volume 86(11), pages 2278--2324, 1998",
+      "authors": "Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner",
+      "title": "Gradient-based learning applied to document recognition",
+      "venue": "In Proceedings of the IEEE, volume 86(11), pages 2278--2324, 1998",
+      "year": 1998,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "celeba2015",
+      "raw": "Ziwei Liu, Ping Luo, Xiaogang Wang, and Xiaoou Tang. Deep learning face attributes in the wild. In Proceedings of International Conference on Computer Vision (ICCV), 2015",
+      "authors": "Ziwei Liu, Ping Luo, Xiaogang Wang, and Xiaoou Tang",
+      "title": "Deep learning face attributes in the wild",
+      "venue": "In Proceedings of International Conference on Computer Vision (ICCV), 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "KL14",
+      "raw": "D. P. Kingma and J. Lei. Adam: A method for stochastic optimization, 2014",
+      "authors": "D. P. Kingma and J. Lei",
+      "title": "Adam: A method for stochastic optimization, 2014",
+      "venue": "",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "RMC16",
+      "raw": "A. Radford, L. Metz, and S. Chintala. Unsupervised representation learning with deep convolutional generative adversarial networks. In ICLR, 2016",
+      "authors": "A. Radford, L. Metz, and S. Chintala",
+      "title": "Unsupervised representation learning with deep convolutional generative adversarial networks",
+      "venue": "In ICLR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "IS15",
+      "raw": "S. Ioffe and C. Szegedy. Batch normalization: Accelerating deep network training by reducing internal covariate shift, 2015",
+      "authors": "S. Ioffe and C. Szegedy",
+      "title": "Batch normalization: Accelerating deep network training by reducing internal covariate shift, 2015",
+      "venue": "",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "heusel2017gans",
+      "raw": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, G\\\"unter Klambauer, and Sepp Hochreiter. GANs trained by a two time-scale update rule converge to a nash equilibrium. arXiv preprint arXiv:1706.08500, 2017",
+      "authors": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, G\\\"unter Klambauer, and Sepp Hochreiter",
+      "title": "GANs trained by a two time-scale update rule converge to a nash equilibrium",
+      "venue": "arXiv preprint 2017",
+      "year": 2017,
+      "arxivId": "1706.08500",
+      "doi": null
+    },
+    {
+      "key": "He2016",
+      "raw": "K. He, X. Zhang, S. Ren, and J. Sun. Identity mappings in deep residual networks. In ECCV, 2016",
+      "authors": "K. He, X. Zhang, S. Ren, and J. Sun",
+      "title": "Identity mappings in deep residual networks",
+      "venue": "In ECCV, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "PAS+16",
+      "raw": "B. Poole, A. Alemi, J. Sohl-Dickstein, and A. Angelova. Improved generator objectives for GANs, 2016",
+      "authors": "B. Poole, A. Alemi, J. Sohl-Dickstein, and A. Angelova",
+      "title": "Improved generator objectives for GANs, 2016",
+      "venue": "",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "W_c(P_X,P_G):=\\inf_{\\Gamma\\in \\mathcal{P}(X\\sim P_X,Y\\sim P_G)} \\E_{(X,Y)\\sim\\Gamma}[c(X,Y)]\\,,",
+      "environment": "equation",
+      "labels": [
+        "eq:ot"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "W_{1}(P_X,P_G) = \\sup_{f\\in \\mathcal{F}_L} \\E_{X\\sim P_X}[f(X)] - \\E_{Y \\sim P_G}[ f(Y)] ,",
+      "environment": "equation",
+      "labels": [
+        "eq:KRD"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "p_G(x):= \\int_{\\Z} p_G(x|z)p_z(z) d z,\\quad \\forall x\\in\\X,",
+      "environment": "equation",
+      "labels": [
+        "eq:latent-var"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "latex": "D_\\POT(P_X,P_G):=\n\\inf_{Q(Z|X)\\in\\mathcal{Q}} \\E_{P_X} \\E_{Q(Z|X)} \\bigl[c\\bigl(X,G(Z)\\bigr)\\bigr] + \\lambda \\cdot \\mathcal{D}_Z(Q_Z, P_Z),",
+      "environment": "equation",
+      "labels": [
+        "eq:wae-obj"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "latex": "D_\\GAN(P_X, P_G) = \n\\sup_{T\\in\\mathcal{T}}\n\\E_{X\\sim P_X}[\\log T(X)] + \\E_{Z\\sim P_Z}\\bigl[\\log\\bigl(1 - T(G(Z))\\bigr)\\bigr]",
+      "environment": "equation",
+      "labels": [
+        "eq:GAN"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "latex": "D_\\VAE(P_X,P_G) = \n\\inf_{Q(Z|X)\\in\\mathcal{Q}} \n\\E_{P_X}\\left[\nD_\\KL\\bigl(Q(Z|X), P_Z\\bigr)\n-\n\\E_{Q(Z|X)}[\\log p_G(X|Z)]\n\\,\n\\right]",
+      "environment": "equation",
+      "labels": [
+        "eq:VAE"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "latex": "D_\\AVB(P_X, P_G) = \n\\inf_{Q_e(Z|X)\\in\\mathcal{Q}} \n\\E_{P_X}\\left[\nD_\\fGAN\\bigl(Q_e(Z|X), P_Z\\bigr)\n-\n\\E_{Q_e(Z|X)}[\\log p_G(X|Z)]\\,\n\\right].",
+      "environment": "equation",
+      "labels": [
+        "eq:obj-AVB"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "latex": "D_\\AAE(P_X, P_G) = \n\\inf_{Q(Z|X)\\in\\mathcal{Q}} \n\n\n\nD_\\GAN(Q_Z, P_Z)\n-\n\\E_{P_X}\\E_{Q(Z|X)}[\\log p_G(X|Z)],",
+      "environment": "equation",
+      "labels": [
+        "eq:obj-AAE"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "latex": "W_c(P_X, P_G) \n\\leq\nW_c^\\dagger(P_X, P_G)\n\\bydef \\inf_{P\\in \\mathcal{P}_{X,Y}} \\ee{(X, Y)\\sim P}{c(X,Y)}.",
+      "environment": "equation",
+      "labels": [
+        "eq:thm-main-ub"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "latex": "W_c^\\dagger(P_X, P_G)\n&=\n\\inf_{P\\in \\mathcal{P}_{X,Y,Z}} \\ee{(X, Y,Z)\\sim P}{c(X,Y)}\\\\\n&=\n\\inf_{P\\in \\mathcal{P}_{X,Y,Z}} \\E_{P_Z} \\E_{X\\sim P(X|Z)} \\E_{Y\\sim P(Y|Z)} [c(X,Y)]\\\\\n&=\n\\inf_{P\\in \\mathcal{P}_{X,Y,Z}} \\E_{P_Z} \\E_{X\\sim P(X|Z)} \\bigl[c\\bigl(X,G(Z)\\bigr)\\bigr]\\\\\n&=\n\\inf_{P\\in \\mathcal{P}_{X,Z}} \\E_{(X,Z)\\sim P} \\bigl[c\\bigl(X,G(Z)\\bigr)\\bigr].",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 10,
+      "latex": "W_c(P_X, P_G)\n\\leq\nW_c^\\dagger(P_X, P_G)\n=\n\\sum_{i=1}^d \\sigma^2_i\n+\n\\inf_{P\\in \\mathcal{P}(X\\sim P_X, Z\\sim P_Z)} \\E_{(X,Z)\\sim P}\\bigl[\\| X - G(Z)\\|^2\\bigr].",
+      "environment": "equation",
+      "labels": [
+        "eq:upper-bound-gauss"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "latex": "W_c^\\dagger(P_X, P_G)\n=\n\\inf_{P\\in \\mathcal{P}_{X,Y,Z}} \\E_{P_Z} \\E_{X\\sim P(X|Z)} \\E_{Y\\sim P(Y|Z)} \\bigl[\\|X - Y\\|^2\\bigr].",
+      "environment": "equation",
+      "labels": [
+        "eq:proof-gauss"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "latex": "&\\E_{Y\\sim P(Y|Z)} \\bigl[\\|X - Y\\|^2\\bigr]\n=\n\\E_{Y\\sim P(Y|Z)} \\bigl[\\|X - G(Z) + G(Z) - Y\\|^2\\bigr]\\\\\n&=\n\\|X - G(Z)\\|^2\n+\n\\E_{Y\\sim P(Y|Z)} \\bigl[\\langle\nX - G(Z), G(Z) - Y\n\\rangle\\bigr]\n+\n\\E_{Y\\sim P(Y|Z)}\\|G(Z) - Y\\|^2\\\\\n&=\n\\|X - G(Z)\\|^2 + \\sum_{i=1}^d \\sigma_i^2.",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 13,
+      "latex": "x\\in\\R^{28 \\times 28} &\\to \\mathrm{Conv}_{128} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{256} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{512} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{1024} \\to \\mathrm{BN} \\to \\mathrm{ReLU} \\to \\mathrm{FC}_8",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 14,
+      "latex": "z \\in \\R^8 &\\to \\mathrm{FC}_{7 \\times 7 \\times 1024}\\\\\n&\\to \\mathrm{FSConv}_{512} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FSConv}_{256} \\to \\mathrm{BN} \\to \\mathrm{ReLU} \\to \\mathrm{FSConv}_{1}",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 15,
+      "latex": "z \\in \\R^8\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU} \\to \\mathrm{FC}_{1}",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 16,
+      "latex": "x\\in\\R^{64 \\times 64 \\times 3} &\\to \\mathrm{Conv}_{128} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{256} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{512} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{Conv}_{1024} \\to \\mathrm{BN} \\to \\mathrm{ReLU} \\to \\mathrm{FC}_{64}",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 17,
+      "latex": "z \\in \\R^{64} &\\to \\mathrm{FC}_{8 \\times 8 \\times 1024}\\\\\n&\\to \\mathrm{FSConv}_{512} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FSConv}_{256} \\to \\mathrm{BN} \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FSConv}_{128} \\to \\mathrm{BN} \\to \\mathrm{ReLU} \\to \\mathrm{FSConv}_{1}",
+      "environment": "align*",
+      "labels": []
+    },
+    {
+      "ordinal": 18,
+      "latex": "z \\in \\R^{64}\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU}\\\\\n&\\to \\mathrm{FC}_{512}  \\to \\mathrm{ReLU} \\to \\mathrm{FC}_{1}",
+      "environment": "align*",
+      "labels": []
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 770,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 121.41697692871094,
+            "y0": 258.4359130859375,
+            "x1": 514.21240234375,
+            "y1": 268.39849853515625
+          },
+          {
+            "x0": 106.47297668457031,
+            "y0": 270.39093017578125,
+            "x1": 276.1957702636719,
+            "y1": 280.353515625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 5188,
+      "numbers": 0,
+      "citations": 13,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.1999740600586,
+            "y0": 412.0621032714844,
+            "x1": 541.505615234375,
+            "y1": 422.9712219238281
+          },
+          {
+            "x0": 79.1999740600586,
+            "y0": 425.6111145019531,
+            "x1": 253.57101440429688,
+            "y1": 436.5202331542969
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Proposed method",
+      "chars": 623,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.20008850097656,
+            "y0": 554.2034301757812,
+            "x1": 351.0112609863281,
+            "y1": 565.112548828125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Preliminaries and notations",
+      "chars": 532,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.20011138916016,
+            "y0": 697.9254150390625,
+            "x1": 233.73843383789062,
+            "y1": 708.8345336914062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Optimal transport and its dual formulations",
+      "chars": 639,
+      "numbers": 1,
+      "citations": 1,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19995880126953,
+            "y0": 496.9651794433594,
+            "x1": 541.4429931640625,
+            "y1": 507.8742980957031
+          },
+          {
+            "x0": 79.199951171875,
+            "y0": 510.51422119140625,
+            "x1": 169.9990997314453,
+            "y1": 521.42333984375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Application to generative models: Wasserstein auto-encoders",
+      "chars": 4859,
+      "numbers": 0,
+      "citations": 7,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19999694824219,
+            "y0": 95.02815246582031,
+            "x1": 541.4730834960938,
+            "y1": 105.93724822998047
+          },
+          {
+            "x0": 79.19999694824219,
+            "y0": 108.57716369628906,
+            "x1": 480.6985168457031,
+            "y1": 119.48625946044922
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related work",
+      "chars": 6706,
+      "numbers": 3,
+      "citations": 25,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19999694824219,
+            "y0": 98.78517150878906,
+            "x1": 541.445556640625,
+            "y1": 109.69426727294922
+          },
+          {
+            "x0": 79.19999694824219,
+            "y0": 112.33418273925781,
+            "x1": 147.3054962158203,
+            "y1": 123.24327850341797
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 4354,
+      "numbers": 12,
+      "citations": 7,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19998168945312,
+            "y0": 389.8022766113281,
+            "x1": 265.7880859375,
+            "y1": 400.7113952636719
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 777,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 9,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19990539550781,
+            "y0": 510.94134521484375,
+            "x1": 541.4620361328125,
+            "y1": 521.8504638671875
+          },
+          {
+            "x0": 79.19990539550781,
+            "y0": 524.4904174804688,
+            "x1": 286.3746032714844,
+            "y1": 535.3995361328125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Acknowledgments",
+      "chars": 328,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 10,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 79.19999694824219,
+            "y0": 95.02815246582031,
+            "x1": 541.5383911132812,
+            "y1": 105.93724822998047
+          },
+          {
+            "x0": 79.19999694824219,
+            "y0": 108.57716369628906,
+            "x1": 362.95654296875,
+            "y1": 119.48625946044922
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 4,
+      "extends": 0,
+      "contests": 0,
+      "compares": 1,
+      "background": 28,
+      "traversable": 1
+    },
+    "foundation": {
+      "key": "AB17",
+      "stance": "inherits",
+      "cue": "Following",
+      "sentence": "Following [Arjovsky et al. 2017; Bousquet et al. 2017], we approach generative modeling from the optimal transport (OT) point of view.",
+      "section": "Introduction",
+      "sectionKind": "introduction",
+      "ordinal": 6,
+      "title": "Wasserstein GAN, 2017",
+      "authors": "M. Arjovsky, S. Chintala, and L. Bottou",
+      "year": 2017,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 467.2863464355469,
+            "y0": 588.201171875,
+            "x1": 541.51171875,
+            "y1": 599.1102905273438
+          },
+          {
+            "x0": 79.19998168945312,
+            "y0": 601.7501831054688,
+            "x1": 411.6112060546875,
+            "y1": 612.6593017578125
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "AB17",
+        "stance": "inherits",
+        "cue": "Following",
+        "sentence": "Following [Arjovsky et al. 2017; Bousquet et al. 2017], we approach generative modeling from the optimal transport (OT) point of view.",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 6,
+        "title": "Wasserstein GAN, 2017",
+        "authors": "M. Arjovsky, S. Chintala, and L. Bottou",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 0,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 467.2863464355469,
+              "y0": 588.201171875,
+              "x1": 541.51171875,
+              "y1": 599.1102905273438
+            },
+            {
+              "x0": 79.19998168945312,
+              "y0": 601.7501831054688,
+              "x1": 411.6112060546875,
+              "y1": 612.6593017578125
+            }
+          ]
+        }
+      },
+      {
+        "key": "BGT+17",
+        "stance": "inherits",
+        "cue": "Following",
+        "sentence": "Following [Arjovsky et al. 2017; Bousquet et al. 2017], we approach generative modeling from the optimal transport (OT) point of view.",
+        "section": "Introduction",
+        "sectionKind": "introduction",
+        "ordinal": 6,
+        "title": "From optimal transport to generative modeling: the VEGAN cookbook, 2017",
+        "authors": "O. Bousquet, S. Gelly, I. Tolstikhin, C. J. Simon-Gabriel, and B. Sch\\\"olkopf",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 0,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 467.2863464355469,
+              "y0": 588.201171875,
+              "x1": 541.51171875,
+              "y1": 599.1102905273438
+            },
+            {
+              "x0": 79.19998168945312,
+              "y0": 601.7501831054688,
+              "x1": 411.6112060546875,
+              "y1": 612.6593017578125
+            }
+          ]
+        }
+      },
+      {
+        "key": "KL14",
+        "stance": "inherits",
+        "cue": "We used",
+        "sentence": "We used deterministic encoder-decoder pairs, Adam [Kingma et al. 2014] with \u03b2_1 = 0.5, \u03b2_2 = 0.999, and convolutional deep neural network architectures for encoder mapping \u03bc_\u03d5\u2192 and decoder mapping G_\u03b8\u2192 similar to the DCGAN ones reported by [Radford et al. 2016] with batch normalization [Ioffe et al. 2015].",
+        "section": "Experiments",
+        "sectionKind": "experiments",
+        "ordinal": 45,
+        "title": "Adam: A method for stochastic optimization, 2014",
+        "authors": "D. P. Kingma and J. Lei",
+        "year": 2014,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 79.19989013671875,
+              "y0": 529.5972900390625,
+              "x1": 475.8742980957031,
+              "y1": 540.5064086914062
+            }
+          ]
+        }
+      },
+      {
+        "key": "MSJ+16",
+        "stance": "compares",
+        "cue": "We compare",
+        "sentence": "We compare our algorithm with several other techniques and show that it is a generalization of adversarial auto-encoders (AAE) [Makhzani et al. 2016].",
+        "section": "Abstract",
+        "sectionKind": "abstract",
+        "ordinal": 2,
+        "title": "Adversarial autoencoders",
+        "authors": "A. Makhzani, J. Shlens, N. Jaitly, and I. Goodfellow",
+        "year": 2016,
+        "arxivId": "1511.05644",
+        "inCorpus": true,
+        "anchor": {
+          "page": 0,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 396.2850036621094,
+              "y0": 306.25689697265625,
+              "x1": 514.2222900390625,
+              "y1": 316.219482421875
+            },
+            {
+              "x0": 106.47297668457031,
+              "y0": 318.2118835449219,
+              "x1": 514.2022705078125,
+              "y1": 328.1744689941406
+            },
+            {
+              "x0": 106.47297668457031,
+              "y0": 330.1668701171875,
+              "x1": 135.9523162841797,
+              "y1": 340.12945556640625
+            }
+          ]
+        }
+      },
+      {
+        "key": "heusel2017gans",
+        "stance": "inherits",
+        "cue": "we use",
+        "sentence": "In order to quantitatively assess the quality of the generated images, we use the Fr\u00e9chet Inception Distance introduced by [Heusel et al. 2017] and report the results on CelebA based on 10^4 samples.",
+        "section": "Experiments",
+        "sectionKind": "experiments",
+        "ordinal": 48,
+        "title": "GANs trained by a two time-scale update rule converge to a nash equilibrium",
+        "authors": "Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, G\\\"unter Klambauer, and Sepp Hochreiter",
+        "year": 2017,
+        "arxivId": "1706.08500",
+        "inCorpus": false,
+        "anchor": null
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "This results in a density of the form assuming all involved densities are properly defined.",
+      "anchorText": "This results in a density of the form assuming all involved densities are properly defined.",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "assuming",
+      "section": "Application to generative models: Wasserstein auto-encoders",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "For simplicity we will focus on non-random decoders, i.e. generative models P_G(X|Z) deterministically mapping Z to X = G(Z) for a given map G\u2192.",
+      "anchorText": "For simplicity we will focus on non-random decoders, i.e. generative models",
+      "kind": "simplifying",
+      "support": "bare",
+      "cue": "For simplicity",
+      "section": "Application to generative models: Wasserstein auto-encoders",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 333.9058532714844,
+            "y0": 365.0632629394531,
+            "x1": 541.505859375,
+            "y1": 375.9723815917969
+          },
+          {
+            "x0": 79.20016479492188,
+            "y0": 378.6132507324219,
+            "x1": 229.25485229492188,
+            "y1": 389.5223693847656
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "It is well known that the maximum mean discrepancy performs well when matching high-dimensional standard normal distributions [Gretton et al. 2012] so we expect this penalty to work especially well working with the Gaussian prior P_Z.",
+      "anchorText": "It is well known that the maximum mean discrepancy performs well when matching high-dimensional standard normal distributions",
+      "kind": "conventional",
+      "support": "cited",
+      "cue": "It is well known",
+      "section": "Application to generative models: Wasserstein auto-encoders",
+      "sectionKind": "method",
+      "cites": [
+        "Gretton12"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 209.88121032714844,
+            "y0": 333.9062194824219,
+            "x1": 541.4740600585938,
+            "y1": 344.8153381347656
+          },
+          {
+            "x0": 79.20110321044922,
+            "y0": 347.4552307128906,
+            "x1": 384.96136474609375,
+            "y1": 358.3643493652344
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 1,
+    "shown": 0,
+    "bare": 2
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 38,
+    "rate": 0.95
+  },
+  "arxiv": {
+    "primary": "stat.ML",
+    "primaryName": "Machine Learning (Statistics)",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "published": "2017-11-05",
+    "authors": [
+      "Ilya Tolstikhin",
+      "Olivier Bousquet",
+      "Sylvain Gelly",
+      "Bernhard Schoelkopf"
+    ]
+  }
+}

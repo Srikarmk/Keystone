@@ -455,7 +455,11 @@ def _trace_one(
             relative = _relative_gap(mention.number, cell.number)
             if relative is None or not (_MISMATCH_MIN_RELATIVE <= relative <= _MISMATCH_MAX_RELATIVE):
                 continue
-            if _is_bound(mention) or not _header_scale_agrees(mention.number, cell):
+            if (
+                _is_bound(mention)
+                or _is_difference(mention)
+                or not _header_scale_agrees(mention.number, cell)
+            ):
                 continue
             score = _context_score(mention, table, cell)
             if score >= _MISMATCH_MIN_CONTEXT:
@@ -542,6 +546,31 @@ def _written_in_a_cell(stated: Number, tables: tuple[Table, ...]) -> bool:
         return False
     token = re.compile(rf"(?<![\d.]){re.escape(written.group(0))}(?![\d]|\.\d)")
     return any(token.search(cell.raw) for table in tables for cell in table.cells)
+
+
+# Words that make a stated number a *difference* rather than a value: "beating the
+# best LSTM by 16.5", "17.1 points higher than GloVe". A difference is never a cell
+# in a results table, so a cell near it in value is a coincidence, not a discrepancy.
+# Wieting et al. (1511.08198) drew three false mismatches this way at 234 → 273.
+_DIFFERENCE_BEFORE = re.compile(
+    r"(?<![A-Za-z])(?:by"
+    r"|(?:improvements?|gains?|increases?|decreases?|drops?|reductions?)\s+of"
+    r"|improv(?:es|ed|ing)|outperform(?:s|ed|ing)?)\s*$",
+    re.I,
+)
+_DIFFERENCE_AFTER = re.compile(
+    r"^\s*(?:(?:%|percent(?:age)?|points?|pp|absolute)\s*){0,2}"
+    r"(?:higher|lower|better|worse|more|less|fewer|greater|smaller|above|below"
+    r"|improvements?|gains?|increases?|decreases?|drops?|reductions?)\b",
+    re.I,
+)
+
+
+def _is_difference(mention: NumericMention) -> bool:
+    """Whether the sentence states this number as a gap between two others."""
+    before = mention.sentence[: mention.number.start]
+    after = mention.sentence[mention.number.end :]
+    return bool(_DIFFERENCE_BEFORE.search(before) or _DIFFERENCE_AFTER.search(after))
 
 
 def _is_bound(mention: NumericMention) -> bool:

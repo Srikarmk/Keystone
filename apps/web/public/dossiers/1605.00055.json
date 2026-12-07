@@ -1,0 +1,2697 @@
+{
+  "id": "1605.00055",
+  "title": "DisturbLabel: Regularizing CNN on the Loss Layer",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1605.00055",
+  "numbers": [],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Comparison with different CNN regularization techniques. Please refer to the texts for detailed references.",
+      "label": "Tab:ComparisingRegularizers",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "weight decay",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Dropout",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "DropConnect",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "data augmentation",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "stochastic pooling",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Units",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "weights",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "hidden nodes",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "weights",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "input nodes",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "pooling layer",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "loss layer",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 122.1827621459961,
+            "y0": 97.41696166992188,
+            "x1": 503.9449768066406,
+            "y1": 106.38336181640625
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 2",
+      "caption": "Recognition error rates ( ) on the MNIST and SVHN datasets. DA: data augmentation (random cropping).",
+      "label": "Tab:ComparisonDigit",
+      "numericCells": 47,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "MNIST",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "w/o DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "with DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "SVHN",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "w/o DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "with DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Jarrett",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.53",
+            "value": "0.53",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Sermanet",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.15",
+            "value": "5.15",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Zeiler",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.47",
+            "value": "0.47",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Zeiler",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.80",
+            "value": "2.80",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Lin",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.47",
+            "value": "0.47",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Goodfellow",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.47",
+            "value": "2.47",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Goodfellow",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.45",
+            "value": "0.45",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Lin",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.35",
+            "value": "2.35",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Lee",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.39",
+            "value": "0.39",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Wan",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "1.94",
+            "value": "1.94",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Liang",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.31",
+            "value": "0.31",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Lee",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.92",
+            "value": "1.92",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Wan",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.52",
+            "value": "0.52",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.21",
+            "value": "0.21",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Liang",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.77",
+            "value": "1.77",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "LeNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.86",
+            "value": "0.86",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.48",
+            "value": "0.48",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "3.93",
+            "value": "3.93",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.48",
+            "value": "3.48",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.68",
+            "value": "0.68",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.43",
+            "value": "0.43",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "3.65",
+            "value": "3.65",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.25",
+            "value": "3.25",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.66",
+            "value": "0.66",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.45",
+            "value": "0.45",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "3.69",
+            "value": "3.69",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.27",
+            "value": "3.27",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.63",
+            "value": "0.63",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.41",
+            "value": "0.41",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "3.61",
+            "value": "3.61",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.21",
+            "value": "3.21",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BigNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.69",
+            "value": "0.69",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.39",
+            "value": "0.39",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "2.87",
+            "value": "2.87",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "2.35",
+            "value": "2.35",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.36",
+            "value": "0.36",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.29",
+            "value": "0.29",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "2.23",
+            "value": "2.23",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "2.08",
+            "value": "2.08",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.38",
+            "value": "0.38",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.32",
+            "value": "0.32",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "2.28",
+            "value": "2.28",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "2.21",
+            "value": "2.21",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.33",
+            "value": "0.33",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.28",
+            "value": "0.28",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "2.19",
+            "value": "2.19",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "2.02",
+            "value": "2.02",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 3",
+      "caption": "Recognition error rates ( ) on the CIFAR10 and CIFAR100 datasets. DA: data augmentation (random cropping and flipping).",
+      "label": "Tab:ComparisonNatural",
+      "numericCells": 48,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "CIFAR10",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "w/o DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "with DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "CIFAR100",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "w/o DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "with DA",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Zeiler",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "15.13",
+            "value": "15.13",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Zeiler",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "42.51",
+            "value": "42.51",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Goodfellow",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "11.68",
+            "value": "11.68",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "9.38",
+            "value": "9.38",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Goodfellow",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "38.57",
+            "value": "38.57",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Lin",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "10.41",
+            "value": "10.41",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "8.81",
+            "value": "8.81",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Srivastava",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "36.85",
+            "value": "36.85",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Wan",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "9.32",
+            "value": "9.32",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Lin",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "35.68",
+            "value": "35.68",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Lee",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "9.69",
+            "value": "9.69",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "7.97",
+            "value": "7.97",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Lee",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "34.57",
+            "value": "34.57",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Liang",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "8.69",
+            "value": "8.69",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "7.09",
+            "value": "7.09",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Liang",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "31.75",
+            "value": "31.75",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "LeNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "22.50",
+            "value": "22.50",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "15.76",
+            "value": "15.76",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "56.72",
+            "value": "56.72",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "43.31",
+            "value": "43.31",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "19.42",
+            "value": "19.42",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "14.24",
+            "value": "14.24",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "49.08",
+            "value": "49.08",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "41.28",
+            "value": "41.28",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "20.26",
+            "value": "20.26",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "14.48",
+            "value": "14.48",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "51.83",
+            "value": "51.83",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "41.84",
+            "value": "41.84",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LeNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "19.18",
+            "value": "19.18",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "13.98",
+            "value": "13.98",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "LeNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "48.72",
+            "value": "48.72",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "40.98",
+            "value": "40.98",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BigNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "11.23",
+            "value": "11.23",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "9.29",
+            "value": "9.29",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, no Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "39.54",
+            "value": "39.54",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "33.59",
+            "value": "33.59",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "9.69",
+            "value": "9.69",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "7.08",
+            "value": "7.08",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, Dropout",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "33.30",
+            "value": "33.30",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "27.05",
+            "value": "27.05",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "9.82",
+            "value": "9.82",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "7.93",
+            "value": "7.93",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, DisturbLabel",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "34.81",
+            "value": "34.81",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "28.39",
+            "value": "28.39",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "BigNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "9.45",
+            "value": "9.45",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "6.98",
+            "value": "6.98",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "BigNet, both Reg.",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "32.99",
+            "value": "32.99",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "26.63",
+            "value": "26.63",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\bigfigurewidth": "15.0cm",
+    "\\figurewidthA": "9.0cm",
+    "\\figurewidthB": "8.0cm",
+    "\\scatterwidth": "7.5cm",
+    "\\subfigurekern": "1.0cm"
+  },
+  "references": [
+    {
+      "key": "Bottou_2010_Large",
+      "raw": "L. Bottou. Large-Scale Machine Learning with Stochastic Gradient Descent. International Conference on Computational Statistics, 2010",
+      "authors": "L. Bottou",
+      "title": "Large-Scale Machine Learning with Stochastic Gradient Descent",
+      "venue": "International Conference on Computational Statistics, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Ciresan_2010_Deep",
+      "raw": "D. Ciresan, U. Meier, L. Gambardella, and J. Schmidhuber. Deep, Big, Simple Neural Nets for Handwritten Digit Recognition. Neural Computation, 22(12):3207--3220, 2010",
+      "authors": "D. Ciresan, U. Meier, L. Gambardella, and J. Schmidhuber",
+      "title": "Deep, Big, Simple Neural Nets for Handwritten Digit Recognition",
+      "venue": "Neural Computation, 22(12):3207--3220, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Deng_2009_ImageNet",
+      "raw": "J. Deng, W. Dong, R. Socher, L. Li, K. Li, and L. Fei-Fei. ImageNet: A Large-scale Hierarchical Image Database. Computer Vision and Pattern Recognition, 2009",
+      "authors": "J. Deng, W. Dong, R. Socher, L. Li, K. Li, and L. Fei-Fei",
+      "title": "ImageNet: A Large-scale Hierarchical Image Database",
+      "venue": "Computer Vision and Pattern Recognition, 2009",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Donahue_2014_DeCAF",
+      "raw": "J. Donahue, Y. Jia, O. Vinyals, J. Hoffman, N. Zhang, E. Tzeng, and T. Darrell. DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition. International Conference on Machine Learning, 2014",
+      "authors": "J. Donahue, Y. Jia, O. Vinyals, J. Hoffman, N. Zhang, E. Tzeng, and T. Darrell",
+      "title": "DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition",
+      "venue": "International Conference on Machine Learning, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Goodfellow_2013_Maxout",
+      "raw": "I. Goodfellow, D. Warde-Farley, M. Mirza, A. Courville, and Y. Bengio. Maxout Networks. International Conference on Machine Learning, 2013",
+      "authors": "I. Goodfellow, D. Warde-Farley, M. Mirza, A. Courville, and Y. Bengio",
+      "title": "Maxout Networks",
+      "venue": "International Conference on Machine Learning, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Graham_2014_Fractional",
+      "raw": "B. Graham. Fractional Max-Pooling. arXiv preprint, arXiv: 1412.6071, 2014",
+      "authors": "B. Graham",
+      "title": "Fractional Max-Pooling",
+      "venue": "arXiv preprint, 2014",
+      "year": 2014,
+      "arxivId": "1412.6071",
+      "doi": null
+    },
+    {
+      "key": "He_2015_Delving",
+      "raw": "K. He, X. Zhang, S. Ren, and J. Sun. Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification. International Conference on Computer Vision, 2015",
+      "authors": "K. He, X. Zhang, S. Ren, and J. Sun",
+      "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification",
+      "venue": "International Conference on Computer Vision, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hinton_2012_Improving",
+      "raw": "G. Hinton, N. Srivastava, A. Krizhevsky, I. Sutskever, and R. Salakhutdinov. Improving Neural Networks by Preventing Co-adaptation of Feature Detectors. arXiv preprint, arXiv: 1207.0580, 2012",
+      "authors": "G. Hinton, N. Srivastava, A. Krizhevsky, I. Sutskever, and R. Salakhutdinov",
+      "title": "Improving Neural Networks by Preventing Co-adaptation of Feature Detectors",
+      "venue": "arXiv preprint, 2012",
+      "year": 2012,
+      "arxivId": "1207.0580",
+      "doi": null
+    },
+    {
+      "key": "Hinton_2014_Distilling",
+      "raw": "G. Hinton, O. Vinyals, and J. Dean. Distilling the Knowledge in a Neural Network. Deep Learning and Representation Learning Workshop, NIPS, 2014",
+      "authors": "G. Hinton, O. Vinyals, and J. Dean",
+      "title": "Distilling the Knowledge in a Neural Network",
+      "venue": "Deep Learning and Representation Learning Workshop, NIPS, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Ioffe_2015_Batch",
+      "raw": "S. Ioffe and C. Szegedy. Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift. International Conference on Machine Learning, 2015",
+      "authors": "S. Ioffe and C. Szegedy",
+      "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+      "venue": "International Conference on Machine Learning, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Jarrett_2009_What",
+      "raw": "K. Jarrett, K. Kavukcuoglu, M. Ranzato, and Y. LeCun. What is the Best Multi-Stage Architecture for Object Recognition? International Conference on Computer Vision, 2009",
+      "authors": "K. Jarrett, K. Kavukcuoglu, M. Ranzato, and Y. LeCun",
+      "title": "What is the Best Multi-Stage Architecture for Object Recognition?",
+      "venue": "International Conference on Computer Vision, 2009",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Jia_2014_CAFFE",
+      "raw": "Y. Jia, E. Shelhamer, J. Donahue, S. Karayev, J. Long, R. Girshick, S. Guadarrama, and T. Darrell. CAFFE: Convolutional Architecture for Fast Feature Embedding. ACM International Conference on Multimedia, 2014",
+      "authors": "Y. Jia, E. Shelhamer, J. Donahue, S. Karayev, J. Long, R. Girshick, S. Guadarrama, and T. Darrell",
+      "title": "CAFFE: Convolutional Architecture for Fast Feature Embedding",
+      "venue": "ACM International Conference on Multimedia, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Konda_2015_Dropout",
+      "raw": "K. Konda, X. Bouthillier, R. Memisevic, and P. Vincent. Dropout as Data Augmentation. arXiv preprint, arXiv: 1506.08700, 2015",
+      "authors": "K. Konda, X. Bouthillier, R. Memisevic, and P. Vincent",
+      "title": "Dropout as Data Augmentation",
+      "venue": "arXiv preprint, 2015",
+      "year": 2015,
+      "arxivId": "1506.08700",
+      "doi": null
+    },
+    {
+      "key": "Krizhevsky_2009_Learning",
+      "raw": "A. Krizhevsky and G. Hinton. Learning Multiple Layers of Features from Tiny Images. Technical Report, University of Toronto, 1(4):7, 2009",
+      "authors": "A. Krizhevsky and G. Hinton",
+      "title": "Learning Multiple Layers of Features from Tiny Images",
+      "venue": "Technical Report, University of Toronto, 1(4):7, 2009",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Krizhevsky_2012_ImageNet",
+      "raw": "A. Krizhevsky, I. Sutskever, and G. Hinton. ImageNet Classification with Deep Convolutional Neural Networks. Advances in Neural Information Processing Systems, 2012",
+      "authors": "A. Krizhevsky, I. Sutskever, and G. Hinton",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "venue": "Advances in Neural Information Processing Systems, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "LeCun_1998_Gradient",
+      "raw": "Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. Gradient-based Learning Applied to Document Recognition. Proceedings of the IEEE, 86(11):2278--2324, 1998",
+      "authors": "Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner",
+      "title": "Gradient-based Learning Applied to Document Recognition",
+      "venue": "Proceedings of the IEEE, 86(11):2278--2324, 1998",
+      "year": 1998,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "LeCun_1990_Handwritten",
+      "raw": "Y. LeCun, J. Denker, D. Henderson, R. Howard, W. Hubbard, and L. Jackel. Handwritten Digit Recognition with a Back-Propagation Network. Advances in Neural Information Processing Systems, 1990",
+      "authors": "Y. LeCun, J. Denker, D. Henderson, R. Howard, W. Hubbard, and L. Jackel",
+      "title": "Handwritten Digit Recognition with a Back-Propagation Network",
+      "venue": "Advances in Neural Information Processing Systems, 1990",
+      "year": 1990,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Lee_2016_Generalizing",
+      "raw": "C. Lee, P. Gallagher, and Z. Tu. Generalizing Pooling Functions in Convolutional Neural Networks: Mixed, Gated, and Tree. International Conference on Artificial Intelligence and Statistics, 2016",
+      "authors": "C. Lee, P. Gallagher, and Z. Tu",
+      "title": "Generalizing Pooling Functions in Convolutional Neural Networks: Mixed, Gated, and Tree",
+      "venue": "International Conference on Artificial Intelligence and Statistics, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Lee_2015_Deeply",
+      "raw": "C. Lee, S. Xie, P. Gallagher, Z. Zhang, and Z. Tu. Deeply-Supervised Nets. International Conference on Artificial Intelligence and Statistics, 2015",
+      "authors": "C. Lee, S. Xie, P. Gallagher, Z. Zhang, and Z. Tu",
+      "title": "Deeply-Supervised Nets",
+      "venue": "International Conference on Artificial Intelligence and Statistics, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Liang_2015_Recurrent",
+      "raw": "M. Liang and X. Hu. Recurrent Convolutional Neural Network for Object Recognition. Computer Vision and Pattern Recognition, 2015",
+      "authors": "M. Liang and X. Hu",
+      "title": "Recurrent Convolutional Neural Network for Object Recognition",
+      "venue": "Computer Vision and Pattern Recognition, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Lin_2014_Network",
+      "raw": "M. Lin, Q. Chen, and S. Yan. Network in Network. International Conference on Learning Representations, 2014",
+      "authors": "M. Lin, Q. Chen, and S. Yan",
+      "title": "Network in Network",
+      "venue": "International Conference on Learning Representations, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Maaten_2013_Learning",
+      "raw": "L. Maaten, M. Chen, S. Tyree, and K. Weinberger. Learning with Marginalized Corrupted Features. International Conference on Machine Learning, 2013",
+      "authors": "L. Maaten, M. Chen, S. Tyree, and K. Weinberger",
+      "title": "Learning with Marginalized Corrupted Features",
+      "venue": "International Conference on Machine Learning, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Maaten_2014_Marginalizing",
+      "raw": "L. Maaten, M. Chen, S. Tyree, and K. Weinberger. Marginalizing Corrupted Features. arXiv preprint, arXiv: 1402.7001, 2014",
+      "authors": "L. Maaten, M. Chen, S. Tyree, and K. Weinberger",
+      "title": "Marginalizing Corrupted Features",
+      "venue": "arXiv preprint, 2014",
+      "year": 2014,
+      "arxivId": "1402.7001",
+      "doi": null
+    },
+    {
+      "key": "Netzer_2011_Reading",
+      "raw": "Y. Netzer, T. Wang, A. Coates, A. Bissacco, B. Wu, and A. Ng. Reading Digits in Natural Images with Unsupervised Feature Learning. NIPS Workshop on Deep Learning and Unsupervised Feature Learning, 2011",
+      "authors": "Y. Netzer, T. Wang, A. Coates, A. Bissacco, B. Wu, and A. Ng",
+      "title": "Reading Digits in Natural Images with Unsupervised Feature Learning",
+      "venue": "NIPS Workshop on Deep Learning and Unsupervised Feature Learning, 2011",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Plaut_1986_Experiments",
+      "raw": "D. Plaut et al. Experiments on Learning by Back Propagation. Technical Report: CMU-CS-86-126, CMU, 1986",
+      "authors": "D. Plaut et al",
+      "title": "Experiments on Learning by Back Propagation",
+      "venue": "Technical Report: CMU-CS-86-126, CMU, 1986",
+      "year": 1986,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Razavian_2014_CNN",
+      "raw": "A. Razavian, H. Azizpour, J. Sullivan, and S. Carlsson. CNN Features off-the-shelf: an Astounding Baseline for Recognition. Computer Vision and Pattern Recognition, 2014",
+      "authors": "A. Razavian, H. Azizpour, J. Sullivan, and S. Carlsson",
+      "title": "CNN Features off-the-shelf: an Astounding Baseline for Recognition",
+      "venue": "Computer Vision and Pattern Recognition, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Reed_1992_Regularization",
+      "raw": "R. Reed, S. Oh, R. Marks, et al. Regularization Using Jittered Training Data. International Joint Conference on Neural Networks, 3:147--152, 1992",
+      "authors": "R. Reed, S. Oh, R. Marks, et al",
+      "title": "Regularization Using Jittered Training Data",
+      "venue": "International Joint Conference on Neural Networks, 3:147--152, 1992",
+      "year": 1992,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Russakovsky_2015_ImageNet",
+      "raw": "O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, A. Berg, and L. Fei-Fei. ImageNet Large Scale Visual Recognition Challenge. International Journal of Computer Vision, pages 1--42, 2015",
+      "authors": "O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, A. Berg, and L. Fei-Fei",
+      "title": "ImageNet Large Scale Visual Recognition Challenge",
+      "venue": "International Journal of Computer Vision, pages 1--42, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Sermanet_2012_Convolutional",
+      "raw": "P. Sermanet, S. Chintala, and Y. LeCun. Convolutional Neural Networks Applied to House Numbers Digit Classification. International Conference on Pattern Recognition, 2012",
+      "authors": "P. Sermanet, S. Chintala, and Y. LeCun",
+      "title": "Convolutional Neural Networks Applied to House Numbers Digit Classification",
+      "venue": "International Conference on Pattern Recognition, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Simonyan_2015_Very",
+      "raw": "K. Simonyan and A. Zisserman. Very Deep Convolutional Networks for Large-Scale Image Recognition. International Conference on Learning Representations, 2014",
+      "authors": "K. Simonyan and A. Zisserman",
+      "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+      "venue": "International Conference on Learning Representations, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Springenberg_2013_Improving",
+      "raw": "J. Springenberg and M. Riedmiller. Improving Deep Neural Networks with Probabilistic Maxout Units. International Conference on Learning Representations, 2013",
+      "authors": "J. Springenberg and M. Riedmiller",
+      "title": "Improving Deep Neural Networks with Probabilistic Maxout Units",
+      "venue": "International Conference on Learning Representations, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Srivastava_2013_Discriminative",
+      "raw": "N. Srivastava and R. Salakhutdinov. Discriminative Transfer Learning with Tree-based Priors. Advances in Neural Information Processing Systems, 2013",
+      "authors": "N. Srivastava and R. Salakhutdinov",
+      "title": "Discriminative Transfer Learning with Tree-based Priors",
+      "venue": "Advances in Neural Information Processing Systems, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Sukhbaatar_2014_Training",
+      "raw": "S. Sukhbaatar, J. Bruna, M. Paluri, L. Bourdev, and R. Fergus. Training Convolutional Networks with Noisy Labels. arXiv preprint, arXiv: 1406.2080, 2014",
+      "authors": "S. Sukhbaatar, J. Bruna, M. Paluri, L. Bourdev, and R. Fergus",
+      "title": "Training Convolutional Networks with Noisy Labels",
+      "venue": "arXiv preprint, 2014",
+      "year": 2014,
+      "arxivId": "1406.2080",
+      "doi": null
+    },
+    {
+      "key": "Szegedy_2015_Going",
+      "raw": "C. Szegedy, W. Liu, Y. Jia, P. Sermanet, S. Reed, D. Anguelov, D. Erhan, V. Vanhoucke, and A. Rabinovich. Going Deeper with Convolutions. Computer Vision and Pattern Recognition, 2015",
+      "authors": "C. Szegedy, W. Liu, Y. Jia, P. Sermanet, S. Reed, D. Anguelov, D. Erhan, V. Vanhoucke, and A. Rabinovich",
+      "title": "Going Deeper with Convolutions",
+      "venue": "Computer Vision and Pattern Recognition, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Torralba_2008_80",
+      "raw": "A. Torralba, R. Fergus, and W. Freeman. 80 Million Tiny Images: A Large Data Set for Nonparametric Object and Scene Recognition. IEEE Transactions on Pattern Analysis and Machine Intelligence, 30(11):1958--1970, 2008",
+      "authors": "A. Torralba, R. Fergus, and W. Freeman",
+      "title": "80 Million Tiny Images: A Large Data Set for Nonparametric Object and Scene Recognition",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 30(11):1958--1970, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Vincent_2008_Extracting",
+      "raw": "P. Vincent, H. Larochelle, Y. Bengio, and P. Manzagol. Extracting and Composing Robust Features with Denoising Autoencoders. International Conference on Machine Learning, 2008",
+      "authors": "P. Vincent, H. Larochelle, Y. Bengio, and P. Manzagol",
+      "title": "Extracting and Composing Robust Features with Denoising Autoencoders",
+      "venue": "International Conference on Machine Learning, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Vincent_2010_Stacked",
+      "raw": "P. Vincent, H. Larochelle, I. Lajoie, Y. Bengio, and P. Manzagol. Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion. Journal of Machine Learning Research, 11:3371--3408, 2010",
+      "authors": "P. Vincent, H. Larochelle, I. Lajoie, Y. Bengio, and P. Manzagol",
+      "title": "Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion",
+      "venue": "Journal of Machine Learning Research, 11:3371--3408, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Wan_2013_Regularization",
+      "raw": "L. Wan, M. Zeiler, S. Zhang, Y. Cun, and R. Fergus. Regularization of Neural Networks using DropConnect. International Conference on Machine Learning, 2013",
+      "authors": "L. Wan, M. Zeiler, S. Zhang, Y. Cun, and R. Fergus",
+      "title": "Regularization of Neural Networks using DropConnect",
+      "venue": "International Conference on Machine Learning, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Xia_2016_Pose",
+      "raw": "F. Xia, J. Zhu, P. Wang, and A. Yuille. Pose-Guided Human Parsing by an AND/OR Graph Using Pose-Context Features. AAAI Conference on Artificial Intelligence, 2016",
+      "authors": "F. Xia, J. Zhu, P. Wang, and A. Yuille",
+      "title": "Pose-Guided Human Parsing by an AND/OR Graph Using Pose-Context Features",
+      "venue": "AAAI Conference on Artificial Intelligence, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Xie_2015_Image",
+      "raw": "L. Xie, R. Hong, B. Zhang, and Q. Tian. Image Classification and Retrieval are ONE. International Conference on Multimedia Retrieval, 2015",
+      "authors": "L. Xie, R. Hong, B. Zhang, and Q. Tian",
+      "title": "Image Classification and Retrieval are ONE",
+      "venue": "International Conference on Multimedia Retrieval, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Xie_2016_InterActive",
+      "raw": "L. Xie, L. Zheng, J. Wang, A. Yuille, and Q. Tian. InterActive: Inter-Layer Activeness Propagation. Computer Vision and Pattern Recognition, 2016",
+      "authors": "L. Xie, L. Zheng, J. Wang, A. Yuille, and Q. Tian",
+      "title": "InterActive: Inter-Layer Activeness Propagation",
+      "venue": "Computer Vision and Pattern Recognition, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Zeiler_2013_Stochastic",
+      "raw": "M. Zeiler and R. Fergus. Stochastic Pooling for Regularization of Deep Convolutional Neural Networks. arXiv preprint, arXiv: 1301.3557, 2013",
+      "authors": "M. Zeiler and R. Fergus",
+      "title": "Stochastic Pooling for Regularization of Deep Convolutional Neural Networks",
+      "venue": "arXiv preprint, 2013",
+      "year": 2013,
+      "arxivId": "1301.3557",
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "{\\boldsymbol{\\theta}_{t+1}}=\n    {\\boldsymbol{\\theta}_{t}+\\gamma_t\\cdot\\frac{1}{|\\mathcal{D}_t|}\n        {\\sum_{\\left(\\mathbf{x},\\mathbf{y}\\right)\\in\\mathcal{D}_t}}\n        \\nabla_{\\boldsymbol{\\theta}_t}\\!\\left[l\\!\\left(\\mathbf{x},\\mathbf{y}\\right)\\right]}.",
+      "environment": "equation",
+      "labels": [
+        "Eqn:ModelUpdate"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\left\\{\\begin{array}{rcl}\n{\\widetilde{c}} & \\sim & {\\mathcal{P}\\!\\left(\\alpha\\right)}, \\\\\n{\\widetilde{y}_{\\widetilde{c}}} & = & {1}, \\\\\n{\\widetilde{y}_{\\widetilde{i}}} & = & {0},\\quad\\quad{\\forall{i}\\neq{\\widetilde{c}}}.\n\\end{array}\\right.",
+      "environment": "equation",
+      "labels": [
+        "Eqn:NoisyLabel"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "{\\frac{\\partial}{\\partial\\boldsymbol{\\theta}}\\left|\\mathbf{y}_n'-\\mathbf{f}\\right|_1}=\n    {-\\left[\\frac{\\partial\\left|\\mathbf{y}_n'-\\mathbf{f}\\right|_1}\n        {\\partial\\left(\\mathbf{y}_n'-\\mathbf{f}\\right)}\\right]^\\top\\cdot\n        \\frac{\\partial\\mathbf{f}}{\\partial\\boldsymbol{\\theta}}}",
+      "environment": "equation",
+      "labels": [
+        "Eqn:SoftGradients"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "latex": "{\\frac{\\partial}{\\partial\\boldsymbol{\\theta}}\\left|\\widetilde{\\mathbf{y}}_n-\\mathbf{f}\\right|_1}=\n    {-\\left[\\frac{\\partial\\left|\\widetilde{\\mathbf{y}}_n-\\mathbf{f}\\right|_1}\n        {\\partial\\left(\\widetilde{\\mathbf{y}}_n-\\mathbf{f}\\right)}\\right]^\\top\\cdot\n        \\frac{\\partial\\mathbf{f}}{\\partial\\boldsymbol{\\theta}}}",
+      "environment": "equation",
+      "labels": [
+        "Eqn:DisturbGradients"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 893,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06696319580078,
+            "y0": 310.6990051269531,
+            "x1": 286.3648986816406,
+            "y1": 320.6615905761719
+          },
+          {
+            "x0": 50.111961364746094,
+            "y0": 322.65399169921875,
+            "x1": 286.36505126953125,
+            "y1": 332.6165771484375
+          },
+          {
+            "x0": 50.111961364746094,
+            "y0": 334.6089782714844,
+            "x1": 286.3649597167969,
+            "y1": 344.5715637207031
+          },
+          {
+            "x0": 50.111961364746094,
+            "y0": 346.56396484375,
+            "x1": 286.3647766113281,
+            "y1": 356.52655029296875
+          },
+          {
+            "x0": 50.11195373535156,
+            "y0": 358.5189514160156,
+            "x1": 286.3649597167969,
+            "y1": 368.4815368652344
+          },
+          {
+            "x0": 50.11195373535156,
+            "y0": 370.4749450683594,
+            "x1": 242.50967407226562,
+            "y1": 380.4375305175781
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 2003,
+      "numbers": 0,
+      "citations": 17,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06697082519531,
+            "y0": 548.8982543945312,
+            "x1": 246.46475219726562,
+            "y1": 558.86083984375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related Work",
+      "chars": 2943,
+      "numbers": 0,
+      "citations": 27,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8169860839844,
+            "y0": 655.6232299804688,
+            "x1": 545.114990234375,
+            "y1": 665.5858154296875
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 667.5792236328125,
+            "x1": 545.1151123046875,
+            "y1": 677.5418090820312
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 679.5342407226562,
+            "x1": 545.1150512695312,
+            "y1": 689.496826171875
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 691.4892578125,
+            "x1": 328.2292785644531,
+            "y1": 701.4518432617188
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "The DisturbLabel Algorithm",
+      "chars": 1626,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8169860839844,
+            "y0": 454.26922607421875,
+            "x1": 521.5233764648438,
+            "y1": 464.2318420410156
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "The Effect of the Noise Rate",
+      "chars": 1505,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 128.9669952392578,
+            "y0": 416.5204772949219,
+            "x1": 263.4521484375,
+            "y1": 426.48309326171875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "DisturbLabel as a Regularizer",
+      "chars": 1820,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8169860839844,
+            "y0": 92.33949279785156,
+            "x1": 545.114990234375,
+            "y1": 102.30209350585938
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 104.29548645019531,
+            "x1": 458.9583435058594,
+            "y1": 114.25808715820312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "discussion",
+      "title": "Discussions",
+      "chars": 0,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "discussion",
+      "title": "Difference from Soft Labeling",
+      "chars": 1507,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8169860839844,
+            "y0": 518.221435546875,
+            "x1": 545.1149291992188,
+            "y1": 528.1840209960938
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 530.1763916015625,
+            "x1": 329.3450622558594,
+            "y1": 540.1389770507812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "discussion",
+      "title": "Interpretation as Model Ensemble",
+      "chars": 1397,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.066986083984375,
+            "y0": 638.1633911132812,
+            "x1": 286.36505126953125,
+            "y1": 648.1259765625
+          },
+          {
+            "x0": 50.11198425292969,
+            "y0": 650.118408203125,
+            "x1": 152.0791778564453,
+            "y1": 660.0809936523438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "discussion",
+      "title": "Interpretation as Data Augmentation",
+      "chars": 1448,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06703186035156,
+            "y0": 295.6414794921875,
+            "x1": 286.364990234375,
+            "y1": 305.6040954589844
+          },
+          {
+            "x0": 50.112030029296875,
+            "y0": 307.59747314453125,
+            "x1": 84.85160827636719,
+            "y1": 317.5600891113281
+          }
+        ]
+      }
+    },
+    {
+      "kind": "discussion",
+      "title": "Relationship to Other CNN Training Methods",
+      "chars": 2018,
+      "numbers": 0,
+      "citations": 10,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06687927246094,
+            "y0": 691.4892578125,
+            "x1": 286.3648681640625,
+            "y1": 701.4518432617188
+          },
+          {
+            "x0": 50.11187744140625,
+            "y0": 703.4442138671875,
+            "x1": 203.58570861816406,
+            "y1": 713.4067993164062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "other",
+      "title": "Cooperation with Dropout",
+      "chars": 1830,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06700134277344,
+            "y0": 295.1664733886719,
+            "x1": 286.3650207519531,
+            "y1": 305.12908935546875
+          },
+          {
+            "x0": 50.11199951171875,
+            "y0": 307.1224670410156,
+            "x1": 117.51893615722656,
+            "y1": 317.0850830078125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 192,
+      "numbers": 0,
+      "citations": 4,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8170471191406,
+            "y0": 294.3672790527344,
+            "x1": 545.1116943359375,
+            "y1": 304.32989501953125
+          },
+          {
+            "x0": 308.8620300292969,
+            "y0": 306.2313232421875,
+            "x1": 341.5194396972656,
+            "y1": 316.19390869140625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "The MNIST Dataset",
+      "chars": 3036,
+      "numbers": 2,
+      "citations": 6,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 379.0827331542969,
+            "y0": 368.49725341796875,
+            "x1": 545.109375,
+            "y1": 378.4598693847656
+          },
+          {
+            "x0": 308.86199951171875,
+            "y0": 380.4522399902344,
+            "x1": 433.0157775878906,
+            "y1": 390.41485595703125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "The SVHN Dataset",
+      "chars": 1270,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 159.70166015625,
+            "y0": 559.1713256835938,
+            "x1": 251.61668395996094,
+            "y1": 569.1339111328125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "The CIFAR Datasets",
+      "chars": 1934,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8169860839844,
+            "y0": 487.30517578125,
+            "x1": 485.69256591796875,
+            "y1": 497.2677917480469
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "The ImageNet Database",
+      "chars": 1717,
+      "numbers": 0,
+      "citations": 7,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 62.06700134277344,
+            "y0": 571.9374389648438,
+            "x1": 286.36187744140625,
+            "y1": 581.9000244140625
+          },
+          {
+            "x0": 50.11199951171875,
+            "y0": 583.8924560546875,
+            "x1": 102.13668823242188,
+            "y1": 593.8550415039062
+          },
+          {
+            "x0": 110.1964340209961,
+            "y0": 583.8924560546875,
+            "x1": 126.24617767333984,
+            "y1": 593.8550415039062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusions",
+      "chars": 722,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8171081542969,
+            "y0": 559.9822387695312,
+            "x1": 545.1167602539062,
+            "y1": 569.94482421875
+          },
+          {
+            "x0": 308.8620910644531,
+            "y0": 571.937255859375,
+            "x1": 510.49072265625,
+            "y1": 581.8998413085938
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 4,
+      "extends": 1,
+      "contests": 0,
+      "compares": 3,
+      "background": 31,
+      "traversable": 2
+    },
+    "foundation": {
+      "key": "Jia_2014_CAFFE",
+      "stance": "inherits",
+      "cue": "We use",
+      "sentence": "We use the AlexNet [Krizhevsky et al. 2012] (provided by the CAFFE library [Jia et al. 2014]) with the dropout rate 0.5 as the baseline.",
+      "section": "The ImageNet Database",
+      "sectionKind": "experiments",
+      "ordinal": 80,
+      "title": "CAFFE: Convolutional Architecture for Fast Feature Embedding",
+      "authors": "Y. Jia, E. Shelhamer, J. Donahue, S. Karayev, J. Long, R. Girshick, S. Guadarrama, and T. Darrell",
+      "year": 2014,
+      "arxivId": "1408.5093",
+      "inCorpus": true,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 50.11198425292969,
+            "y0": 631.7134399414062,
+            "x1": 179.5032958984375,
+            "y1": 641.676025390625
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Ciresan_2010_Deep",
+        "stance": "compares",
+        "cue": "In comparison with",
+        "sentence": "In comparison with [Ciresan et al. 2010] which applies more complicated data augmentation (e.g., image rotation), we only use randomly image cropping and obtain a comparable error rate (0.28% vs. 0.23%).",
+        "section": "The MNIST Dataset",
+        "sectionKind": "experiments",
+        "ordinal": 71,
+        "title": "Deep, Big, Simple Neural Nets for Handwritten Digit Recognition",
+        "authors": "D. Ciresan, U. Meier, L. Gambardella, and J. Schmidhuber",
+        "year": 2010,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 50.111968994140625,
+              "y0": 494.1593322753906,
+              "x1": 286.36163330078125,
+              "y1": 504.1219482421875
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 506.11431884765625,
+              "x1": 286.364990234375,
+              "y1": 516.076904296875
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 518.0693359375,
+              "x1": 201.9884033203125,
+              "y1": 528.0319213867188
+            }
+          ]
+        }
+      },
+      {
+        "key": "Goodfellow_2013_Maxout",
+        "stance": "compares",
+        "cue": "outperforms",
+        "sentence": "Train the BigNet using both Dropout and DisturbLabel achieves a 0.33% error rate without data augmentation, which outperforms several recently reported results [Goodfellow et al. 2013][Lee et al. 2015].",
+        "section": "The MNIST Dataset",
+        "sectionKind": "experiments",
+        "ordinal": 69,
+        "title": "Maxout Networks",
+        "authors": "I. Goodfellow, D. Warde-Farley, M. Mirza, A. Courville, and Y. Bengio",
+        "year": 2013,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 267.0049743652344,
+              "y0": 458.29437255859375,
+              "x1": 286.3622741699219,
+              "y1": 468.2569885253906
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 470.2493591308594,
+              "x1": 286.3650207519531,
+              "y1": 480.21197509765625
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 482.204345703125,
+              "x1": 149.0804443359375,
+              "y1": 492.1669616699219
+            }
+          ]
+        }
+      },
+      {
+        "key": "Jia_2014_CAFFE",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use the AlexNet [Krizhevsky et al. 2012] (provided by the CAFFE library [Jia et al. 2014]) with the dropout rate 0.5 as the baseline.",
+        "section": "The ImageNet Database",
+        "sectionKind": "experiments",
+        "ordinal": 80,
+        "title": "CAFFE: Convolutional Architecture for Fast Feature Embedding",
+        "authors": "Y. Jia, E. Shelhamer, J. Donahue, S. Karayev, J. Long, R. Girshick, S. Guadarrama, and T. Darrell",
+        "year": 2014,
+        "arxivId": "1408.5093",
+        "inCorpus": true,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 50.11198425292969,
+              "y0": 631.7134399414062,
+              "x1": 179.5032958984375,
+              "y1": 641.676025390625
+            }
+          ]
+        }
+      },
+      {
+        "key": "Konda_2015_Dropout",
+        "stance": "extends",
+        "cue": "Inspired by",
+        "sentence": "Inspired by [Konda et al. 2015], we can project the noisy output f(\ud835\udc31) back into the input space by minimizing the squared error f(\ud835\udc31)-f(\ud835\udc31)_2^2, where \ud835\udc31 is the augmented sample.",
+        "section": "Interpretation as Data Augmentation",
+        "sectionKind": "discussion",
+        "ordinal": 48,
+        "title": "Dropout as Data Augmentation",
+        "authors": "K. Konda, X. Bouthillier, R. Memisevic, and P. Vincent",
+        "year": 2015,
+        "arxivId": "1506.08700",
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 73.00700378417969,
+              "y0": 370.2494201660156,
+              "x1": 286.3659973144531,
+              "y1": 380.2120361328125
+            },
+            {
+              "x0": 50.112003326416016,
+              "y0": 387.22442626953125,
+              "x1": 69.46932983398438,
+              "y1": 397.1870422363281
+            }
+          ]
+        }
+      },
+      {
+        "key": "Krizhevsky_2012_ImageNet",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use the AlexNet [Krizhevsky et al. 2012] (provided by the CAFFE library [Jia et al. 2014]) with the dropout rate 0.5 as the baseline.",
+        "section": "The ImageNet Database",
+        "sectionKind": "experiments",
+        "ordinal": 79,
+        "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+        "authors": "A. Krizhevsky, I. Sutskever, and G. Hinton",
+        "year": 2012,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 50.11198425292969,
+              "y0": 631.7134399414062,
+              "x1": 179.5032958984375,
+              "y1": 641.676025390625
+            }
+          ]
+        }
+      },
+      {
+        "key": "LeCun_1990_Handwritten",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use a modified version of the LeNet [LeCun et al. 1990] as the baseline.",
+        "section": "The MNIST Dataset",
+        "sectionKind": "experiments",
+        "ordinal": 67,
+        "title": "Handwritten Digit Recognition with a Back-Propagation Network",
+        "authors": "Y. LeCun, J. Denker, D. Henderson, R. Howard, W. Hubbard, and L. Jackel",
+        "year": 1990,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 320.8170166015625,
+              "y0": 428.37420654296875,
+              "x1": 494.4194030761719,
+              "y1": 438.3368225097656
+            }
+          ]
+        }
+      },
+      {
+        "key": "Lee_2015_Deeply",
+        "stance": "compares",
+        "cue": "outperforms",
+        "sentence": "Train the BigNet using both Dropout and DisturbLabel achieves a 0.33% error rate without data augmentation, which outperforms several recently reported results [Goodfellow et al. 2013][Lee et al. 2015].",
+        "section": "The MNIST Dataset",
+        "sectionKind": "experiments",
+        "ordinal": 70,
+        "title": "Deeply-Supervised Nets",
+        "authors": "C. Lee, S. Xie, P. Gallagher, Z. Zhang, and Z. Tu",
+        "year": 2015,
+        "arxivId": "1409.5185",
+        "inCorpus": true,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 267.0049743652344,
+              "y0": 458.29437255859375,
+              "x1": 286.3622741699219,
+              "y1": 468.2569885253906
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 470.2493591308594,
+              "x1": 286.3650207519531,
+              "y1": 480.21197509765625
+            },
+            {
+              "x0": 50.111968994140625,
+              "y0": 482.204345703125,
+              "x1": 149.0804443359375,
+              "y1": 492.1669616699219
+            }
+          ]
+        }
+      },
+      {
+        "key": "Netzer_2011_Reading",
+        "stance": "inherits",
+        "cue": "as in",
+        "sentence": "We preprocess the data as in the previous methods [Netzer et al. 2011], i.e., selecting 400 samples per category from the training set as well as 200 samples per category from the extra set, using these 6000 images for validation, and the remaining 598388 images as training samples.",
+        "section": "The SVHN Dataset",
+        "sectionKind": "experiments",
+        "ordinal": 73,
+        "title": "Reading Digits in Natural Images with Unsupervised Feature Learning",
+        "authors": "Y. Netzer, T. Wang, A. Coates, A. Bissacco, B. Wu, and A. Ng",
+        "year": 2011,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 6,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 50.1119384765625,
+              "y0": 606.9923095703125,
+              "x1": 267.92431640625,
+              "y1": 616.9548950195312
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "Their difference is \u2211_n=1^N(y_n-y_n)\ud835\udc31_n assuming \ud835\udc30 is the same.",
+      "anchorText": "",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "assuming",
+      "section": "DisturbLabel as a Regularizer",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "We believe that DisturbLabel can also provide complementary information to other network regularization methods.",
+      "anchorText": "We believe that DisturbLabel can also provide complementary information to other network regularization methods.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "We believe",
+      "section": "Relationship to Other CNN Training Methods",
+      "sectionKind": "discussion",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 387.71563720703125,
+            "y0": 406.8431091308594,
+            "x1": 545.11474609375,
+            "y1": 416.80572509765625
+          },
+          {
+            "x0": 328.786865234375,
+            "y0": 418.7991027832031,
+            "x1": 545.1146850585938,
+            "y1": 428.76171875
+          },
+          {
+            "x0": 328.786865234375,
+            "y0": 430.75408935546875,
+            "x1": 422.7142028808594,
+            "y1": 440.7167053222656
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "While we only evaluate DisturbLabel on the AlexNet, we believe that it can also cooperate with other network architectures, such as the GoogLeNet [Szegedy et al. 2015] and the VGGNet [Simonyan et al. 2014], since regularization is a common requirement of deep neural networks.",
+      "anchorText": "While we only evaluate DisturbLabel on the AlexNet, we believe that it can also cooperate with other network architectures, such as the GoogLeNet",
+      "kind": "conjectural",
+      "support": "cited",
+      "cue": "we believe",
+      "section": "The ImageNet Database",
+      "sectionKind": "experiments",
+      "cites": [
+        "Szegedy_2015_Going",
+        "Simonyan_2015_Very"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 320.8170471191406,
+            "y0": 468.85931396484375,
+            "x1": 545.1117553710938,
+            "y1": 478.8219299316406
+          },
+          {
+            "x0": 308.8620910644531,
+            "y0": 480.8143005371094,
+            "x1": 545.115234375,
+            "y1": 490.77691650390625
+          },
+          {
+            "x0": 308.8620910644531,
+            "y0": 492.769287109375,
+            "x1": 467.0552673339844,
+            "y1": 502.7319030761719
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 1,
+    "shown": 0,
+    "bare": 2
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "cs.CV",
+    "primaryName": "Computer Vision",
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2016-04-30",
+    "authors": [
+      "Lingxi Xie",
+      "Jingdong Wang",
+      "Zhen Wei",
+      "Meng Wang",
+      "Qi Tian"
+    ]
+  }
+}

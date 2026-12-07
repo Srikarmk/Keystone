@@ -1,0 +1,4089 @@
+{
+  "id": "1603.08023",
+  "title": "How NOT To Evaluate Your Dialogue System: An Empirical Study of Unsupervised Evaluation Metrics for Dialogue Response Generation",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1603.08023",
+  "numbers": [
+    {
+      "value": "1857999.1858019",
+      "kind": "result",
+      "section": "method",
+      "sentence": "To illustrate this point, we compare the performance of selected models according to the embedding metrics on two different domains: the Ubuntu Dialogue Corpus , which contains technical vocabulary and where conversations are often oriented towards solving a particular problem, and a non-technical Twitter corpus collected following the procedure of Ritter et al. Ritter:2010:UMT:1857999.1858019.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 195.91647338867188,
+            "y0": 643.980712890625,
+            "x1": 298.8002014160156,
+            "y1": 654.8897705078125
+          },
+          {
+            "x0": 72.0,
+            "y0": 657.5297241210938,
+            "x1": 298.8002014160156,
+            "y1": 668.4387817382812
+          },
+          {
+            "x0": 72.0,
+            "y0": 671.0787353515625,
+            "x1": 298.80010986328125,
+            "y1": 681.98779296875
+          },
+          {
+            "x0": 72.0,
+            "y0": 684.6287231445312,
+            "x1": 252.60012817382812,
+            "y1": 695.5377807617188
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.55",
+      "kind": "result",
+      "section": "results",
+      "sentence": "The median score was approximately 0.55, roughly indicating moderate to strong annotator agreement.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 115.42601013183594,
+            "y0": 548.293701171875,
+            "x1": 298.7970886230469,
+            "y1": 559.2027587890625
+          },
+          {
+            "x0": 72.00001525878906,
+            "y0": 561.8427124023438,
+            "x1": 286.505615234375,
+            "y1": 572.7517700195312
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Example showing the intrinsic diversity of valid responses in a dialogue. The (reasonable) model response would receive a BLEU score of 0.",
+      "label": "tab:toy",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Context of Conversation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Speaker A: Hey John, what do you want to do tonight?",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Speaker B: Why don't we go see a movie?",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Ground-Truth Response",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Nah, I hate that stuff, let's do something active.",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Model Response",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Oh sure! Heard the film about Turing is out!",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 119.43277740478516,
+            "y0": 154.10763549804688,
+            "x1": 298.8001403808594,
+            "y1": 165.01673889160156
+          },
+          {
+            "x0": 72.0,
+            "y0": 167.65664672851562,
+            "x1": 298.8001708984375,
+            "y1": 178.5657501220703
+          },
+          {
+            "x0": 72.0,
+            "y0": 181.20565795898438,
+            "x1": 291.098388671875,
+            "y1": 192.11476135253906
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 2",
+      "caption": "Models evaluated using the vector-based evaluation metrics, with 95% confidence intervals.",
+      "label": "results",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Ubuntu Dialogue Corpus",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Twitter Corpus",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Embedding",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Greedy",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Vector",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Embedding",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Greedy",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Vector",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Averaging",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Matching",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Extrema",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Averaging",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Matching",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Extrema",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "R-TFIDF",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.536 0.003",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.370 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.342 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.483 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.356 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.340 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "C-TFIDF",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.571 0.003",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.373 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.353 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.531 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.362 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.353 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "DE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.650 0.003",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.413 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.376 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.597 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.384 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.365 0.001",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.130 0.003",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.097 0.003",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.089 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.593 0.002",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.439 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.420 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "HRED",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.580 0.003",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.418 0.003",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.384 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.599 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.439 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          },
+          {
+            "text": "0.422 0.002",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 125.28267669677734,
+            "y0": 165.46463012695312,
+            "x1": 525.286376953125,
+            "y1": 176.3737335205078
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 3",
+      "caption": "Correlation between each metric and human judgements for each response. Results in bold are significant at .",
+      "label": "tab:correlation",
+      "numericCells": 72,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Twitter",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Ubuntu",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Metric",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Spearman",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Pearson",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Spearman",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Pearson",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Greedy",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2119",
+            "value": "0.2119",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.034",
+            "value": "0.034",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1994",
+            "value": "0.1994",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.047",
+            "value": "0.047",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.05276",
+            "value": "0.05276",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6",
+            "value": "0.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.02049",
+            "value": "0.02049",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.84",
+            "value": "0.84",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Average",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2259",
+            "value": "0.2259",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.024",
+            "value": "0.024",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1971",
+            "value": "0.1971",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.049",
+            "value": "0.049",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.1387",
+            "value": "-0.1387",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.17",
+            "value": "0.17",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.1631",
+            "value": "-0.1631",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.10",
+            "value": "0.10",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Extrema",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2103",
+            "value": "0.2103",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.036",
+            "value": "0.036",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1842",
+            "value": "0.1842",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.067",
+            "value": "0.067",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.09243",
+            "value": "0.09243",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.36",
+            "value": "0.36",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.002903",
+            "value": "-0.002903",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.98",
+            "value": "0.98",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "METEOR",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1887",
+            "value": "0.1887",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06",
+            "value": "0.06",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1927",
+            "value": "0.1927",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.055",
+            "value": "0.055",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06314",
+            "value": "0.06314",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.53",
+            "value": "0.53",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1419",
+            "value": "0.1419",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.16",
+            "value": "0.16",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-1",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1665",
+            "value": "0.1665",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.098",
+            "value": "0.098",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1288",
+            "value": "0.1288",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2",
+            "value": "0.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.02552",
+            "value": "-0.02552",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8",
+            "value": "0.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01929",
+            "value": "0.01929",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.85",
+            "value": "0.85",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3576",
+            "value": "0.3576",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3874",
+            "value": "0.3874",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.03819",
+            "value": "0.03819",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.71",
+            "value": "0.71",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.0586",
+            "value": "0.0586",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.56",
+            "value": "0.56",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-3",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3423",
+            "value": "0.3423",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1443",
+            "value": "0.1443",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.15",
+            "value": "0.15",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.0878",
+            "value": "0.0878",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.38",
+            "value": "0.38",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1116",
+            "value": "0.1116",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.27",
+            "value": "0.27",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-4",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3417",
+            "value": "0.3417",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1392",
+            "value": "0.1392",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.17",
+            "value": "0.17",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1218",
+            "value": "0.1218",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.23",
+            "value": "0.23",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1132",
+            "value": "0.1132",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.26",
+            "value": "0.26",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "ROUGE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1235",
+            "value": "0.1235",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.22",
+            "value": "0.22",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.09714",
+            "value": "0.09714",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.34",
+            "value": "0.34",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.05405",
+            "value": "0.05405",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.5933",
+            "value": "0.5933",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06401",
+            "value": "0.06401",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.53",
+            "value": "0.53",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 4",
+      "caption": "Correlation between each metric and human judgements for each response. Correlations shown in the human row result from randomly dividing human judges into two groups.",
+      "label": "tab:correlation",
+      "numericCells": 80,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Twitter",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Ubuntu",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Metric",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Spearman",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Pearson",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Spearman",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Pearson",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Greedy",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2119",
+            "value": "0.2119",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.034",
+            "value": "0.034",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1994",
+            "value": "0.1994",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.047",
+            "value": "0.047",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.05276",
+            "value": "0.05276",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.6",
+            "value": "0.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.02049",
+            "value": "0.02049",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.84",
+            "value": "0.84",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Average",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2259",
+            "value": "0.2259",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.024",
+            "value": "0.024",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1971",
+            "value": "0.1971",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.049",
+            "value": "0.049",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.1387",
+            "value": "-0.1387",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.17",
+            "value": "0.17",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.1631",
+            "value": "-0.1631",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.10",
+            "value": "0.10",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Extrema",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2103",
+            "value": "0.2103",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.036",
+            "value": "0.036",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1842",
+            "value": "0.1842",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.067",
+            "value": "0.067",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.09243",
+            "value": "0.09243",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.36",
+            "value": "0.36",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.002903",
+            "value": "-0.002903",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.98",
+            "value": "0.98",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "METEOR",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1887",
+            "value": "0.1887",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06",
+            "value": "0.06",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1927",
+            "value": "0.1927",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.055",
+            "value": "0.055",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06314",
+            "value": "0.06314",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.53",
+            "value": "0.53",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1419",
+            "value": "0.1419",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.16",
+            "value": "0.16",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-1",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1665",
+            "value": "0.1665",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.098",
+            "value": "0.098",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1288",
+            "value": "0.1288",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2",
+            "value": "0.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "-0.02552",
+            "value": "-0.02552",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.8",
+            "value": "0.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01929",
+            "value": "0.01929",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.85",
+            "value": "0.85",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3576",
+            "value": "0.3576",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3874",
+            "value": "0.3874",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.03819",
+            "value": "0.03819",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.71",
+            "value": "0.71",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.0586",
+            "value": "0.0586",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.56",
+            "value": "0.56",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-3",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3423",
+            "value": "0.3423",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1443",
+            "value": "0.1443",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.15",
+            "value": "0.15",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.0878",
+            "value": "0.0878",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.38",
+            "value": "0.38",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1116",
+            "value": "0.1116",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.27",
+            "value": "0.27",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "BLEU-4",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.3417",
+            "value": "0.3417",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1392",
+            "value": "0.1392",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.17",
+            "value": "0.17",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1218",
+            "value": "0.1218",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.23",
+            "value": "0.23",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1132",
+            "value": "0.1132",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.26",
+            "value": "0.26",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "ROUGE",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1235",
+            "value": "0.1235",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.22",
+            "value": "0.22",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.09714",
+            "value": "0.09714",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.34",
+            "value": "0.34",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.05405",
+            "value": "0.05405",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.5933",
+            "value": "0.5933",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.06401",
+            "value": "0.06401",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.53",
+            "value": "0.53",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Human",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.9476",
+            "value": "0.9476",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1.0",
+            "value": "1.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.0",
+            "value": "0.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.9550",
+            "value": "0.9550",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1.0",
+            "value": "1.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.0",
+            "value": "0.0",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 113.1927719116211,
+            "y0": 221.65463256835938,
+            "x1": 540.0003051757812,
+            "y1": 232.56373596191406
+          },
+          {
+            "x0": 72.0,
+            "y0": 235.20364379882812,
+            "x1": 408.9057312011719,
+            "y1": 246.1127471923828
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 5",
+      "caption": "Correlation between BLEU metric and human judgements after removing stopwords and punctuation for the Twitter dataset.",
+      "label": "tab:bleu_correlation",
+      "numericCells": 8,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Spearman",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Pearson",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "BLEU-1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.1580",
+            "value": "0.1580",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.12",
+            "value": "0.12",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.2074",
+            "value": "0.2074",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.038",
+            "value": "0.038",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "BLEU-2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.2030",
+            "value": "0.2030",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.043",
+            "value": "0.043",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.1300",
+            "value": "0.1300",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.20",
+            "value": "0.20",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 362.71636962890625,
+            "y0": 450.170654296875,
+            "x1": 540.0,
+            "y1": 461.0797424316406
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 463.71966552734375,
+            "x1": 540.0001220703125,
+            "y1": 474.6287536621094
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 477.2686767578125,
+            "x1": 465.9381103515625,
+            "y1": 488.1777648925781
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 6",
+      "caption": "Effect of differences in response length for the Twitter dataset, = absolute difference in #words between a ground truth response and proposed response",
+      "label": "tab:length_effect",
+      "numericCells": 15,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Mean score",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "p-value",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "(n=47)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "(n=53)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "BLEU-1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.1724",
+            "value": "0.1724",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.1009",
+            "value": "0.1009",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "BLEU-2",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.0744",
+            "value": "0.0744",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.04176",
+            "value": "0.04176",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Average",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.6587",
+            "value": "0.6587",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.6246",
+            "value": "0.6246",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.25",
+            "value": "0.25",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "METEOR",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "0.2386",
+            "value": "0.2386",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "0.2073",
+            "value": "0.2073",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "0.01",
+            "value": "0.01",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "Human",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "2.66",
+            "value": "2.66",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "2.57",
+            "value": "2.57",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "0.73",
+            "value": "0.73",
+            "emphasised": false,
+            "block": 5
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 7",
+      "caption": "Examples where the metrics rated the response poorly and humans rated it highly (left), and the converse (right). Both responses are given near-zero score by BLEU-N for N . While no metric will perform perfectly on all examples, we present these examples to provide intuition on how example-level errors become aggregated into poor correlation to human judgements at the corpus-level.",
+      "label": "fig:qual",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Context of Conversation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "A: dearest! question. how many thousands of people",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "can panaad occupy?",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "B: @user panaad has number k seat capacity while rizal",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "has number k thats why they choose rizal i think .",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Ground Truth Response",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "A: now i know about the siting capacity . thanks for the",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "info @user great evening.",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Proposed Response",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "A: @user makes sense. thanks!",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 8",
+      "caption": "Examples where the metrics rated the response poorly and humans rated it highly (left), and the converse (right). Both responses are given near-zero score by BLEU-N for N . While no metric will perform perfectly on all examples, we present these examples to provide intuition on how example-level errors become aggregated into poor correlation to human judgements at the corpus-level.",
+      "label": "fig:qual",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Context of Conversation",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "A: never felt more sad than i am now",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "B: @user aww why ?",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "A: @user @user its a long story ! sure you wanna know",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "it ? bahaha and thanks for caring btw heart",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Ground Truth Response",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "A: @user i don 't mind to hear it i 've got all day and",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "youre welcome number",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Proposed Response",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "A: @user i know , i 'm just so happy for you ! ! ! ! ! ! ! !",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 9",
+      "caption": "Distribution of pairwise scores between each pair of human annotators, other than the annotators that were discarded due to low scores.",
+      "label": "tab:kappa",
+      "numericCells": 7,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "# pairs",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "% pairs",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "253/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "100%",
+            "value": "100",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "251/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "99.2%",
+            "value": "99.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "225/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "88.9%",
+            "value": "88.9",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "162/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "64.0%",
+            "value": "64.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "50/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "19.8%",
+            "value": "19.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "3/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.2%",
+            "value": "1.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "0/253",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0%",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\BibTeX": "B{\\sc ib}\\TeX"
+  },
+  "references": [
+    {
+      "key": "artstein2009semi",
+      "raw": "R. Artstein, S. Gandhe, J. Gerten, A. Leuski, and D. Traum. 2009. Semi-formal evaluation of conversational characters. In Languages: From Formal to Natural, pages 22--35. Springer",
+      "authors": "R. Artstein, S. Gandhe, J. Gerten, A. Leuski, and D. Traum",
+      "title": "2009",
+      "venue": "Semi-formal evaluation of conversational characters In Languages: From Formal to Natural, pages 22--35. Springer",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "banerjee2005meteor",
+      "raw": "S. Banerjee and A. Lavie. 2005. METEOR: An automatic metric for mt evaluation with improved correlation with human judgments. In Proceedings of the ACL workshop on intrinsic and extrinsic evaluation measures for machine translation and/or summarization",
+      "authors": "S. Banerjee and A. Lavie",
+      "title": "2005",
+      "venue": "METEOR: An automatic metric for mt evaluation with improved correlation with human judgments In Proceedings of the ACL workshop on intrinsic and extrinsic evaluation measures for machine translation and/or summarization",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bojar2014findings",
+      "raw": "O. Bojar, C. Buck, C. Federmann, B. Haddow, P. Koehn, J. Leveling, C. Monz, P. Pecina, M. Post, H. Saint-Amand, et al. 2014. Findings of the 2014 workshop on statistical machine translation. In Proceedings of the Ninth Workshop on Statistical Machine Translation, pages 12--58. Association for Computational Linguistics Baltimore, MD, USA",
+      "authors": "O. Bojar, C. Buck, C. Federmann, B. Haddow, P. Koehn, J. Leveling, C. Monz, P. Pecina, M. Post, H. Saint-Amand, et al",
+      "title": "2014",
+      "venue": "Findings of the 2014 workshop on statistical machine translation In Proceedings of the Ninth Workshop on Statistical Machine Translation, pages 12--58. Association for Computational Linguistics Baltimore, MD, USA",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cahill2009correlating",
+      "raw": "A. Cahill. 2009. Correlating human and automatic evaluation of a german surface realiser. In Proceedings of the ACL-IJCNLP 2009 Conference Short Papers, pages 97--100. Association for Computational Linguistics",
+      "authors": "A. Cahill",
+      "title": "2009",
+      "venue": "Correlating human and automatic evaluation of a german surface realiser In Proceedings of the ACL-IJCNLP 2009 Conference Short Papers, pages 97--100. Association for Computational Linguistics",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "callison2006re",
+      "raw": "C. Callison-Burch, M. Osborne, and P. Koehn. 2006. Re-evaluation the role of bleu in machine translation research. In EACL, volume 6, pages 249--256",
+      "authors": "C. Callison-Burch, M. Osborne, and P. Koehn",
+      "title": "2006",
+      "venue": "Re-evaluation the role of bleu in machine translation research In EACL, volume 6, pages 249--256",
+      "year": 2006,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "callison2010findings",
+      "raw": "C. Callison-Burch, P. Koehn, C. Monz, K. Peterson, M. Przybocki, and O. F. Zaidan. 2010. Findings of the 2010 joint workshop on statistical machine translation and metrics for machine translation. In Proceedings of the Joint Fifth Workshop on Statistical Machine Translation and MetricsMATR, pages 17--53. Association for Computational Linguistics",
+      "authors": "C. Callison-Burch, P. Koehn, C. Monz, K. Peterson, M. Przybocki, and O. F. Zaidan",
+      "title": "2010",
+      "venue": "Findings of the 2010 joint workshop on statistical machine translation and metrics for machine translation In Proceedings of the Joint Fifth Workshop on Statistical Machine Translation and MetricsMATR, pages 17--53. Association for Computational Linguistics",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "callison2011findings",
+      "raw": "C. Callison-Burch, P. Koehn, C. Monz, and O. F. Zaidan. 2011. Findings of the 2011 workshop on statistical machine translation. In Proceedings of the Sixth Workshop on Statistical Machine Translation, pages 22--64. Association for Computational Linguistics",
+      "authors": "C. Callison-Burch, P. Koehn, C. Monz, and O. F. Zaidan",
+      "title": "2011",
+      "venue": "Findings of the 2011 workshop on statistical machine translation In Proceedings of the Sixth Workshop on Statistical Machine Translation, pages 22--64. Association for Computational Linguistics",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "chen2014systematic",
+      "raw": "B. Chen and C. Cherry. 2014. A systematic comparison of smoothing techniques for sentence-level bleu. ACL 2014, page 362",
+      "authors": "B. Chen and C. Cherry",
+      "title": "2014",
+      "venue": "A systematic comparison of smoothing techniques for sentence-level bleu ACL 2014, page 362",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cohen1968weighted",
+      "raw": "J. Cohen. 1968. Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit. Psychological bulletin, 70(4):213",
+      "authors": "J. Cohen",
+      "title": "1968",
+      "venue": "Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit Psychological bulletin, 70(4):213",
+      "year": 1968,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "espinosa2010further",
+      "raw": "D. Espinosa, R. Rajkumar, M. White, and S. Berleant. 2010. Further meta-evaluation of broad-coverage surface realization. In Proceedings of the 2010 Conference on Empirical Methods in Natural Language Processing, pages 564--574. Association for Computational Linguistics",
+      "authors": "D. Espinosa, R. Rajkumar, M. White, and S. Berleant",
+      "title": "2010",
+      "venue": "Further meta-evaluation of broad-coverage surface realization In Proceedings of the 2010 Conference on Empirical Methods in Natural Language Processing, pages 564--574. Association for Computational Linguistics",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "foltz1998measurement",
+      "raw": "P. W. Foltz, W. Kintsch, and T. K. Landauer. 1998. The measurement of textual coherence with latent semantic analysis. Discourse processes, 25(2-3):285--307",
+      "authors": "P. W. Foltz, W. Kintsch, and T. K. Landauer",
+      "title": "1998",
+      "venue": "The measurement of textual coherence with latent semantic analysis Discourse processes, 25(2-3):285--307",
+      "year": 1998,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Forgues2014",
+      "raw": "G. Forgues, J. Pineau, J.-M. Larcheveque, and R. Tremblay. 2014. Bootstrapping dialog systems with word embeddings",
+      "authors": "G. Forgues, J. Pineau, J.-M. Larcheveque, and R. Tremblay",
+      "title": "2014",
+      "venue": "Bootstrapping dialog systems with word embeddings",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "GalleyBSJAQMGD15",
+      "raw": "M. Galley, C. Brockett, A. Sordoni, Y. Ji, M. Auli, C. Quirk, M. l, J. Gao, and B. Dolan. 2015a. deltaBLEU: A discriminative metric for generation tasks with intrinsically diverse targets. In Proceedings of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (Short Papers)",
+      "authors": "M. Galley, C. Brockett, A. Sordoni, Y. Ji, M. Auli, C. Quirk, M. l, J. Gao, and B. Dolan",
+      "title": "2015a",
+      "venue": "deltaBLEU: A discriminative metric for generation tasks with intrinsically diverse targets In Proceedings of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (Short Papers)",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "galley2015deltableu",
+      "raw": "M. Galley, C. Brockett, A. Sordoni, Y. Ji, M. Auli, C. Quirk, M. Mitchell, J. Gao, and B. Dolan. 2015b. deltableu: A discriminative metric for generation tasks with intrinsically diverse targets. arXiv preprint arXiv:1506.06863",
+      "authors": "M. Galley, C. Brockett, A. Sordoni, Y. Ji, M. Auli, C. Quirk, M. Mitchell, J. Gao, and B. Dolan",
+      "title": "2015b",
+      "venue": "deltableu: A discriminative metric for generation tasks with intrinsically diverse targets arXiv preprint",
+      "year": null,
+      "arxivId": "1506.06863",
+      "doi": null
+    },
+    {
+      "key": "graham2015accurate",
+      "raw": "Y. Graham, N. Mathur, and T. Baldwin. 2015. Accurate evaluation of segment-level machine translation metrics. In Proc. of NAACL-HLT, pages 1183--1191. Citeseer",
+      "authors": "Y. Graham, N. Mathur, and T. Baldwin",
+      "title": "2015",
+      "venue": "Accurate evaluation of segment-level machine translation metrics In Proc. of NAACL-HLT, pages 1183--1191. Citeseer",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "graves2013generating",
+      "raw": "A. Graves. 2013. Generating sequences with recurrent neural networks. arXiv preprint arXiv:1308.0850",
+      "authors": "A. Graves",
+      "title": "2013",
+      "venue": "Generating sequences with recurrent neural networks arXiv preprint",
+      "year": 2013,
+      "arxivId": "1308.0850",
+      "doi": null
+    },
+    {
+      "key": "hochreiter97lstm",
+      "raw": "S. Hochreiter and J. Schmidhuber. 1997. Long short-term memory. Neural Computation, 9(8):1735--1780",
+      "authors": "S. Hochreiter and J. Schmidhuber",
+      "title": "1997",
+      "venue": "Long short-term memory Neural Computation, 9(8):1735--1780",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hovy199toward",
+      "raw": "E. Hovy. 1999. Toward finely differentiated evaluation metrics for machine translation. In Proceedings of the Eagles Workshop on Standards and Evaluation",
+      "authors": "E. Hovy",
+      "title": "1999",
+      "venue": "Toward finely differentiated evaluation metrics for machine translation In Proceedings of the Eagles Workshop on Standards and Evaluation",
+      "year": 1999,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "jokinen2009spoken",
+      "raw": "K. Jokinen and M. McTear. 2009. Spoken Dialogue Systems. Morgan Claypool",
+      "authors": "K. Jokinen and M. McTear",
+      "title": "2009",
+      "venue": "Spoken Dialogue Systems Morgan Claypool",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kamm1995user",
+      "raw": "C. Kamm. 1995. User interfaces for voice applications. Proceedings of the National Academy of Sciences, 92(22):10031--10037",
+      "authors": "C. Kamm",
+      "title": "1995",
+      "venue": "User interfaces for voice applications Proceedings of the National Academy of Sciences, 92(22):10031--10037",
+      "year": 1995,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kiros2015skip",
+      "raw": "R. Kiros, Y. Zhu, R. R. Salakhutdinov, R. Zemel, R. Urtasun, A. Torralba, and S. Fidler. 2015. Skip-thought vectors. In Advances in Neural Information Processing Systems, pages 3276--3284",
+      "authors": "R. Kiros, Y. Zhu, R. R. Salakhutdinov, R. Zemel, R. Urtasun, A. Torralba, and S. Fidler",
+      "title": "2015",
+      "venue": "Skip-thought vectors In Advances in Neural Information Processing Systems, pages 3276--3284",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "landauer1997solution",
+      "raw": "T. K. Landauer and S. T. Dumais. 1997. A solution to plato's problem: The latent semantic analysis theory of acquisition, induction, and representation of knowledge. Psychological review, 104(2):211",
+      "authors": "T. K. Landauer and S. T. Dumais",
+      "title": "1997",
+      "venue": "A solution to plato's problem: The latent semantic analysis theory of acquisition, induction, and representation of knowledge Psychological review, 104(2):211",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lasguido2014utilizing",
+      "raw": "N. Lasguido, S. Sakti, G. Neubig, T. Tomoki, and S. Nakamura. 2014. Utilizing human-to-human conversation examples for a multi domain chat-oriented dialog system. IEICE TRANSACTIONS on Information and Systems, 97(6):1497--1505",
+      "authors": "N. Lasguido, S. Sakti, G. Neubig, T. Tomoki, and S. Nakamura",
+      "title": "2014",
+      "venue": "Utilizing human-to-human conversation examples for a multi domain chat-oriented dialog system IEICE TRANSACTIONS on Information and Systems, 97(6):1497--1505",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "li2015diversity",
+      "raw": "J. Li, M. Galley, C. Brockett, J. Gao, and B. Dolan. 2015. A diversity-promoting objective function for neural conversation models. arXiv preprint arXiv:1510.03055",
+      "authors": "J. Li, M. Galley, C. Brockett, J. Gao, and B. Dolan",
+      "title": "2015",
+      "venue": "A diversity-promoting objective function for neural conversation models arXiv preprint",
+      "year": 2015,
+      "arxivId": "1510.03055",
+      "doi": null
+    },
+    {
+      "key": "li2016persona",
+      "raw": "J. Li, M. Galley, C. Brockett, J. Gao, and B. Dolan. 2016. A persona-based neural conversation model. arXiv preprint arXiv:1603.06155",
+      "authors": "J. Li, M. Galley, C. Brockett, J. Gao, and B. Dolan",
+      "title": "2016",
+      "venue": "A persona-based neural conversation model arXiv preprint",
+      "year": 2016,
+      "arxivId": "1603.06155",
+      "doi": null
+    },
+    {
+      "key": "lin2004rouge",
+      "raw": "C.-Y. Lin. 2004. Rouge: A package for automatic evaluation of summaries. In Text summarization branches out: Proceedings of the ACL-04 workshop, volume 8",
+      "authors": "C.-Y. Lin",
+      "title": "2004",
+      "venue": "Rouge: A package for automatic evaluation of summaries In Text summarization branches out: Proceedings of the ACL-04 workshop, volume 8",
+      "year": 2004,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lowe2015ubuntu",
+      "raw": "R. Lowe, N. Pow, I. V. Serban, and J. Pineau. 2015. The ubuntu dialogue corpus: A large dataset for research in unstructured multi-turn dialogue systems. In SIGDIAL",
+      "authors": "R. Lowe, N. Pow, I. V. Serban, and J. Pineau",
+      "title": "2015",
+      "venue": "The ubuntu dialogue corpus: A large dataset for research in unstructured multi-turn dialogue systems In SIGDIAL",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mikolov2013distributed",
+      "raw": "T. Mikolov, I. Sutskever, K. Chen, G. S. Corrado, and J. Dean. 2013. Distributed representations of words and phrases and their compositionality. In Advances in neural information processing systems, pages 3111--3119",
+      "authors": "T. Mikolov, I. Sutskever, K. Chen, G. S. Corrado, and J. Dean",
+      "title": "2013",
+      "venue": "Distributed representations of words and phrases and their compositionality In Advances in neural information processing systems, pages 3111--3119",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mitchell2008vector",
+      "raw": "J. Mitchell and M. Lapata. 2008. Vector-based models of semantic composition. In ACL, pages 236--244",
+      "authors": "J. Mitchell and M. Lapata",
+      "title": "2008",
+      "venue": "Vector-based models of semantic composition In ACL, pages 236--244",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "moller2006memo",
+      "raw": "S. M\\\"oller, R. Englert, K. Engelbrecht, V. Hafner, A. Jameson, A. Oulasvirta, A. Raake, and N. Reithinger. 2006. MeMo: towards automatic usability evaluation of spoken dialogue services by user error simulations. In INTERSPEECH",
+      "authors": "S. M\\\"oller, R. Englert, K. Engelbrecht, V. Hafner, A. Jameson, A. Oulasvirta, A. Raake, and N. Reithinger",
+      "title": "2006",
+      "venue": "MeMo: towards automatic usability evaluation of spoken dialogue services by user error simulations In INTERSPEECH",
+      "year": 2006,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "papineni2002bleu",
+      "raw": "K. Papineni, S. Roukos, T. Ward, and W. Zhu. 2002a. BLEU: a method for automatic evaluation of machine translation. In Proceedings of the 40th annual meeting on Association for Computational Linguistics (ACL)",
+      "authors": "K. Papineni, S. Roukos, T. Ward, and W. Zhu",
+      "title": "2002a",
+      "venue": "BLEU: a method for automatic evaluation of machine translation In Proceedings of the 40th annual meeting on Association for Computational Linguistics (ACL)",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "papineni2002corpus",
+      "raw": "K. Papineni, S. Roukos, T. Ward, J. Henderson, and F. Reeder. 2002b. Corpus-based comprehensive and diagnostic MT evaluation: Initial Arabic, Chinese, French, and Spanish results. In Proceedings of the second international conference on Human Language Technology Research, pages 132--137",
+      "authors": "K. Papineni, S. Roukos, T. Ward, J. Henderson, and F. Reeder",
+      "title": "2002b",
+      "venue": "Corpus-based comprehensive and diagnostic MT evaluation: Initial Arabic, Chinese, French, and Spanish results In Proceedings of the second international conference on Human Language Technology Research, pages 132--137",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "reiter2009investigation",
+      "raw": "E. Reiter and A. Belz. 2009. An investigation into the validity of some metrics for automatically evaluating natural language generation systems. Computational Linguistics, 35(4):529--558",
+      "authors": "E. Reiter and A. Belz",
+      "title": "2009",
+      "venue": "An investigation into the validity of some metrics for automatically evaluating natural language generation systems Computational Linguistics, 35(4):529--558",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Ritter:2010:UMT:1857999.1858019",
+      "raw": "A. Ritter, C. Cherry, and B. Dolan. 2010. Unsupervised modeling of twitter conversations. In North American Chapter of the Association for Computational Linguistics (NAACL)",
+      "authors": "A. Ritter, C. Cherry, and B. Dolan",
+      "title": "2010",
+      "venue": "Unsupervised modeling of twitter conversations In North American Chapter of the Association for Computational Linguistics (NAACL)",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ritter2011data",
+      "raw": "A. Ritter, C. Cherry, and W. B. Dolan. 2011. Data-driven response generation in social media. In Proceedings of the conference on empirical methods in natural language processing, pages 583--593. Association for Computational Linguistics",
+      "authors": "A. Ritter, C. Cherry, and W. B. Dolan",
+      "title": "2011",
+      "venue": "Data-driven response generation in social media In Proceedings of the conference on empirical methods in natural language processing, pages 583--593. Association for Computational Linguistics",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Rus:2012:CGO:2390384.2390403",
+      "raw": "V. Rus and M. Lintean. 2012. A comparison of greedy and optimal assessment of natural language student input using word-to-word similarity metrics. In Proceedings of the Seventh Workshop on Building Educational Applications Using NLP, pages 157--162, Stroudsburg, PA, USA. Association for Computational Linguistics",
+      "authors": "V. Rus and M. Lintean",
+      "title": "2012",
+      "venue": "A comparison of greedy and optimal assessment of natural language student input using word-to-word similarity metrics In Proceedings of the Seventh Workshop on Building Educational Applications Using NLP, pages 157--162, Stroudsburg, PA, USA. Association for Computational Linguistics",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "schatzmann2005quantitative",
+      "raw": "J. Schatzmann, K. Georgila, and S. Young. 2005. Quantitative evaluation of user simulation techniques for spoken dialogue systems. In 6th Special Interest Group on Discourse and Dialogue (SIGDIAL)",
+      "authors": "J. Schatzmann, K. Georgila, and S. Young",
+      "title": "2005",
+      "venue": "Quantitative evaluation of user simulation techniques for spoken dialogue systems In 6th Special Interest Group on Discourse and Dialogue (SIGDIAL)",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "2015arXiv150704808S",
+      "raw": "I. V. Serban, A. Sordoni, Y. Bengio, A. Courville, and J. Pineau. 2015. Building End-To-End Dialogue Systems Using Generative Hierarchical Neural Networks. In AAAI Conference on Artificial Intelligence",
+      "authors": "I. V. Serban, A. Sordoni, Y. Bengio, A. Courville, and J. Pineau",
+      "title": "2015",
+      "venue": "Building End-To-End Dialogue Systems Using Generative Hierarchical Neural Networks In AAAI Conference on Artificial Intelligence",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "serban2016hierarchical",
+      "raw": "I. V. Serban, A. Sordoni, R. Lowe, L. Charlin, J. Pineau, A. Courville, and Y. Bengio. 2016. A hierarchical latent variable encoder-decoder model for generating dialogues. arXiv preprint arXiv:1605.06069",
+      "authors": "I. V. Serban, A. Sordoni, R. Lowe, L. Charlin, J. Pineau, A. Courville, and Y. Bengio",
+      "title": "2016",
+      "venue": "A hierarchical latent variable encoder-decoder model for generating dialogues arXiv preprint",
+      "year": 2016,
+      "arxivId": "1605.06069",
+      "doi": null
+    },
+    {
+      "key": "sordoni2015aneural",
+      "raw": "A. Sordoni, M. Galley, M. Auli, C. Brockett, Y. Ji, M. Mitchell, J. Nie, J. Gao, and B. Dolan. 2015. A neural network approach to context-sensitive generation of conversational responses. In Conference of the North American Chapter of the Association for Computational Linguistics (NAACL-HLT 2015)",
+      "authors": "A. Sordoni, M. Galley, M. Auli, C. Brockett, Y. Ji, M. Mitchell, J. Nie, J. Gao, and B. Dolan",
+      "title": "2015",
+      "venue": "A neural network approach to context-sensitive generation of conversational responses In Conference of the North American Chapter of the Association for Computational Linguistics (NAACL-HLT 2015)",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "stent2005evaluating",
+      "raw": "A. Stent, M. Marge, and M. Singhai. 2005. Evaluating evaluation methods for generation in the presence of variation. In International Conference on Intelligent Text Processing and Computational Linguistics, pages 341--351. Springer",
+      "authors": "A. Stent, M. Marge, and M. Singhai",
+      "title": "2005",
+      "venue": "Evaluating evaluation methods for generation in the presence of variation In International Conference on Intelligent Text Processing and Computational Linguistics, pages 341--351. Springer",
+      "year": 2005,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "vinyals2015neural",
+      "raw": "O. Vinyals and Q. Le. 2015. A neural conversational model. arXiv preprint arXiv:1506.05869",
+      "authors": "O. Vinyals and Q. Le",
+      "title": "2015",
+      "venue": "A neural conversational model arXiv preprint",
+      "year": 2015,
+      "arxivId": "1506.05869",
+      "doi": null
+    },
+    {
+      "key": "walker1997paradise",
+      "raw": "M. Walker, D. Litman, C. Kamm, and A. Abella. 1997. Paradise: A framework for evaluating spoken dialogue agents. In Proceedings of the eighth conference on European chapter of the Association for Computational Linguistics, pages 271--280. ACL",
+      "authors": "M. Walker, D. Litman, C. Kamm, and A. Abella",
+      "title": "1997",
+      "venue": "Paradise: A framework for evaluating spoken dialogue agents In Proceedings of the eighth conference on European chapter of the Association for Computational Linguistics, pages 271--280. ACL",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "wen2015semantically",
+      "raw": "T.-H. Wen, M. Gasic, N. Mrksic, P.-H. Su, D. Vandyke, and S. Young. 2015. Semantically conditioned lstm-based natural language generation for spoken dialogue systems. arXiv preprint arXiv:1508.01745",
+      "authors": "T.-H. Wen, M. Gasic, N. Mrksic, P.-H. Su, D. Vandyke, and S. Young",
+      "title": "2015",
+      "venue": "Semantically conditioned lstm-based natural language generation for spoken dialogue systems arXiv preprint",
+      "year": 2015,
+      "arxivId": "1508.01745",
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/WietingBGL15a",
+      "raw": "J. Wieting, M. Bansal, K. Gimpel, and K. Livescu. 2015. Towards universal paraphrastic sentence embeddings. CoRR, abs/1511.08198",
+      "authors": "J. Wieting, M. Bansal, K. Gimpel, and K. Livescu",
+      "title": "2015",
+      "venue": "Towards universal paraphrastic sentence embeddings CoRR, abs/1511.08198",
+      "year": 2015,
+      "arxivId": "1511.08198",
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "G(r, \\hat{r}) = \\frac{\\sum_{w \\in r;} \\max_{\\hat{w}\\in\\hat{r}} cos\\_sim(e_w, e_{\\hat{w}}) }{|r|} \\\\\nGM(r, \\hat{r}) = \\frac{G(r, \\hat{r}) + G(\\hat{r}, r)}{2}",
+      "environment": "gather*",
+      "labels": []
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 663,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 93.81797790527344,
+            "y0": 283.71051025390625,
+            "x1": 276.9803771972656,
+            "y1": 293.6731262207031
+          },
+          {
+            "x0": 93.81797790527344,
+            "y0": 295.6654968261719,
+            "x1": 276.9803771972656,
+            "y1": 305.62811279296875
+          },
+          {
+            "x0": 93.81797790527344,
+            "y0": 307.6204833984375,
+            "x1": 276.98040771484375,
+            "y1": 317.5830993652344
+          },
+          {
+            "x0": 93.81797790527344,
+            "y0": 319.5754699707031,
+            "x1": 112.90631103515625,
+            "y1": 329.5380859375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 3633,
+      "numbers": 0,
+      "citations": 16,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 71.9999771118164,
+            "y0": 513.2615966796875,
+            "x1": 298.80010986328125,
+            "y1": 524.170654296875
+          },
+          {
+            "x0": 71.9999771118164,
+            "y0": 526.8115234375,
+            "x1": 298.8001708984375,
+            "y1": 537.7205810546875
+          },
+          {
+            "x0": 71.9999771118164,
+            "y0": 540.3605346679688,
+            "x1": 298.8001708984375,
+            "y1": 551.2695922851562
+          },
+          {
+            "x0": 71.9999771118164,
+            "y0": 553.9095458984375,
+            "x1": 272.1274108886719,
+            "y1": 564.818603515625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related Work",
+      "chars": 2866,
+      "numbers": 1,
+      "citations": 17,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 576.23486328125,
+            "x1": 298.8002624511719,
+            "y1": 587.1439208984375
+          },
+          {
+            "x0": 72.0,
+            "y0": 589.7838134765625,
+            "x1": 298.8002014160156,
+            "y1": 600.69287109375
+          },
+          {
+            "x0": 72.0,
+            "y0": 603.3328247070312,
+            "x1": 298.8001403808594,
+            "y1": 614.2418823242188
+          },
+          {
+            "x0": 72.0,
+            "y0": 616.8818359375,
+            "x1": 298.8001708984375,
+            "y1": 627.7908935546875
+          },
+          {
+            "x0": 72.0,
+            "y0": 630.4318237304688,
+            "x1": 247.98558044433594,
+            "y1": 641.3408813476562
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Evaluation Metrics",
+      "chars": 356,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 221.39266967773438,
+            "x1": 298.8001403808594,
+            "y1": 232.30177307128906
+          },
+          {
+            "x0": 72.0,
+            "y0": 234.94168090820312,
+            "x1": 298.8001708984375,
+            "y1": 245.8507843017578
+          },
+          {
+            "x0": 72.0,
+            "y0": 248.49069213867188,
+            "x1": 281.20379638671875,
+            "y1": 259.3997802734375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Word Overlap-based Metrics",
+      "chars": 2406,
+      "numbers": 3,
+      "citations": 6,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 349.1377258300781,
+            "x1": 298.8002014160156,
+            "y1": 360.04681396484375
+          },
+          {
+            "x0": 72.0,
+            "y0": 362.6867370605469,
+            "x1": 298.796875,
+            "y1": 373.5958251953125
+          },
+          {
+            "x0": 72.00000762939453,
+            "y0": 376.2367248535156,
+            "x1": 188.70555114746094,
+            "y1": 387.14581298828125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Embedding-based Metrics",
+      "chars": 2958,
+      "numbers": 0,
+      "citations": 7,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 92.57266235351562,
+            "x1": 298.80010986328125,
+            "y1": 103.48176574707031
+          },
+          {
+            "x0": 72.0,
+            "y0": 106.12167358398438,
+            "x1": 298.8002014160156,
+            "y1": 117.03077697753906
+          },
+          {
+            "x0": 72.0,
+            "y0": 119.67068481445312,
+            "x1": 298.80047607421875,
+            "y1": 130.5797882080078
+          },
+          {
+            "x0": 72.0,
+            "y0": 133.21969604492188,
+            "x1": 119.77095794677734,
+            "y1": 144.12879943847656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Dialogue Response Generation Models",
+      "chars": 988,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 313.19989013671875,
+            "y0": 577.307861328125,
+            "x1": 539.9998779296875,
+            "y1": 588.2169189453125
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 590.8568115234375,
+            "x1": 539.9998779296875,
+            "y1": 601.765869140625
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 604.4058227539062,
+            "x1": 539.9998779296875,
+            "y1": 615.3148803710938
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 617.954833984375,
+            "x1": 539.9999389648438,
+            "y1": 628.8638916015625
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 631.5048217773438,
+            "x1": 520.2305908203125,
+            "y1": 642.4138793945312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Retrieval Models",
+      "chars": 5147,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 103.38548278808594,
+            "y0": 213.96359252929688,
+            "x1": 298.80010986328125,
+            "y1": 224.87269592285156
+          },
+          {
+            "x0": 72.0,
+            "y0": 227.51260375976562,
+            "x1": 149.149169921875,
+            "y1": 238.4217071533203
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Generative Models",
+      "chars": 1022,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 313.20001220703125,
+            "y0": 698.1776733398438,
+            "x1": 540.0000610351562,
+            "y1": 709.0867309570312
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 711.7266845703125,
+            "x1": 379.83270263671875,
+            "y1": 722.6357421875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Conclusions from an Incomplete Analysis",
+      "chars": 2007,
+      "numbers": 1,
+      "citations": 1,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 603.332763671875,
+            "x1": 298.80010986328125,
+            "y1": 614.2418212890625
+          },
+          {
+            "x0": 72.0,
+            "y0": 616.8827514648438,
+            "x1": 298.8001403808594,
+            "y1": 627.7918090820312
+          },
+          {
+            "x0": 72.0,
+            "y0": 630.4317626953125,
+            "x1": 298.800048828125,
+            "y1": 641.3408203125
+          },
+          {
+            "x0": 72.0,
+            "y0": 643.980712890625,
+            "x1": 188.17100524902344,
+            "y1": 654.8897705078125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "results",
+      "title": "Human Correlation Analysis",
+      "chars": 7577,
+      "numbers": 19,
+      "citations": 4,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 400.7380065917969,
+            "y0": 657.52978515625,
+            "x1": 540.0034790039062,
+            "y1": 668.4388427734375
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 671.0787963867188,
+            "x1": 540.0,
+            "y1": 681.9878540039062
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 684.6278076171875,
+            "x1": 540.000244140625,
+            "y1": 695.536865234375
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 698.1777954101562,
+            "x1": 412.036376953125,
+            "y1": 709.0868530273438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "discussion",
+      "title": "Discussion",
+      "chars": 3398,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 326.8907165527344,
+            "x1": 298.8002014160156,
+            "y1": 337.7998046875
+          },
+          {
+            "x0": 72.0,
+            "y0": 340.4407043457031,
+            "x1": 298.8001708984375,
+            "y1": 351.34979248046875
+          },
+          {
+            "x0": 72.0,
+            "y0": 353.9897155761719,
+            "x1": 298.8001708984375,
+            "y1": 364.8988037109375
+          },
+          {
+            "x0": 72.0,
+            "y0": 367.5387268066406,
+            "x1": 96.54547882080078,
+            "y1": 378.44781494140625
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 2,
+      "extends": 0,
+      "contests": 0,
+      "compares": 2,
+      "background": 37,
+      "traversable": 1
+    },
+    "foundation": {
+      "key": "graves2013generating",
+      "stance": "inherits",
+      "cue": "using",
+      "sentence": "During test time, the model is given a context, encodes it with the LSTM and generates a response using a greedy beam search procedure [Graves 2013]. HRED. Finally we consider the Hierarchical Recurrent Encoder-Decoder (HRED) [Serban et al. 2015].",
+      "section": "Generative Models",
+      "sectionKind": "method",
+      "ordinal": 30,
+      "title": "2013",
+      "authors": "A. Graves",
+      "year": 2013,
+      "arxivId": "1308.0850",
+      "inCorpus": true,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 179.70553588867188,
+            "y0": 347.3906555175781,
+            "x1": 298.8001403808594,
+            "y1": 358.29974365234375
+          },
+          {
+            "x0": 71.99999237060547,
+            "y0": 360.9406433105469,
+            "x1": 298.8002014160156,
+            "y1": 371.8497314453125
+          },
+          {
+            "x0": 71.99999237060547,
+            "y0": 374.4896545410156,
+            "x1": 298.8001403808594,
+            "y1": 385.39874267578125
+          },
+          {
+            "x0": 71.99999237060547,
+            "y0": 388.0386657714844,
+            "x1": 115.61458587646484,
+            "y1": 398.94775390625
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Forgues2014",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "The embedding average, e\u0305, is defined as the mean of the word embeddings of each token in a sentence r: e\u0305_r = \u2211_w\u2208 r e_w/|\u2211_w'\u2208 r e_w'|. To compare a ground truth response r and retrieved response r\u0302, we compute the cosine similarity between their respective sentence level embeddings: EA:= cos(e\u0305_r,e\u0305_r\u0302). Vector Extrema. Another way to calculate sentence-level embeddings is using vector extrema [Forgues et al. 2014].",
+        "section": "Embedding-based Metrics",
+        "sectionKind": "experiments",
+        "ordinal": 25,
+        "title": "2014",
+        "authors": "G. Forgues, J. Pineau, J.-M. Larcheveque, and R. Tremblay",
+        "year": 2014,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 378.58392333984375,
+              "y0": 199.7692413330078,
+              "x1": 395.18817138671875,
+              "y1": 211.813232421875
+            },
+            {
+              "x0": 313.19989013671875,
+              "y0": 220.54710388183594,
+              "x1": 343.603515625,
+              "y1": 231.45619201660156
+            },
+            {
+              "x0": 353.92352294921875,
+              "y0": 220.54710388183594,
+              "x1": 397.04718017578125,
+              "y1": 231.45619201660156
+            },
+            {
+              "x0": 407.9588928222656,
+              "y0": 220.64669799804688,
+              "x1": 443.7080078125,
+              "y1": 231.55580139160156
+            },
+            {
+              "x0": 454.02801513671875,
+              "y0": 220.64669799804688,
+              "x1": 472.0934753417969,
+              "y1": 231.55580139160156
+            },
+            {
+              "x0": 482.42437744140625,
+              "y0": 220.64669799804688,
+              "x1": 490.9116516113281,
+              "y1": 231.55580139160156
+            },
+            {
+              "x0": 501.2316589355469,
+              "y0": 220.64669799804688,
+              "x1": 540.0025024414062,
+              "y1": 231.55580139160156
+            },
+            {
+              "x0": 313.19989013671875,
+              "y0": 234.19570922851562,
+              "x1": 540.0,
+              "y1": 245.1048126220703
+            },
+            {
+              "x0": 313.19989013671875,
+              "y0": 247.74569702148438,
+              "x1": 338.03985595703125,
+              "y1": 258.65478515625
+            }
+          ]
+        }
+      },
+      {
+        "key": "graves2013generating",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "During test time, the model is given a context, encodes it with the LSTM and generates a response using a greedy beam search procedure [Graves 2013]. HRED. Finally we consider the Hierarchical Recurrent Encoder-Decoder (HRED) [Serban et al. 2015].",
+        "section": "Generative Models",
+        "sectionKind": "method",
+        "ordinal": 30,
+        "title": "2013",
+        "authors": "A. Graves",
+        "year": 2013,
+        "arxivId": "1308.0850",
+        "inCorpus": true,
+        "anchor": {
+          "page": 5,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 179.70553588867188,
+              "y0": 347.3906555175781,
+              "x1": 298.8001403808594,
+              "y1": 358.29974365234375
+            },
+            {
+              "x0": 71.99999237060547,
+              "y0": 360.9406433105469,
+              "x1": 298.8002014160156,
+              "y1": 371.8497314453125
+            },
+            {
+              "x0": 71.99999237060547,
+              "y0": 374.4896545410156,
+              "x1": 298.8001403808594,
+              "y1": 385.39874267578125
+            },
+            {
+              "x0": 71.99999237060547,
+              "y0": 388.0386657714844,
+              "x1": 115.61458587646484,
+              "y1": 398.94775390625
+            }
+          ]
+        }
+      },
+      {
+        "key": "hochreiter97lstm",
+        "stance": "compares",
+        "cue": "baseline",
+        "sentence": "In this context, we refer to a model as generative if it is able to generate entirely new sentences that are unseen in the training set. LSTM language model. The baseline model is an LSTM language model [Hochreiter et al. 1997] trained to predict the next word in the (context, response) pair.",
+        "section": "Generative Models",
+        "sectionKind": "method",
+        "ordinal": 29,
+        "title": "1997",
+        "authors": "S. Hochreiter and J. Schmidhuber",
+        "year": 1997,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": null
+      },
+      {
+        "key": "lowe2015ubuntu",
+        "stance": "compares",
+        "cue": "we compare",
+        "sentence": "To illustrate this point, we compare the performance of selected models according to the embedding metrics on two different domains: the Ubuntu Dialogue Corpus [Lowe et al. 2015], which contains technical vocabulary and where conversations are often oriented towards solving a particular problem, and a non-technical Twitter corpus collected following the procedure of Ritter et al. Ritter:2010:UMT:1857999.1858019.",
+        "section": "Conclusions from an Incomplete Analysis",
+        "sectionKind": "method",
+        "ordinal": 32,
+        "title": "2015",
+        "authors": "R. Lowe, N. Pow, I. V. Serban, and J. Pineau",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": null
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "We focus on metrics that are model-independent, i.e. where the model generating the response does not also evaluate its quality; thus, we do not consider word perplexity, although it has been used to evaluate unsupervised dialogue models [Serban et al. 2015].",
+      "anchorText": "We focus on metrics that are model-independent, i.e. where the model generating the response does not also evaluate its quality; thus, we do not consider word perplexity, although it has been used to evaluate unsupervised dialogue models",
+      "kind": "simplifying",
+      "support": "cited",
+      "cue": "We focus on",
+      "section": "Related Work",
+      "sectionKind": "related",
+      "cites": [
+        "2015arXiv150704808S"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 72.0,
+            "y0": 576.23486328125,
+            "x1": 298.8002624511719,
+            "y1": 587.1439208984375
+          },
+          {
+            "x0": 72.0,
+            "y0": 589.7838134765625,
+            "x1": 298.8002014160156,
+            "y1": 600.69287109375
+          },
+          {
+            "x0": 72.0,
+            "y0": 603.3328247070312,
+            "x1": 298.8001403808594,
+            "y1": 614.2418823242188
+          },
+          {
+            "x0": 72.0,
+            "y0": 616.8818359375,
+            "x1": 298.8001708984375,
+            "y1": 627.7908935546875
+          },
+          {
+            "x0": 72.0,
+            "y0": 630.4318237304688,
+            "x1": 247.98558044433594,
+            "y1": 641.3408813476562
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "Further, we only consider metrics that can be used to evaluate proposed responses against ground-truth responses, so we do not consider retrieval-based metrics such as recall, which has been used to evaluate dialogue models [Schatzmann et al. 2005; Lowe et al. 2015].",
+      "anchorText": "Further, we only consider metrics that can be used to evaluate proposed responses against ground-truth responses, so we do not consider retrieval-based metrics such as recall, which has been used to evaluate dialogue models",
+      "kind": "simplifying",
+      "support": "cited",
+      "cue": "we do not consider",
+      "section": "Related Work",
+      "sectionKind": "related",
+      "cites": [
+        "schatzmann2005quantitative",
+        "lowe2015ubuntu"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 313.20001220703125,
+            "y0": 74.68576049804688,
+            "x1": 500.5201110839844,
+            "y1": 85.59486389160156
+          },
+          {
+            "x0": 156.03280639648438,
+            "y0": 671.0787963867188,
+            "x1": 298.80010986328125,
+            "y1": 681.9878540039062
+          },
+          {
+            "x0": 72.0,
+            "y0": 684.6278076171875,
+            "x1": 298.8002014160156,
+            "y1": 695.536865234375
+          },
+          {
+            "x0": 72.0,
+            "y0": 698.1777954101562,
+            "x1": 298.8001708984375,
+            "y1": 709.0868530273438
+          },
+          {
+            "x0": 72.0,
+            "y0": 711.726806640625,
+            "x1": 298.8001708984375,
+            "y1": 722.6358642578125
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "Dialogue response generation given solely the context intuitively has a higher diversity (or entropy) than translation given text in a source language, or surface realization given some intermediate form [Artstein et al. 2009].",
+      "anchorText": "Dialogue response generation given solely the context intuitively has a higher diversity (or entropy) than translation given text in a source language, or surface realization given some intermediate form",
+      "kind": "conjectural",
+      "support": "cited",
+      "cue": "intuitively",
+      "section": "Related Work",
+      "sectionKind": "related",
+      "cites": [
+        "artstein2009semi"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 180.08737182617188,
+            "y0": 115.33267211914062,
+            "x1": 298.8001403808594,
+            "y1": 126.24177551269531
+          },
+          {
+            "x0": 72.0,
+            "y0": 128.88265991210938,
+            "x1": 298.8001403808594,
+            "y1": 139.79176330566406
+          },
+          {
+            "x0": 72.0,
+            "y0": 142.43167114257812,
+            "x1": 298.8001403808594,
+            "y1": 153.3407745361328
+          },
+          {
+            "x0": 72.0,
+            "y0": 155.98068237304688,
+            "x1": 298.80023193359375,
+            "y1": 166.88978576660156
+          },
+          {
+            "x0": 72.0,
+            "y0": 169.52969360351562,
+            "x1": 150.46917724609375,
+            "y1": 180.4387969970703
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We focus on metrics that compare it to the ground truth response of the conversation.",
+      "anchorText": "We focus on metrics that compare it to the ground truth response of the conversation.",
+      "kind": "simplifying",
+      "support": "bare",
+      "cue": "We focus on",
+      "section": "Evaluation Metrics",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 284.53106689453125,
+            "y0": 248.49069213867188,
+            "x1": 298.8001403808594,
+            "y1": 259.3997802734375
+          },
+          {
+            "x0": 72.0,
+            "y0": 262.0397033691406,
+            "x1": 298.8001708984375,
+            "y1": 272.94879150390625
+          },
+          {
+            "x0": 72.0,
+            "y0": 275.5896911621094,
+            "x1": 196.9964599609375,
+            "y1": 286.498779296875
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "However, they carried out their experiments in a very different setting with multiple ground truth responses, which are rarely available in practice, and without providing any qualitative analysis of their results. We denote the ground truth response as r (thus we assume that there is a single candidate ground truth response), and the proposed response as r\u0302.",
+      "anchorText": "However, they carried out their experiments in a very different setting with multiple ground truth responses, which are rarely available in practice, and without providing any qualitative analysis of their results. We denote the ground truth response as",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "we assume",
+      "section": "Word Overlap-based Metrics",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "It first computes an n-gram precision for the whole dataset (we assume that there is a single candidate ground truth response per context): P_n(r,r\u0302) = \u2211_k min(h(k,r), h(k,r\u0302_i))/\u2211_k h(k,r_i) where k indexes all possible n-grams of length n and h(k,r) is the number of n-grams k in r.[Note that the min in this equation is calculating the number of co-occurrences of n-gram k between the ground truth response r and the proposed response r\u0302, as it computes the fewest appearances of k in either response. ] To avoid the drawbacks of using a precision score, namely that it favours shorter (candidate) sentences, the authors introduce a brevity penalty.",
+      "anchorText": "k$ in either response. To avoid the drawbacks of using a precision score, namely that it favours shorter (candidate) sentences, the authors introduce a brevity penalty.",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "we assume",
+      "section": "Word Overlap-based Metrics",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "Intuitively, this approach prioritizes informative words over common ones; words that appear in similar contexts will be close together in the vector space.",
+      "anchorText": "Intuitively, this approach prioritizes informative words over common ones; words that appear in similar contexts will be close together in the vector space.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "Intuitively",
+      "section": "Embedding-based Metrics",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 452.6835632324219,
+            "y0": 424.8097839355469,
+            "x1": 539.9998779296875,
+            "y1": 435.7188720703125
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 438.3587951660156,
+            "x1": 539.9999389648438,
+            "y1": 449.26788330078125
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 451.9087829589844,
+            "x1": 539.9998168945312,
+            "y1": 462.81787109375
+          },
+          {
+            "x0": 313.19989013671875,
+            "y0": 465.4577941894531,
+            "x1": 466.4398498535156,
+            "y1": 476.36688232421875
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "This is likely because the correct Ubuntu responses contain specific technical words that are less likely to be produced by our models.",
+      "anchorText": "This is likely because the correct Ubuntu responses contain specific technical words that are less likely to be produced by our models.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "This is likely because",
+      "section": "Human Correlation Analysis",
+      "sectionKind": "results",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 242.23648071289062,
+            "y0": 397.9877624511719,
+            "x1": 298.8001403808594,
+            "y1": 408.8968505859375
+          },
+          {
+            "x0": 72.0,
+            "y0": 411.5377502441406,
+            "x1": 298.8001403808594,
+            "y1": 422.44683837890625
+          },
+          {
+            "x0": 72.0,
+            "y0": 425.0867614746094,
+            "x1": 298.80023193359375,
+            "y1": 435.995849609375
+          },
+          {
+            "x0": 72.0,
+            "y0": 438.6357727050781,
+            "x1": 166.96372985839844,
+            "y1": 449.54486083984375
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "Despite the poor performance of the word embedding-based metrics in this survey, we believe that metrics based on distributed sentence representations hold the most promise for the future.",
+      "anchorText": "Despite the poor performance of the word embedding-based metrics in this survey, we believe that metrics based on distributed sentence representations hold the most promise for the future.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "we believe",
+      "section": "Discussion",
+      "sectionKind": "discussion",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 350.0945739746094,
+            "y0": 176.29080200195312,
+            "x1": 540.0000610351562,
+            "y1": 187.1999053955078
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 189.83981323242188,
+            "x1": 540.0000610351562,
+            "y1": 200.74891662597656
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 203.38882446289062,
+            "x1": 540.0000610351562,
+            "y1": 214.2979278564453
+          },
+          {
+            "x0": 313.20001220703125,
+            "y0": 216.93783569335938,
+            "x1": 513.643798828125,
+            "y1": 227.84693908691406
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 9,
+    "cited": 3,
+    "shown": 0,
+    "bare": 6
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 29,
+    "rate": 0.725
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "published": "2016-03-25",
+    "authors": [
+      "Chia-Wei Liu",
+      "Ryan Lowe",
+      "Iulian V. Serban",
+      "Michael Noseworthy",
+      "Laurent Charlin",
+      "Joelle Pineau"
+    ]
+  }
+}

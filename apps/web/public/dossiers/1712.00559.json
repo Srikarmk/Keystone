@@ -1,0 +1,4539 @@
+{
+  "id": "1712.00559",
+  "title": "Progressive Neural Architecture Search",
+  "keystone": null,
+  "codeUrl": "https://github.com/chenxi116/PNASNet",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1712.00559",
+  "numbers": [
+    {
+      "value": "-0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The embeddings use uniform initialization in range [-0.1, 0.1].",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 271.32403564453125,
+            "x1": 404.2032775878906,
+            "y1": 281.28662109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The embeddings use uniform initialization in range [-0.1, 0.1].",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.113",
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 271.32403564453125,
+            "x1": 404.2032775878906,
+            "y1": 281.28662109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "1.8",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The bias term in the final fully connected layer is initialized to 1.8 (0.86 after sigmoid) to account for the mean observed accuracy of all models.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.5108642578125,
+            "y0": 271.32403564453125,
+            "x1": 480.6363525390625,
+            "y1": 281.28662109375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 283.2790222167969,
+            "x1": 480.636474609375,
+            "y1": 293.2416076660156
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 295.2340087890625,
+            "x1": 295.6409912109375,
+            "y1": 305.19659423828125
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.86",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The bias term in the final fully connected layer is initialized to 1.8 (0.86 after sigmoid) to account for the mean observed accuracy of all models.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.857",
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.5108642578125,
+            "y0": 271.32403564453125,
+            "x1": 480.6363525390625,
+            "y1": 281.28662109375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 283.2790222167969,
+            "x1": 480.636474609375,
+            "y1": 293.2416076660156
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 295.2340087890625,
+            "x1": 295.6409912109375,
+            "y1": 305.19659423828125
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.01",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We use the Adam optimizer with learning rate 0.01 for the level and 0.002 for all following levels.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 314.3013000488281,
+            "y0": 307.1889953613281,
+            "x1": 479.63043212890625,
+            "y1": 317.1515808105469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.002",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We use the Adam optimizer with learning rate 0.01 for the level and 0.002 for all following levels.",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 314.3013000488281,
+            "y0": 307.1889953613281,
+            "x1": 479.63043212890625,
+            "y1": 317.1515808105469
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.01",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "During the search we evaluate networks at each stage (136 for stage 1, since there are only 136 unique cells with 1 block), we use a maximum cell depth of blocks, we use filters in the first convolutional cell, we unroll the cells for times, and each child network is trained for 20 epochs using initial learning rate of 0.01 with cosine decay .",
+      "status": "citation",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": null
+    },
+    {
+      "value": "0.025",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "After we have selected the cell structure, we try various and values such that the number of model parameters is around 3M, train them each for 300 epochs using initial learning rate of 0.025 with cosine decay, and pick the best combination based on the validation set.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 394.0129699707031,
+            "y0": 118.01194763183594,
+            "x1": 480.5979919433594,
+            "y1": 127.97454833984375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 129.9669647216797,
+            "x1": 480.62664794921875,
+            "y1": 139.9295654296875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 141.92295837402344,
+            "x1": 480.63665771484375,
+            "y1": 151.88555908203125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 153.8779754638672,
+            "x1": 253.21031188964844,
+            "y1": 163.840576171875
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.4",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "During training we also used auxiliary classifier located at 2/3 of the maximum depth weighted by 0.4, and drop each path with probability 0.4 for regularization.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.450",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 412.2829895019531,
+            "y0": 165.83299255371094,
+            "x1": 480.67620849609375,
+            "y1": 175.79559326171875
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 177.7880096435547,
+            "x1": 480.6066589355469,
+            "y1": 187.7506103515625
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 189.74302673339844,
+            "x1": 423.3514404296875,
+            "y1": 199.70562744140625
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.4",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "During training we also used auxiliary classifier located at 2/3 of the maximum depth weighted by 0.4, and drop each path with probability 0.4 for regularization.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.450",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 412.2829895019531,
+            "y0": 165.83299255371094,
+            "x1": 480.67620849609375,
+            "y1": 175.79559326171875
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 177.7880096435547,
+            "x1": 480.6066589355469,
+            "y1": 187.7506103515625
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 189.74302673339844,
+            "x1": 423.3514404296875,
+            "y1": 199.70562744140625
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "In both experiments we use RMSProp optimizer, label smoothing of 0.1, auxiliary classifier located at 2/3 of the maximum depth weighted by 0.4, weight decay of 4e-5, and dropout of 0.5 in the final softmax layer.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.113",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 149.708984375,
+            "y0": 463.8540344238281,
+            "x1": 480.62677001953125,
+            "y1": 473.8166198730469
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 475.80902099609375,
+            "x1": 480.6265869140625,
+            "y1": 485.7716064453125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 487.7640075683594,
+            "x1": 385.84228515625,
+            "y1": 497.7265930175781
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.4",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "In both experiments we use RMSProp optimizer, label smoothing of 0.1, auxiliary classifier located at 2/3 of the maximum depth weighted by 0.4, weight decay of 4e-5, and dropout of 0.5 in the final softmax layer.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.450",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 149.708984375,
+            "y0": 463.8540344238281,
+            "x1": 480.62677001953125,
+            "y1": 473.8166198730469
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 475.80902099609375,
+            "x1": 480.6265869140625,
+            "y1": 485.7716064453125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 487.7640075683594,
+            "x1": 385.84228515625,
+            "y1": 497.7265930175781
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.5",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "In both experiments we use RMSProp optimizer, label smoothing of 0.1, auxiliary classifier located at 2/3 of the maximum depth weighted by 0.4, weight decay of 4e-5, and dropout of 0.5 in the final softmax layer.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.450",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 149.708984375,
+            "y0": 463.8540344238281,
+            "x1": 480.62677001953125,
+            "y1": 473.8166198730469
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 475.80902099609375,
+            "x1": 480.6265869140625,
+            "y1": 485.7716064453125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 487.7640075683594,
+            "x1": 385.84228515625,
+            "y1": 497.7265930175781
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.04",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 32, initial learning rate is 0.04, and is decayed every 2.2 epochs with rate 0.97.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.7201843261719,
+            "y0": 499.718994140625,
+            "x1": 480.62646484375,
+            "y1": 509.68157958984375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 511.67401123046875,
+            "x1": 480.61669921875,
+            "y1": 521.6365966796875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 523.6299438476562,
+            "x1": 198.5554962158203,
+            "y1": 533.592529296875
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.97",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 32, initial learning rate is 0.04, and is decayed every 2.2 epochs with rate 0.97.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RNN",
+      "cell": "0.970",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.7201843261719,
+            "y0": 499.718994140625,
+            "x1": 480.62646484375,
+            "y1": 509.68157958984375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 511.67401123046875,
+            "x1": 480.61669921875,
+            "y1": 521.6365966796875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 523.6299438476562,
+            "x1": 198.5554962158203,
+            "y1": 533.592529296875
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.015",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 16, initial learning rate is 0.015, and is decayed every 2.4 epochs with rate 0.97.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 409.57440185546875,
+            "y0": 523.6299438476562,
+            "x1": 480.5977783203125,
+            "y1": 533.592529296875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 535.5849609375,
+            "x1": 480.6166076660156,
+            "y1": 545.5475463867188
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 547.5399780273438,
+            "x1": 198.4558868408203,
+            "y1": 557.5025634765625
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.97",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 16, initial learning rate is 0.015, and is decayed every 2.4 epochs with rate 0.97.",
+      "status": "exact",
+      "table": "Table 1",
+      "row": "RNN",
+      "cell": "0.970",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 409.57440185546875,
+            "y0": 523.6299438476562,
+            "x1": 480.5977783203125,
+            "y1": 533.592529296875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 535.5849609375,
+            "x1": 480.6166076660156,
+            "y1": 545.5475463867188
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 547.5399780273438,
+            "x1": 198.4558868408203,
+            "y1": 557.5025634765625
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.4",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "During training, we drop each path with probability 0.4.",
+      "status": "rounded",
+      "table": "Table 1",
+      "row": "MLP",
+      "cell": "0.450",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 201.7734375,
+            "y0": 547.5399780273438,
+            "x1": 448.67645263671875,
+            "y1": 557.5025634765625
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.2%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "PNASNet-5 achieves slightly better performance than NASNet-A (74.2% top-1 accuracy for PNAS vs 74.0% for NASNet-A).",
+      "status": "exact",
+      "table": "Table 4",
+      "row": "PNASNet-5 ( , )",
+      "cell": "74.2",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 429.2548522949219,
+            "y0": 559.4949951171875,
+            "x1": 480.5921630859375,
+            "y1": 569.4575805664062
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 571.4500122070312,
+            "x1": 480.6068420410156,
+            "y1": 581.41259765625
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 583.4049682617188,
+            "x1": 273.02593994140625,
+            "y1": 593.3675537109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "74.0%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "PNASNet-5 achieves slightly better performance than NASNet-A (74.2% top-1 accuracy for PNAS vs 74.0% for NASNet-A).",
+      "status": "exact",
+      "table": "Table 4",
+      "row": "NASNet-A ( , )",
+      "cell": "74.0",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 429.2548522949219,
+            "y0": 559.4949951171875,
+            "x1": 480.5921630859375,
+            "y1": 569.4575805664062
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 571.4500122070312,
+            "x1": 480.6068420410156,
+            "y1": 581.41259765625
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 583.4049682617188,
+            "x1": 273.02593994140625,
+            "y1": 593.3675537109375
+          }
+        ]
+      }
+    },
+    {
+      "value": "70.6%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Both methods significantly surpass the previous state-of-the-art, which includes the manually designed MobileNet (70.6%) and ShuffleNet (70.9%).",
+      "status": "exact",
+      "table": "Table 4",
+      "row": "MobileNet-224",
+      "cell": "70.6",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 275.57635498046875,
+            "y0": 583.4049682617188,
+            "x1": 480.6266784667969,
+            "y1": 593.3675537109375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 595.3609619140625,
+            "x1": 423.40155029296875,
+            "y1": 605.3235473632812
+          }
+        ]
+      }
+    },
+    {
+      "value": "70.9%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "Both methods significantly surpass the previous state-of-the-art, which includes the manually designed MobileNet (70.6%) and ShuffleNet (70.9%).",
+      "status": "exact",
+      "table": "Table 4",
+      "row": "ShuffleNet (2x)",
+      "cell": "70.9",
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 275.57635498046875,
+            "y0": 583.4049682617188,
+            "x1": 480.6266784667969,
+            "y1": 593.3675537109375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 595.3609619140625,
+            "x1": 423.40155029296875,
+            "y1": 605.3235473632812
+          }
+        ]
+      }
+    },
+    {
+      "value": "82.9%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "AmoebaNet-C performs the best, but note that this is a different model than their best-performing CIFAR-10 model. shows that under the Large setting, PNASNet-5 achieves higher performance (82.9% top-1; 96.2% top-5) than previous state-of-the-art approaches, including SENet , NASNet-A, and AmoebaNets under the same model capacity.",
+      "status": "exact",
+      "table": "Table 5",
+      "row": "PNASNet-5 ( , )",
+      "cell": "82.9",
+      "anchor": null
+    },
+    {
+      "value": "96.2%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "AmoebaNet-C performs the best, but note that this is a different model than their best-performing CIFAR-10 model. shows that under the Large setting, PNASNet-5 achieves higher performance (82.9% top-1; 96.2% top-5) than previous state-of-the-art approaches, including SENet , NASNet-A, and AmoebaNets under the same model capacity.",
+      "status": "exact",
+      "table": "Table 5",
+      "row": "Squeeze-Excite-Net",
+      "cell": "96.2",
+      "anchor": null
+    },
+    {
+      "value": "4 days",
+      "kind": "configuration",
+      "section": "introduction",
+      "sentence": "For example, the RL method in trains and evaluates 20,000 neural networks across 500 P100 GPUs over 4 days.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 599.2107543945312,
+            "x1": 480.6165771484375,
+            "y1": 609.17333984375
+          }
+        ]
+      }
+    },
+    {
+      "value": "20 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "During the search we evaluate networks at each stage (136 for stage 1, since there are only 136 unique cells with 1 block), we use a maximum cell depth of blocks, we use filters in the first convolutional cell, we unroll the cells for times, and each child network is trained for 20 epochs using initial learning rate of 0.01 with cosine decay .",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": null
+    },
+    {
+      "value": "20 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "(Thus in total we train models for 20 epochs each.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 246.5682830810547,
+            "y0": 497.2249450683594,
+            "x1": 367.9924621582031,
+            "y1": 507.1875305175781
+          }
+        ]
+      }
+    },
+    {
+      "value": "20 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "To perform the comparison, we run PNAS for , and at each iteration , we record the set of models of size that it picks, and evaluate them on the CIFAR-10 validation set (after training for 20 epochs each).",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 9,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 462.3259582519531,
+            "y0": 571.4497680664062,
+            "x1": 480.5973815917969,
+            "y1": 581.412353515625
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 583.40478515625,
+            "x1": 480.6365966796875,
+            "y1": 593.3673706054688
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 595.3607788085938,
+            "x1": 205.54920959472656,
+            "y1": 605.3233642578125
+          }
+        ]
+      }
+    },
+    {
+      "value": "20 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "For NAS and PNAS, K for NAS and PNAS since they use 20 epochs on a training set of size 45K.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 11,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 323.028564453125,
+            "y0": 367.0848388671875,
+            "x1": 480.6170654296875,
+            "y1": 377.04742431640625
+          },
+          {
+            "x0": 134.7650604248047,
+            "y0": 379.0398254394531,
+            "x1": 325.4391784667969,
+            "y1": 389.0024108886719
+          }
+        ]
+      }
+    },
+    {
+      "value": "300 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "After we have selected the cell structure, we try various and values such that the number of model parameters is around 3M, train them each for 300 epochs using initial learning rate of 0.025 with cosine decay, and pick the best combination based on the validation set.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 394.0129699707031,
+            "y0": 118.01194763183594,
+            "x1": 480.5979919433594,
+            "y1": 127.97454833984375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 129.9669647216797,
+            "x1": 480.62664794921875,
+            "y1": 139.9295654296875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 141.92295837402344,
+            "x1": 480.63665771484375,
+            "y1": 151.88555908203125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 153.8779754638672,
+            "x1": 253.21031188964844,
+            "y1": 163.840576171875
+          }
+        ]
+      }
+    },
+    {
+      "value": "600 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "Using this best combination of and , we train it for 600 epochs on the union of training set and validation set.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 422.15496826171875,
+            "y0": 153.8779754638672,
+            "x1": 480.5957946777344,
+            "y1": 163.840576171875
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 165.83299255371094,
+            "x1": 408.5968322753906,
+            "y1": 175.79559326171875
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.2 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 32, initial learning rate is 0.04, and is decayed every 2.2 epochs with rate 0.97.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 407.7201843261719,
+            "y0": 499.718994140625,
+            "x1": 480.62646484375,
+            "y1": 509.68157958984375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 511.67401123046875,
+            "x1": 480.61669921875,
+            "y1": 521.6365966796875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 523.6299438476562,
+            "x1": 198.5554962158203,
+            "y1": 533.592529296875
+          }
+        ]
+      }
+    },
+    {
+      "value": "2.4 epochs",
+      "kind": "configuration",
+      "section": "experiments",
+      "sentence": "On each worker, batch size is 16, initial learning rate is 0.015, and is decayed every 2.4 epochs with rate 0.97.",
+      "status": "configuration",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 409.57440185546875,
+            "y0": 523.6299438476562,
+            "x1": 480.5977783203125,
+            "y1": 533.592529296875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 535.5849609375,
+            "x1": 480.6166076660156,
+            "y1": 545.5475463867188
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 547.5399780273438,
+            "x1": 198.4558868408203,
+            "y1": 557.5025634765625
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Spearman rank correlations of different predictors on the training set, , and when extrapolating to unseen larger models, . See text for details.",
+      "label": "tab:spearman",
+      "numericCells": 32,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "MLP",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.938",
+            "value": "0.938",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.113",
+            "value": "0.113",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.857",
+            "value": "0.857",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.450",
+            "value": "0.450",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.714",
+            "value": "0.714",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.469",
+            "value": "0.469",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.641",
+            "value": "0.641",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.444",
+            "value": "0.444",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RNN",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.970",
+            "value": "0.970",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.198",
+            "value": "0.198",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.996",
+            "value": "0.996",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.424",
+            "value": "0.424",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.693",
+            "value": "0.693",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.401",
+            "value": "0.401",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.787",
+            "value": "0.787",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.413",
+            "value": "0.413",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "MLP-ensemble",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.975",
+            "value": "0.975",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.164",
+            "value": "0.164",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.786",
+            "value": "0.786",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.532",
+            "value": "0.532",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.634",
+            "value": "0.634",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.504",
+            "value": "0.504",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.645",
+            "value": "0.645",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.468",
+            "value": "0.468",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RNN-ensemble",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.972",
+            "value": "0.972",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.164",
+            "value": "0.164",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.906",
+            "value": "0.906",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.418",
+            "value": "0.418",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.801",
+            "value": "0.801",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.465",
+            "value": "0.465",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.579",
+            "value": "0.579",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.424",
+            "value": "0.424",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "Relative efficiency of PNAS (using MLP-ensemble predictor) and NAS under the same search space. is the size of the cell, \"Top\" is the number of top models we pick, \"Accuracy\" is their average validation accuracy, \" PNAS\" is the number of models evaluated by PNAS, \" NAS\" is the number of models evaluated by NAS to achieve the desired accuracy. Speedup measured by number of examples is greater than speedup in terms of number of models, because NAS has an additional reranking stage, that trains the top 250 models for 300 epochs each before picking the best one.",
+      "label": "tab:speedup",
+      "numericCells": 21,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Accuracy",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "PNAS",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "\\",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Speedup ( models)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Speedup ( examples)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9183",
+            "value": "0.9183",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5808",
+            "value": "5808",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.0",
+            "value": "5.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "8.2",
+            "value": "8.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9161",
+            "value": "0.9161",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4100",
+            "value": "4100",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.5",
+            "value": "3.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6.8",
+            "value": "6.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "25",
+            "value": "25",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9136",
+            "value": "0.9136",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3654",
+            "value": "3654",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.2",
+            "value": "3.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6.4",
+            "value": "6.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 3",
+      "caption": "Performance of different CNNs on CIFAR test set. All model comparisons employ a comparable number of parameters and exclude cutout data augmentation . \"Error\" is the top-1 misclassification rate on the CIFAR-10 test set. (Error rates have the form , where is the average over multiple trials and is the standard deviation. In PNAS we use 15 trials.) \"Params\" is the number of model parameters. \"Cost\" is the total number of examples processed through SGD ( ) before the architecture search terminates. The number of filters for NASNet-B, C cannot be determined (hence N/A), and the actual , may be larger than the values in this table (hence the range in cost), according to the original authors.",
+      "label": "tab:resultsWithTimes",
+      "numericCells": 58,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Error",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Cost",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "NASNet-A",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "32",
+            "value": "32",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.41",
+            "value": "3.41",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.3M",
+            "value": "3300000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20000",
+            "value": "20000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "250",
+            "value": "250",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "13.5M",
+            "value": "13500000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "21.4-29.3B",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "NASNet-B",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4",
+            "value": "4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "N/A",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.73",
+            "value": "3.73",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.6M",
+            "value": "2600000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20000",
+            "value": "20000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "250",
+            "value": "250",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "13.5M",
+            "value": "13500000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "21.4-29.3B",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "NASNet-C",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4",
+            "value": "4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "N/A",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.59",
+            "value": "3.59",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.1M",
+            "value": "3100000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "20000",
+            "value": "20000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "250",
+            "value": "250",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "13.5M",
+            "value": "13500000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "21.4-29.3B",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Hier-EA",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2",
+            "value": "2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "64",
+            "value": "64",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.75 0.12",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "15.7M",
+            "value": "15700000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "7000",
+            "value": "7000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.12M",
+            "value": "5120000.00",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "35.8B In Hierarchical EA, the search phase trains 7K models (each for 4 times to reduce variance) for 5000 steps of batch size 256. Thus, the total computational cost is 7K 5000 256 4 = 35.8B.",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-B",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "36",
+            "value": "36",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.37 0.04",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2.8M",
+            "value": "2800000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "27000",
+            "value": "27000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2.25M",
+            "value": "2250000.00",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "100",
+            "value": "100",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "27M",
+            "value": "27000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "63.5B The total computational cost for AmoebaNet consists of an architecture search and a reranking phase. The architecture search phase trains over 27K models each for 50 epochs. Each epoch consists of 45K examples. The reranking phase searches over 100 models each trained for 600 epochs. Thus, the architecture search is 27K 50 45K = 60.8B examples. The reranking phase consists of 100 600 45K = 2.7B examples. The total computational cost is 60.8B + 2.7B = 63.5B.",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-A",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "36",
+            "value": "36",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.34 0.06",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.2M",
+            "value": "3200000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "20000",
+            "value": "20000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "1.13M",
+            "value": "1130000.00",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "100",
+            "value": "100",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "27M",
+            "value": "27000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "25.2B The search phase trains 20K models each for 25 epochs. The rest of the computation is the same as AmoebaNet-B.",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-5",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3",
+            "value": "3",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "48",
+            "value": "48",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3.41 0.09",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3.2M",
+            "value": "3200000.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1.0B",
+            "value": "1000000000.0",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 4",
+      "caption": "ImageNet classification results in the Mobile setting.",
+      "label": "tab:imagenet-mobile",
+      "numericCells": 28,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Mult-Adds",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top-1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top-5",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "MobileNet-224",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.2M",
+            "value": "4200000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "569M",
+            "value": "569000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.6",
+            "value": "70.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "89.5",
+            "value": "89.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "ShuffleNet (2x)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5M",
+            "value": "5000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "524M",
+            "value": "524000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70.9",
+            "value": "70.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "89.8",
+            "value": "89.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "NASNet-A ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.3M",
+            "value": "5300000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "564M",
+            "value": "564000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.0",
+            "value": "74.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "91.6",
+            "value": "91.6",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-B ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.3M",
+            "value": "5300000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "555M",
+            "value": "555000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.0",
+            "value": "74.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "91.5",
+            "value": "91.5",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-A ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.1M",
+            "value": "5100000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "555M",
+            "value": "555000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "74.5",
+            "value": "74.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "92.0",
+            "value": "92.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-C ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "6.4M",
+            "value": "6400000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "570M",
+            "value": "570000000",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "75.7",
+            "value": "75.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "92.4",
+            "value": "92.4",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-5 ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "5.1M",
+            "value": "5100000.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "588M",
+            "value": "588000000",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "74.2",
+            "value": "74.2",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "91.9",
+            "value": "91.9",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 13,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 220.31600952148438,
+            "y0": 234.7884979248047,
+            "x1": 432.2034912109375,
+            "y1": 243.75489807128906
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 5",
+      "caption": "ImageNet classification results in the Large setting.",
+      "label": "tab:imagenet-large",
+      "numericCells": 36,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Image Size",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Mult-Adds",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top-1",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top-5",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "ResNeXt-101 (64x4d)",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "83.6M",
+            "value": "83600000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "31.5B",
+            "value": "31500000000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "80.9",
+            "value": "80.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "95.6",
+            "value": "95.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "PolyNet",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "92M",
+            "value": "92000000",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "34.7B",
+            "value": "34700000000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "81.3",
+            "value": "81.3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "95.8",
+            "value": "95.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Dual-Path-Net-131",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "79.5M",
+            "value": "79500000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "32.0B",
+            "value": "32000000000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "81.5",
+            "value": "81.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "95.8",
+            "value": "95.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Squeeze-Excite-Net",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "145.8M",
+            "value": "145800000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "42.3B",
+            "value": "42300000000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "82.7",
+            "value": "82.7",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "96.2",
+            "value": "96.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "NASNet-A ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "88.9M",
+            "value": "88900000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "23.8B",
+            "value": "23800000000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.7",
+            "value": "82.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "96.2",
+            "value": "96.2",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-B ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "84.0M",
+            "value": "84000000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "22.3B",
+            "value": "22300000000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.3",
+            "value": "82.3",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "96.1",
+            "value": "96.1",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-A ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "86.7M",
+            "value": "86700000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "23.1B",
+            "value": "23100000000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82.8",
+            "value": "82.8",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "96.1",
+            "value": "96.1",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "AmoebaNet-C ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "155.3M",
+            "value": "155300000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "41.1B",
+            "value": "41100000000.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "83.1",
+            "value": "83.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "96.3",
+            "value": "96.3",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-5 ( , )",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "86.1M",
+            "value": "86100000.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "25.0B",
+            "value": "25000000000.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "82.9",
+            "value": "82.9",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "96.2",
+            "value": "96.2",
+            "emphasised": false,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 13,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 224.208984375,
+            "y0": 406.2314758300781,
+            "x1": 431.3824462890625,
+            "y1": 415.1978759765625
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 6",
+      "caption": "Relative efficiency of PNAS (using RNN-ensemble predictor) and NAS under the same search space.",
+      "label": "tab:speedup-appendix",
+      "numericCells": 21,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Top",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Accuracy",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "PNAS",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "NAS",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Speedup ( models)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Speedup ( examples)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9161",
+            "value": "0.9161",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2222",
+            "value": "2222",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.9",
+            "value": "1.9",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.1",
+            "value": "5.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9148",
+            "value": "0.9148",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2489",
+            "value": "2489",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.1",
+            "value": "2.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.4",
+            "value": "5.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "25",
+            "value": "25",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9128",
+            "value": "0.9128",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1160",
+            "value": "1160",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2886",
+            "value": "2886",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.5",
+            "value": "2.5",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.7",
+            "value": "5.7",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 16,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 173.93399047851562,
+            "y0": 617.9974975585938,
+            "x1": 480.638671875,
+            "y1": 626.9638671875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 628.9564819335938,
+            "x1": 225.82772827148438,
+            "y1": 637.9228515625
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 7",
+      "caption": "Image classification performance on CIFAR test set. \"Error\" is the top-1 misclassification rate on the CIFAR-10 test set. (Error rates have the form , where is the average over multiple trials and is the standard deviation. In PNAS we use 15 trials.) \"Params\" is the number of model parameters. \"Cost\" is the total number of examples processed through SGD ( ) before the architecture search terminates.",
+      "label": "tab:cifar",
+      "numericCells": 36,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Error",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "Cost",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-4",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4",
+            "value": "4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4",
+            "value": "4",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "44",
+            "value": "44",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.50 0.10",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.0M",
+            "value": "3000000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "904",
+            "value": "904",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.8B",
+            "value": "800000000.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-3",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3",
+            "value": "3",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "32",
+            "value": "32",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.70 0.12",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.8M",
+            "value": "1800000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "648",
+            "value": "648",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.6B",
+            "value": "600000000.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-2",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2",
+            "value": "2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "32",
+            "value": "32",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.73 0.09",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.7M",
+            "value": "1700000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "392",
+            "value": "392",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.4B",
+            "value": "400000000.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "PNASNet-1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "6",
+            "value": "6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "44",
+            "value": "44",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.01 0.11",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "1.6M",
+            "value": "1600000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "136",
+            "value": "136",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.9M",
+            "value": "900000.0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0",
+            "value": "0",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.2B",
+            "value": "200000000.0",
+            "emphasised": false,
+            "block": 1
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\NAS": "NAS",
+    "\\NASRL": "\\NAS",
+    "\\NAScell": "\\NAS",
+    "\\eat": "",
+    "\\labelitemi": "$\\bullet$",
+    "\\loss": "L(#1)",
+    "\\acc": "A(#1)",
+    "\\MPNAS": "1160",
+    "\\MNAS": "20000",
+    "\\MNAStwo": "250",
+    "\\MEA": "7000",
+    "\\EPNAS": "$9 \\times 10^5$",
+    "\\ENAS": "$9 \\times 10^5$",
+    "\\ENAStwo": "$1.35 \\times 10^7$",
+    "\\EEA": "$1.28 \\times 10^7$",
+    "\\numPNAS": "$1.04 \\times 10^9$",
+    "\\numNAS": "$2.14 \\times 10^{10}$",
+    "\\numEA": "$8.96 \\times 10^{10}$",
+    "\\ShlensEPNAS": "$0.9\\,$M",
+    "\\ShlensENAS": "$0.9\\,$M",
+    "\\ShlensENAStwo": "$13.5\\,$M",
+    "\\ShlensEEA": "$1.28\\,$M",
+    "\\ShlensnumPNAS": "$1.0\\,$B",
+    "\\ShlensnumNAS": "$21.4\\,$B",
+    "\\ShlensnumEA": "$8.96\\,$B"
+  },
+  "references": [
+    {
+      "key": "Baisero2015",
+      "raw": "Baisero, A., Pokorny, F.T., Ek, C.H.: On a family of decomposable kernels on sequences. CoRR abs/1501.06284 (2015)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2015,
+      "arxivId": "1501.06284",
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/BakerGNR16",
+      "raw": "Baker, B., Gupta, O., Naik, N., Raskar, R.: Designing neural network architectures using reinforcement learning. In: ICLR (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Baker2017acc",
+      "raw": "Baker, B., Gupta, O., Raskar, R., Naik, N.: Accelerating neural architecture search using performance prediction. CoRR abs/1705.10823 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1705.10823",
+      "doi": null
+    },
+    {
+      "key": "SMASH",
+      "raw": "Brock, A., Lim, T., Ritchie, J.M., Weston, N.: SMASH: one-shot model architecture search through hypernetworks. In: ICLR (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Cai2017",
+      "raw": "Cai, H., Chen, T., Zhang, W., Yu, Y., Wang, J.: Efficient architecture search by network transformation. In: AAAI (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/ChenLXJYF17",
+      "raw": "Chen, Y., Li, J., Xiao, H., Jin, X., Yan, S., Feng, J.: Dual path networks. In: NIPS (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Cortes2016",
+      "raw": "Cortes, C., Gonzalvo, X., Kuznetsov, V., Mohri, M., Yang, S.: Adanet: Adaptive structural learning of artificial neural networks. In: ICML (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:conf/cvpr/DengDSLL009",
+      "raw": "Deng, J., Dong, W., Socher, R., Li, L., Li, K., Fei-Fei, L.: Imagenet: A large-scale hierarchical image database. In: CVPR (2009)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Cutout",
+      "raw": "Devries, T., Taylor, G.W.: Improved regularization of convolutional neural networks with cutout. CoRR abs/1708.04552 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1708.04552",
+      "doi": null
+    },
+    {
+      "key": "Domhan2015",
+      "raw": "Domhan, T., Springenberg, J.T., Hutter, F.: Speeding up automatic hyperparameter optimization of deep neural networks by extrapolation of learning curves. IJCAI (2015)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "PPPnet",
+      "raw": "Dong, J.D., Cheng, A.C., Juan, D.C., Wei, W., Sun, M.: PPP-Net: Platform-aware progressive search for pareto-optimal neural architectures. In: ICLR Workshop (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Elsken2017",
+      "raw": "Elsken, T., Metzen, J.H., Hutter, F.: Simple and efficient architecture search for convolutional neural networks. CoRR abs/1711.04528 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1711.04528",
+      "doi": null
+    },
+    {
+      "key": "Grosse2012",
+      "raw": "Grosse, R.B., Salakhutdinov, R., Freeman, W.T., Tenenbaum, J.B.: Exploiting compositionality to explore a large space of model structures. In: UAI (2012)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/HowardZCKWWAA17",
+      "raw": "Howard, A.G., Zhu, M., Chen, B., Kalenichenko, D., Wang, W., Weyand, T., Andreetto, M., Adam, H.: Mobilenets: Efficient convolutional neural networks for mobile vision applications. CoRR abs/1704.04861 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1704.04861",
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/abs-1709-01507",
+      "raw": "Hu, J., Shen, L., Sun, G.: Squeeze-and-excitation networks. CoRR abs/1709.01507 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1709.01507",
+      "doi": null
+    },
+    {
+      "key": "Huang2017boosting",
+      "raw": "Huang, F., Ash, J.T., Langford, J., Schapire, R.E.: Learning deep resnet blocks sequentially using boosting theory. CoRR abs/1706.04964 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1706.04964",
+      "doi": null
+    },
+    {
+      "key": "Hutter2011",
+      "raw": "Hutter, F., Hoos, H.H., Leyton-Brown, K.: Sequential Model-Based optimization for general algorithm configuration. In: Intl. Conf. on Learning and Intelligent Optimization. pp. 507--523. Lecture Notes in Computer Science (2011)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/KingmaB14",
+      "raw": "Kingma, D.P., Ba, J.: Adam: A method for stochastic optimization. In: ICLR (2015)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "krizhevsky2009learning",
+      "raw": "Krizhevsky, A., Hinton, G.: Learning multiple layers of features from tiny images. Technical report, University of Toronto (2009)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:conf/eccv/LinMBHPRDZ14",
+      "raw": "Lin, T., Maire, M., Belongie, S.J., Hays, J., Perona, P., Ramanan, D., Doll\\'ar, P., Zitnick, C.L.: Microsoft COCO: common objects in context. In: ECCV (2014)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Liu2017",
+      "raw": "Liu, H., Simonyan, K., Vinyals, O., Fernando, C., Kavukcuoglu, K.: Hierarchical representations for efficient architecture search. In: ICLR (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/LoshchilovH16a",
+      "raw": "Loshchilov, I., Hutter, F.: SGDR: stochastic gradient descent with restarts. In: ICLR (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mendoza2016",
+      "raw": "Mendoza, H., Klein, A., Feurer, M., Springenberg, J.T., Hutter, F.: Towards Automatically-Tuned neural networks. In: ICML Workshop on AutoML. pp. 58--65 (Dec 2016)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Miikkulainen2017",
+      "raw": "Miikkulainen, R., Liang, J.Z., Meyerson, E., Rawal, A., Fink, D., Francon, O., Raju, B., Shahrzad, H., Navruzyan, A., Duffy, N., Hodjat, B.: Evolving deep neural networks. CoRR abs/1703.00548 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1703.00548",
+      "doi": null
+    },
+    {
+      "key": "Negrinho2017",
+      "raw": "Negrinho, R., Gordon, G.J.: Deeparchitect: Automatically designing and training deep architectures. CoRR abs/1704.08792 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1704.08792",
+      "doi": null
+    },
+    {
+      "key": "ENAS",
+      "raw": "Pham, H., Guan, M.Y., Zoph, B., Le, Q.V., Dean, J.: Efficient neural architecture search via parameter sharing. CoRR abs/1802.03268 (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": "1802.03268",
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/abs-1802-01548",
+      "raw": "Real, E., Aggarwal, A., Huang, Y., Le, Q.V.: Regularized evolution for image classifier architecture search. CoRR abs/1802.01548 (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": "1802.01548",
+      "doi": null
+    },
+    {
+      "key": "DBLP:conf/icml/RealMSSSTLK17",
+      "raw": "Real, E., Moore, S., Selle, A., Saxena, S., Suematsu, Y.L., Tan, J., Le, Q.V., Kurakin, A.: Large-scale evolution of image classifiers. In: ICML (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "PPO",
+      "raw": "Schulman, J., Wolski, F., Dhariwal, P., Radford, A., Klimov, O.: Proximal policy optimization algorithms. CoRR abs/1707.06347 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1707.06347",
+      "doi": null
+    },
+    {
+      "key": "Shahriari2016",
+      "raw": "Shahriari, B., Swersky, K., Wang, Z., Adams, R.P., de Freitas, N.: Taking the human out of the loop: A review of bayesian optimization. Proceedings of the IEEE 104(1), 148--175 (2016)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Snoek2012",
+      "raw": "Snoek, J., Larochelle, H., Adams, R.P.: Practical bayesian optimization of machine learning algorithms. In: NIPS (2012)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Stanley2017",
+      "raw": "Stanley, K.O.: Neuroevolution: A different kind of deep learning (Jul 2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Stanley2002",
+      "raw": "Stanley, K.O., Miikkulainen, R.: Evolving neural networks through augmenting topologies. Evol. Comput. 10(2), 99--127 (2002)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2002,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Williams92",
+      "raw": "Williams, R.: Simple statistical gradient-following algorithms for connectionist reinforcement learning. Machine Learning 8, 229--256 (1992)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 1992,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/XieY17",
+      "raw": "Xie, L., Yuille, A.L.: Genetic CNN. In: ICCV (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/XieGDTH16",
+      "raw": "Xie, S., Girshick, R.B., Doll\\'ar, P., Tu, Z., He, K.: Aggregated residual transformations for deep neural networks. In: CVPR (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/ZhangZLS17",
+      "raw": "Zhang, X., Zhou, X., Lin, M., Sun, J.: Shufflenet: An extremely efficient convolutional neural network for mobile devices. CoRR abs/1707.01083 (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": "1707.01083",
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/ZhangLLL16",
+      "raw": "Zhang, X., Li, Z., Loy, C.C., Lin, D.: Polynet: A pursuit of structural diversity in very deep networks. In: CVPR (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Zhong2018",
+      "raw": "Zhong, Z., Yan, J., Liu, C.L.: Practical network blocks design with Q-Learning. In: AAAI (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/ZophL16",
+      "raw": "Zoph, B., Le, Q.V.: Neural architecture search with reinforcement learning. In: ICLR (2017)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "DBLP:journals/corr/ZophVSL17",
+      "raw": "Zoph, B., Vasudevan, V., Shlens, J., Le, Q.V.: Learning transferable architectures for scalable image recognition. In: CVPR (2018)",
+      "authors": "",
+      "title": "",
+      "venue": "",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 789,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 211.62698364257812,
+            "y0": 251.6545867919922,
+            "x1": 452.2583312988281,
+            "y1": 260.6209716796875
+          },
+          {
+            "x0": 163.11099243164062,
+            "y0": 262.6135559082031,
+            "x1": 452.286376953125,
+            "y1": 271.5799560546875
+          },
+          {
+            "x0": 163.11099243164062,
+            "y0": 273.5725402832031,
+            "x1": 452.2954406738281,
+            "y1": 282.5389404296875
+          },
+          {
+            "x0": 163.11099243164062,
+            "y0": 284.5315246582031,
+            "x1": 223.41004943847656,
+            "y1": 293.4979248046875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 3785,
+      "numbers": 6,
+      "citations": 11,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 431.8388671875,
+            "x1": 480.6264953613281,
+            "y1": 441.80145263671875
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 443.7938537597656,
+            "x1": 210.74977111816406,
+            "y1": 453.7564392089844
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related Work",
+      "chars": 3356,
+      "numbers": 0,
+      "citations": 33,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76492309570312,
+            "y0": 532.054931640625,
+            "x1": 480.6366271972656,
+            "y1": 542.0175170898438
+          },
+          {
+            "x0": 134.76492309570312,
+            "y0": 544.0099487304688,
+            "x1": 143.07373046875,
+            "y1": 553.9725341796875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Architecture Search Space",
+      "chars": 270,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76499938964844,
+            "y0": 619.2708740234375,
+            "x1": 480.5967712402344,
+            "y1": 629.2334594726562
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 631.2258911132812,
+            "x1": 176.63778686523438,
+            "y1": 641.1884765625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Cell Topologies",
+      "chars": 2384,
+      "numbers": 12,
+      "citations": 3,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76499938964844,
+            "y0": 142.79295349121094,
+            "x1": 355.15765380859375,
+            "y1": 152.75555419921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "From Cell to CNN",
+      "chars": 1497,
+      "numbers": 4,
+      "citations": 1,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 355.1318664550781,
+            "x1": 382.1761779785156,
+            "y1": 365.0944519042969
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Method",
+      "chars": 0,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "method",
+      "title": "Progressive Neural Architecture Search",
+      "chars": 3006,
+      "numbers": 3,
+      "citations": 1,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 149.70901489257812,
+            "y0": 611.731689453125,
+            "x1": 480.61669921875,
+            "y1": 621.6942749023438
+          },
+          {
+            "x0": 134.7650146484375,
+            "y0": 623.6867065429688,
+            "x1": 180.13470458984375,
+            "y1": 633.6492919921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Performance Prediction with Surrogate Model",
+      "chars": 2206,
+      "numbers": 3,
+      "citations": 1,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 578.9727172851562,
+            "x1": 480.6167907714844,
+            "y1": 588.935302734375
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 590.927734375,
+            "x1": 279.2425842285156,
+            "y1": 600.8903198242188
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments and Results",
+      "chars": 0,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "experiments",
+      "title": "Experimental Details",
+      "chars": 1381,
+      "numbers": 19,
+      "citations": 5,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76499938964844,
+            "y0": 163.5559539794922,
+            "x1": 281.02587890625,
+            "y1": 173.5185546875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Performance of the Surrogate Predictors",
+      "chars": 3348,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76495361328125,
+            "y0": 430.6129455566406,
+            "x1": 480.606689453125,
+            "y1": 440.5755310058594
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Search Efficiency",
+      "chars": 4065,
+      "numbers": 9,
+      "citations": 0,
+      "anchor": {
+        "page": 9,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76495361328125,
+            "y0": 547.539794921875,
+            "x1": 480.5968017578125,
+            "y1": 557.5023803710938
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 559.4948120117188,
+            "x1": 259.1778869628906,
+            "y1": 569.4573974609375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Results on CIFAR-10 Image Classification",
+      "chars": 3442,
+      "numbers": 11,
+      "citations": 2,
+      "anchor": {
+        "page": 11,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76510620117188,
+            "y0": 479.4717712402344,
+            "x1": 480.6168518066406,
+            "y1": 489.4343566894531
+          },
+          {
+            "x0": 134.76510620117188,
+            "y0": 491.4267578125,
+            "x1": 314.0321350097656,
+            "y1": 501.38934326171875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Results on ImageNet Image Classification",
+      "chars": 2829,
+      "numbers": 24,
+      "citations": 3,
+      "anchor": {
+        "page": 12,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76495361328125,
+            "y0": 344.1150817871094,
+            "x1": 480.636474609375,
+            "y1": 354.0776672363281
+          },
+          {
+            "x0": 134.76495361328125,
+            "y0": 356.070068359375,
+            "x1": 220.12452697753906,
+            "y1": 366.03265380859375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Discussion and Future Work",
+      "chars": 1164,
+      "numbers": 0,
+      "citations": 4,
+      "anchor": {
+        "page": 13,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76498413085938,
+            "y0": 473.31793212890625,
+            "x1": 480.5967712402344,
+            "y1": 483.280517578125
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 485.2729187011719,
+            "x1": 480.61669921875,
+            "y1": 495.2355041503906
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 497.2279052734375,
+            "x1": 480.6365966796875,
+            "y1": 507.19049072265625
+          },
+          {
+            "x0": 134.76498413085938,
+            "y0": 509.18389892578125,
+            "x1": 382.7042541503906,
+            "y1": 519.146484375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "other",
+      "title": "Acknowledgements",
+      "chars": 296,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 14,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 134.76499938964844,
+            "y0": 141.27696228027344,
+            "x1": 480.656494140625,
+            "y1": 151.23956298828125
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 153.2319793701172,
+            "x1": 480.65655517578125,
+            "y1": 163.194580078125
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 165.18699645996094,
+            "x1": 480.6366271972656,
+            "y1": 175.14959716796875
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 177.1420135498047,
+            "x1": 241.0758514404297,
+            "y1": 187.1046142578125
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 3,
+      "extends": 1,
+      "contests": 2,
+      "compares": 0,
+      "background": 31,
+      "traversable": 0
+    },
+    "foundation": {
+      "key": "DBLP:journals/corr/ZophVSL17",
+      "stance": "extends",
+      "cue": "build on",
+      "sentence": "We build on the hierarchical approach proposed in [ref], in which we first learn a cell structure, and then stack this cell a desired number of times, in order to create the final CNN.",
+      "section": "Architecture Search Space",
+      "sectionKind": "method",
+      "ordinal": 32,
+      "title": "Zoph, B., Vasudevan, V., Shlens, J., Le, Q.V.: Learning transferable architectures for sca",
+      "authors": "",
+      "year": 2018,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 406.71405029296875,
+            "y0": 631.2258911132812,
+            "x1": 480.66644287109375,
+            "y1": 641.1884765625
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 643.1808471679688,
+            "x1": 480.6266174316406,
+            "y1": 653.1434326171875
+          },
+          {
+            "x0": 134.76499938964844,
+            "y0": 655.1358642578125,
+            "x1": 266.5901184082031,
+            "y1": 665.0984497070312
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "DBLP:journals/corr/KingmaB14",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use the Adam optimizer [ref] with learning rate 0.01 for the b = 1 level and 0.002 for all following levels.",
+        "section": "Experimental Details",
+        "sectionKind": "experiments",
+        "ordinal": 41,
+        "title": "Kingma, D.P., Ba, J.: Adam: A method for stochastic optimization. In: ICLR (2015)",
+        "authors": "",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 314.3013000488281,
+              "y0": 307.1889953613281,
+              "x1": 479.63043212890625,
+              "y1": 317.1515808105469
+            }
+          ]
+        }
+      },
+      {
+        "key": "DBLP:journals/corr/LoshchilovH16a",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "During the search we evaluate K = 256 networks at each stage (136 for stage 1, since there are only 136 unique cells with 1 block), we use a maximum cell depth of B = 5 blocks, we use F = 24 filters in the first convolutional cell, we unroll the cells for N = 2 times, and each child network is trained for 20 epochs using initial learning rate of 0.01 with cosine decay [ref].",
+        "section": "Experimental Details",
+        "sectionKind": "experiments",
+        "ordinal": 43,
+        "title": "Loshchilov, I., Hutter, F.: SGDR: stochastic gradient descent with restarts. In: ICLR (201",
+        "authors": "",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 259.01025390625,
+              "y0": 331.2699890136719,
+              "x1": 480.5784606933594,
+              "y1": 341.2325744628906
+            },
+            {
+              "x0": 134.76495361328125,
+              "y0": 343.2259826660156,
+              "x1": 450.7687683105469,
+              "y1": 353.1885681152344
+            }
+          ]
+        }
+      },
+      {
+        "key": "DBLP:journals/corr/ZophL16",
+        "stance": "inherits",
+        "cue": "based on",
+        "sentence": "Our paper is based on the \u201cneural architecture search\u201d (NAS) method proposed in [ref].",
+        "section": "Related Work",
+        "sectionKind": "related",
+        "ordinal": 6,
+        "title": "Zoph, B., Le, Q.V.: Neural architecture search with reinforcement learning. In: ICLR (2017",
+        "authors": "",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 1,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 134.76492309570312,
+              "y0": 532.054931640625,
+              "x1": 480.6366271972656,
+              "y1": 542.0175170898438
+            },
+            {
+              "x0": 134.76492309570312,
+              "y0": 544.0099487304688,
+              "x1": 143.07373046875,
+              "y1": 553.9725341796875
+            }
+          ]
+        }
+      },
+      {
+        "key": "DBLP:journals/corr/ZophVSL17",
+        "stance": "extends",
+        "cue": "build on",
+        "sentence": "We build on the hierarchical approach proposed in [ref], in which we first learn a cell structure, and then stack this cell a desired number of times, in order to create the final CNN.",
+        "section": "Architecture Search Space",
+        "sectionKind": "method",
+        "ordinal": 32,
+        "title": "Zoph, B., Vasudevan, V., Shlens, J., Le, Q.V.: Learning transferable architectures for sca",
+        "authors": "",
+        "year": 2018,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 406.71405029296875,
+              "y0": 631.2258911132812,
+              "x1": 480.66644287109375,
+              "y1": 641.1884765625
+            },
+            {
+              "x0": 134.76499938964844,
+              "y0": 643.1808471679688,
+              "x1": 480.6266174316406,
+              "y1": 653.1434326171875
+            },
+            {
+              "x0": 134.76499938964844,
+              "y0": 655.1358642578125,
+              "x1": 266.5901184082031,
+              "y1": 665.0984497070312
+            }
+          ]
+        }
+      },
+      {
+        "key": "Shahriari2016",
+        "stance": "contests",
+        "cue": "rather than",
+        "sentence": "There are many possible directions for future work, including: the use of better surrogate predictors, such as Gaussian processes with string kernels; the use of model-based early stopping, such as [ref], so we can stop the training of \u201cunpromising\u201d models before reaching E_1 epochs; the use of \u201cwarm starting\u201d, to initialize the training of a larger b+1-sized model from its smaller parent; the use of Bayesian optimization, in which we use an acquisition function, such as expected improvement or upper confidence bound, to rank the candidate models, rather than greedily picking the top K (see e.g., [ref]); adaptively varying the number of models K evaluated at each step (e.g., reducing it over time); the automatic exploration of speed-accuracy tradeoffs (cf., [ref]), etc.",
+        "section": "Discussion and Future Work",
+        "sectionKind": "conclusion",
+        "ordinal": 50,
+        "title": "Shahriari, B., Swersky, K., Wang, Z., Adams, R.P., de Freitas, N.: Taking the human out of",
+        "authors": "",
+        "year": 2016,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 13,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 286.79400634765625,
+              "y0": 592.869873046875,
+              "x1": 480.59234619140625,
+              "y1": 602.8324584960938
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 604.8248901367188,
+              "x1": 480.62664794921875,
+              "y1": 614.7874755859375
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 616.7799072265625,
+              "x1": 480.63677978515625,
+              "y1": 626.7424926757812
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 628.7349243164062,
+              "x1": 289.8428649902344,
+              "y1": 638.697509765625
+            }
+          ]
+        }
+      },
+      {
+        "key": "Snoek2012",
+        "stance": "contests",
+        "cue": "rather than",
+        "sentence": "There are many possible directions for future work, including: the use of better surrogate predictors, such as Gaussian processes with string kernels; the use of model-based early stopping, such as [ref], so we can stop the training of \u201cunpromising\u201d models before reaching E_1 epochs; the use of \u201cwarm starting\u201d, to initialize the training of a larger b+1-sized model from its smaller parent; the use of Bayesian optimization, in which we use an acquisition function, such as expected improvement or upper confidence bound, to rank the candidate models, rather than greedily picking the top K (see e.g., [ref]); adaptively varying the number of models K evaluated at each step (e.g., reducing it over time); the automatic exploration of speed-accuracy tradeoffs (cf., [ref]), etc.",
+        "section": "Discussion and Future Work",
+        "sectionKind": "conclusion",
+        "ordinal": 50,
+        "title": "Snoek, J., Larochelle, H., Adams, R.P.: Practical bayesian optimization of machine learnin",
+        "authors": "",
+        "year": 2012,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 13,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 286.79400634765625,
+              "y0": 592.869873046875,
+              "x1": 480.59234619140625,
+              "y1": 602.8324584960938
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 604.8248901367188,
+              "x1": 480.62664794921875,
+              "y1": 614.7874755859375
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 616.7799072265625,
+              "x1": 480.63677978515625,
+              "y1": 626.7424926757812
+            },
+            {
+              "x0": 134.7650146484375,
+              "y0": 628.7349243164062,
+              "x1": 289.8428649902344,
+              "y1": 638.697509765625
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "In either case, we assume the number of examples is the same for every model, since none of the methods we evaluate use early stopping. The total number of examples is therefore M_1 E_1.",
+      "anchorText": "In either case, we assume the number of examples is the same for every model, since none of the methods we evaluate use early stopping. The total number of examples is therefore",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "we assume",
+      "section": "Search Efficiency",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    }
+  ],
+  "assumptionTally": {
+    "total": 1,
+    "cited": 0,
+    "shown": 0,
+    "bare": 1
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "cs.CV",
+    "primaryName": "Computer Vision",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2017-12-02",
+    "authors": [
+      "Chenxi Liu",
+      "Barret Zoph",
+      "Maxim Neumann",
+      "Jonathon Shlens",
+      "Wei Hua",
+      "Li-Jia Li",
+      "Li Fei-Fei",
+      "Alan Yuille",
+      "Jonathan Huang",
+      "Kevin Murphy"
+    ]
+  }
+}

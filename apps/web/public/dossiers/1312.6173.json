@@ -1,0 +1,1111 @@
+{
+  "id": "1312.6173",
+  "title": "Multilingual Distributed Representations without Word Alignment",
+  "keystone": null,
+  "codeUrl": "https://github.com/redpony/cdec",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1312.6173",
+  "numbers": [
+    {
+      "value": "0.1",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "L2 regularization (1), step-size (0.1), number of noise elements (50), margin size (50), embedding dimensionality ( ).",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 177.86778259277344,
+            "y0": 328.44635009765625,
+            "x1": 504.00347900390625,
+            "y1": 338.4089660644531
+          },
+          {
+            "x0": 108.00003051757812,
+            "y0": 339.40533447265625,
+            "x1": 271.97125244140625,
+            "y1": 349.3679504394531
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Classification accuracy for training on English and German with 1000 labeled examples. Cross-lingual compositional representations ( and ), cross-lingual representations using learned embeddings and an interaction matrix (I-Matrix) translated (MT) and glossed (Glossed) words, and the majority class baseline. The MT and Glossed results are also taken from .",
+      "label": "tab:results1k",
+      "numericCells": 12,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "en de",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "de en",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "Majority Class",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "46.8",
+            "value": "46.8",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "46.8",
+            "value": "46.8",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Glossed",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "65.1",
+            "value": "65.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.6",
+            "value": "68.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "MT",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.1",
+            "value": "68.1",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "67.4",
+            "value": "67.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "I-Matrix",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "77.6",
+            "value": "77.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "71.1",
+            "value": "71.1",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "83.7",
+            "value": "83.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "71.4",
+            "value": "71.4",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "86.2",
+            "value": "86.2",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "76.9",
+            "value": "76.9",
+            "emphasised": true,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\biCVM": "\\textsc{biCVM}\\xspace",
+    "\\biCVMplus": "\\textsc{biCVM+}\\xspace",
+    "\\biCNLM": "\\textsc{biCNLM}\\xspace",
+    "\\CVM": "\\textsc{CVM}\\xspace",
+    "\\RAE": "\\textsc{RAE}\\xspace",
+    "\\UAE": "\\textsc{UAE}\\xspace",
+    "\\kmh": "",
+    "\\pb": ""
+  },
+  "references": [
+    {
+      "key": "Baroni:2010",
+      "raw": "Marco Baroni and Roberto Zamparelli. Nouns are vectors, adjectives are matrices: Representing adjective-noun constructions in semantic space. In Proceedings of EMNLP, 2010",
+      "authors": "Marco Baroni and Roberto Zamparelli",
+      "title": "Nouns are vectors, adjectives are matrices: Representing adjective-noun constructions in semantic space",
+      "venue": "In Proceedings of EMNLP, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Bloom:2001",
+      "raw": "Paul Bloom. Precis of how children learn the meanings of words. Behavioral and Brain Sciences, 24: 0 1095--1103, 2001",
+      "authors": "Paul Bloom",
+      "title": "Precis of how children learn the meanings of words",
+      "venue": "Behavioral and Brain Sciences, 24: 0 1095--1103, 2001",
+      "year": 2001,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Clark:2007a",
+      "raw": "Stephen Clark and Stephen Pulman. Combining symbolic and distributional models of meaning. In Proceedings of AAAI Spring Symposium on Quantum Interaction. AAAI Press, 2007",
+      "authors": "Stephen Clark and Stephen Pulman",
+      "title": "Combining symbolic and distributional models of meaning",
+      "venue": "In Proceedings of AAAI Spring Symposium on Quantum Interaction. AAAI Press, 2007",
+      "year": 2007,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Coecke:2010",
+      "raw": "Bob Coecke, Mehrnoosh Sadrzadeh, and Stephen Clark. Mathematical foundations for a compositional distributional model of meaning. Lambek Festschrift. Linguistic Analysis, 36: 0 345--384, 2010",
+      "authors": "Bob Coecke, Mehrnoosh Sadrzadeh, and Stephen Clark",
+      "title": "Mathematical foundations for a compositional distributional model of meaning",
+      "venue": "Lambek Festschrift. Linguistic Analysis, 36: 0 345--384, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Cohn:2007",
+      "raw": "Trevor Cohn and Mirella Lapata. Machine translation by triangulation: Making effective use of multi-parallel corpora. In Proceedings of ACL, pages 728--735, Prague, Czech Republic, June 2007. Association for Computational Linguistics",
+      "authors": "Trevor Cohn and Mirella Lapata",
+      "title": "Machine translation by triangulation: Making effective use of multi-parallel corpora",
+      "venue": "In Proceedings of ACL, pages 728--735, Prague, Czech Republic, June 2007. Association for Computational Linguistics",
+      "year": 2007,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Collins:2002",
+      "raw": "Michael Collins. Discriminative training methods for hidden markov models: Theory and experiments with perceptron algorithms. In Proceedings of ACL-EMNLP. Association for Computational Linguistics, 2002. 10.3115/1118693.1118694",
+      "authors": "Michael Collins",
+      "title": "Discriminative training methods for hidden markov models: Theory and experiments with perceptron algorithms",
+      "venue": "In Proceedings of ACL-EMNLP. Association for Computational Linguistics, 2002 10.3115/1118693.1118694",
+      "year": 2002,
+      "arxivId": null,
+      "doi": "10.3115/1118693.1118694"
+    },
+    {
+      "key": "Collobert:2008",
+      "raw": "Ronan Collobert and Jason Weston. A unified architecture for natural language processing: Deep neural networks with multitask learning. In Proceedings of ICML, 2008",
+      "authors": "Ronan Collobert and Jason Weston",
+      "title": "A unified architecture for natural language processing: Deep neural networks with multitask learning",
+      "venue": "In Proceedings of ICML, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Duchi:2011",
+      "raw": "John Duchi, Elad Hazan, and Yoram Singer. Adaptive subgradient methods for online learning and stochastic optimization. Journal of Machine Learning Research, 12: 0 2121--2159, July 2011. ISSN 1532-4435",
+      "authors": "John Duchi, Elad Hazan, and Yoram Singer",
+      "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+      "venue": "Journal of Machine Learning Research, 12: 0 2121--2159, July 2011 ISSN 1532-4435",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Dyer:2010",
+      "raw": "Chris Dyer, Adam Lopez, Juri Ganitkevitch, Johnathan Weese, Ferhan Ture, Phil Blunsom, Hendra Setiawan, Vladimir Eidelman, and Philip Resnik. cdec: A decoder, alignment, and learning framework for finite-state and context-free translation models. In Proceedings of ACL, 2010",
+      "authors": "Chris Dyer, Adam Lopez, Juri Ganitkevitch, Johnathan Weese, Ferhan Ture, Phil Blunsom, Hendra Setiawan, Vladimir Eidelman, and Philip Resnik",
+      "title": "cdec: A decoder, alignment, and learning framework for finite-state and context-free translation models",
+      "venue": "In Proceedings of ACL, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Erk:2008",
+      "raw": "K. Erk and S. Pad\\'o. A structured vector space model for word meaning in context. Proceedings of EMNLP, 2008",
+      "authors": "K. Erk and S. Pad\\'o",
+      "title": "A structured vector space model for word meaning in context",
+      "venue": "Proceedings of EMNLP, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Firth:1957",
+      "raw": "J. R. Firth. A synopsis of linguistic theory 1930-55. 1952-59: 0 1--32, 1957",
+      "authors": "J. R. Firth",
+      "title": "A synopsis of linguistic theory 1930-55",
+      "venue": "1952-59: 0 1--32, 1957",
+      "year": 1957,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Grefenstette:2011",
+      "raw": "Edward Grefenstette and Mehrnoosh Sadrzadeh. Experimental support for a categorical compositional distributional model of meaning. In Proceedings of EMNLP, 2011",
+      "authors": "Edward Grefenstette and Mehrnoosh Sadrzadeh",
+      "title": "Experimental support for a categorical compositional distributional model of meaning",
+      "venue": "In Proceedings of EMNLP, 2011",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Haghighi:2008",
+      "raw": "Aria Haghighi, Percy Liang, Taylor Berg-Kirkpatrick, and Dan Klein. Learning bilingual lexicons from monolingual corpora. In Proceedings of ACL-HLT, 2008",
+      "authors": "Aria Haghighi, Percy Liang, Taylor Berg-Kirkpatrick, and Dan Klein",
+      "title": "Learning bilingual lexicons from monolingual corpora",
+      "venue": "In Proceedings of ACL-HLT, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Hermann:2013:ACL",
+      "raw": "Karl Moritz Hermann and Phil Blunsom. The Role of Syntax in Vector Space Models of Compositional Semantics. In Proceedings of ACL, 2013",
+      "authors": "Karl Moritz Hermann and Phil Blunsom",
+      "title": "The Role of Syntax in Vector Space Models of Compositional Semantics",
+      "venue": "In Proceedings of ACL, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Kalchbrenner:2013",
+      "raw": "Nal Kalchbrenner and Phil Blunsom. Recurrent convolutional neural networks for discourse compositionality. In Proceedings of the Workshop on Continuous Vector Space Models and their Compositionality, 2013",
+      "authors": "Nal Kalchbrenner and Phil Blunsom",
+      "title": "Recurrent convolutional neural networks for discourse compositionality",
+      "venue": "In Proceedings of the Workshop on Continuous Vector Space Models and their Compositionality, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Klementiev:2012",
+      "raw": "Alexandre Klementiev, Ivan Titov, and Binod Bhattarai. Inducing crosslingual distributed representations of words. In Proceedings of COLING, 2012",
+      "authors": "Alexandre Klementiev, Ivan Titov, and Binod Bhattarai",
+      "title": "Inducing crosslingual distributed representations of words",
+      "venue": "In Proceedings of COLING, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Lauly:2013",
+      "raw": "Stanislas Lauly, Alex Boulanger, and Hugo Larochelle. Learning multilingual word representations using a bag-of-words autoencoder. In Deep Learning Workshop at NIPS, 2013",
+      "authors": "Stanislas Lauly, Alex Boulanger, and Hugo Larochelle",
+      "title": "Learning multilingual word representations using a bag-of-words autoencoder",
+      "venue": "In Deep Learning Workshop at NIPS, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mikolov:2013",
+      "raw": "Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. CoRR, 2013",
+      "authors": "Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean",
+      "title": "Efficient estimation of word representations in vector space",
+      "venue": "CoRR, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mikolov:2013a",
+      "raw": "Tomas Mikolov, Quoc V. Le, and Ilya Sutskever. Exploiting similarities among languages for machine translation. CoRR, 2013",
+      "authors": "Tomas Mikolov, Quoc V. Le, and Ilya Sutskever",
+      "title": "Exploiting similarities among languages for machine translation",
+      "venue": "CoRR, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mikolov:2010",
+      "raw": "Tom\\'a s Mikolov, Martin Karafi\\'at, Luk\\'a s Burget, Jan Cernock\\'y, and Sanjeev Khudanpur. Recurrent neural network based language model. In Proceedings of INTERSPEECH, 2010",
+      "authors": "Tom\\'a s Mikolov, Martin Karafi\\'at, Luk\\'a s Burget, Jan Cernock\\'y, and Sanjeev Khudanpur",
+      "title": "Recurrent neural network based language model",
+      "venue": "In Proceedings of INTERSPEECH, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Mitchell:2008",
+      "raw": "Jeff Mitchell and Mirella Lapata. Vector-based models of semantic composition. In In Proceedings of ACL, 2008",
+      "authors": "Jeff Mitchell and Mirella Lapata",
+      "title": "Vector-based models of semantic composition",
+      "venue": "In In Proceedings of ACL, 2008",
+      "year": 2008,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Roy:2003",
+      "raw": "D. Roy. Grounded spoken language acquisition: Experiments in word learning. IEEE Transactions on Multimedia, 5 0 (2): 0 197--209, June 2003. ISSN 1520-9210. 10.1109/TMM.2003.811618",
+      "authors": "D. Roy",
+      "title": "Grounded spoken language acquisition: Experiments in word learning",
+      "venue": "IEEE Transactions on Multimedia, 5 0 (2): 0 197--209, June 2003 ISSN 1520-9210 10.1109/TMM.2003.811618",
+      "year": 2003,
+      "arxivId": null,
+      "doi": "10.1109/TMM.2003.811618"
+    },
+    {
+      "key": "Chandar:2013",
+      "raw": "A P Sarath Chandar, M Khapra Mitesh, B Ravindran, Vikas Raykar, and Amrita Saha. Multilingual deep learning. In Deep Learning Workshop at NIPS, 2013",
+      "authors": "A P Sarath Chandar, M Khapra Mitesh, B Ravindran, Vikas Raykar, and Amrita Saha",
+      "title": "Multilingual deep learning",
+      "venue": "In Deep Learning Workshop at NIPS, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Socher:2011",
+      "raw": "Richard Socher, Jeffrey Pennington, Eric H. Huang, Andrew Y. Ng, and Christopher D. Manning. Semi-supervised recursive autoencoders for predicting sentiment distributions. In Proceedings of EMNLP, 2011",
+      "authors": "Richard Socher, Jeffrey Pennington, Eric H. Huang, Andrew Y. Ng, and Christopher D. Manning",
+      "title": "Semi-supervised recursive autoencoders for predicting sentiment distributions",
+      "venue": "In Proceedings of EMNLP, 2011",
+      "year": 2011,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Socher:2012",
+      "raw": "Richard Socher, Brody Huval, Christopher D. Manning, and Andrew Y. Ng. Semantic compositionality through recursive matrix-vector spaces. In Proceedings of EMNLP-CoNLL, pages 1201--1211, 2012",
+      "authors": "Richard Socher, Brody Huval, Christopher D. Manning, and Andrew Y. Ng",
+      "title": "Semantic compositionality through recursive matrix-vector spaces",
+      "venue": "In Proceedings of EMNLP-CoNLL, pages 1201--1211, 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Srivastava:2012",
+      "raw": "Nitish Srivastava and Ruslan Salakhutdinov. Multimodal learning with deep boltzmann machines. In Proceedings of NIPS. 2012",
+      "authors": "Nitish Srivastava and Ruslan Salakhutdinov",
+      "title": "Multimodal learning with deep boltzmann machines",
+      "venue": "In Proceedings of NIPS. 2012",
+      "year": 2012,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Turney:2010",
+      "raw": "P. D. Turney and P. Pantel. From frequency to meaning: Vector space models of semantics. Journal of Artificial Intelligence Research, 37 0 (1): 0 141--188, 2010",
+      "authors": "P. D. Turney and P. Pantel",
+      "title": "From frequency to meaning: Vector space models of semantics",
+      "venue": "Journal of Artificial Intelligence Research, 37 0 (1): 0 141--188, 2010",
+      "year": 2010,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Weinberger:2009",
+      "raw": "Kilian Q. Weinberger and Lawrence K. Saul. Distance metric learning for large margin nearest neighbor classification. Journal of Machine Learning Research, 10: 0 207--244, June 2009. ISSN 1532-4435",
+      "authors": "Kilian Q. Weinberger and Lawrence K. Saul",
+      "title": "Distance metric learning for large margin nearest neighbor classification",
+      "venue": "Journal of Machine Learning Research, 10: 0 207--244, June 2009 ISSN 1532-4435",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "Zou:2013",
+      "raw": "Will Y. Zou, Richard Socher, Daniel Cer, and Christopher D. Manning. Bilingual word embeddings for phrase-based machine translation. In Proceedings of EMNLP, 2013",
+      "authors": "Will Y. Zou, Richard Socher, Daniel Cer, and Christopher D. Manning",
+      "title": "Bilingual word embeddings for phrase-based machine translation",
+      "venue": "In Proceedings of EMNLP, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "E_{dist}(a,b) = \\left\\| a_{root} - b_{root} \\right\\|^2",
+      "environment": "align",
+      "labels": [
+        "eqn:bi-error"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "&p = g\\left(W^e [c_0;c_1] + b^e \\right)",
+      "environment": "align",
+      "labels": [
+        "eq:encoding"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "a_{root} = \\sum_{i=0}^{|a|} a_i",
+      "environment": "align",
+      "labels": []
+    },
+    {
+      "ordinal": 3,
+      "latex": "E_{bi}(\\mathcal{C}_{A,B}) = \\sum_{(a,b) \\in \\mathcal{C}_{A,B}} E_{dist}(a,b)",
+      "environment": "align",
+      "labels": []
+    },
+    {
+      "ordinal": 4,
+      "latex": "J(\\theta_{bi}) = E_{bi}(\\mathcal{C}_{A,B}) + \\frac{\\lambda}{2}\\|\\theta_{bi}\\|^2",
+      "environment": "align",
+      "labels": []
+    },
+    {
+      "ordinal": 5,
+      "latex": "E_{noise}(a,b,n) = \\left[1 + E_{dist}(a,b) - E_{dist}(a,n)\\right]_{+}",
+      "environment": "align",
+      "labels": []
+    },
+    {
+      "ordinal": 6,
+      "latex": "J(\\theta_{bi})=\\sum_{(a,b) \\in \\mathcal{C}_{A,B}} \\left( \\sum_{i=1}^{k}\n    E_{noise}(a,b,n_i)\\right) + \\frac{\\lambda}{2}\\|\\theta_{bi}\\|^2",
+      "environment": "align",
+      "labels": []
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 1284,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 143.864990234375,
+            "y0": 304.55743408203125,
+            "x1": 468.13763427734375,
+            "y1": 314.5200500488281
+          },
+          {
+            "x0": 143.864990234375,
+            "y0": 315.51641845703125,
+            "x1": 346.75341796875,
+            "y1": 325.4790344238281
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 2603,
+      "numbers": 0,
+      "citations": 10,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99998474121094,
+            "y0": 551.9452514648438,
+            "x1": 504.0032958984375,
+            "y1": 561.9078369140625
+          },
+          {
+            "x0": 107.99998474121094,
+            "y0": 562.9031982421875,
+            "x1": 258.85369873046875,
+            "y1": 572.8657836914062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Models of Compositional Distributed Semantics",
+      "chars": 2282,
+      "numbers": 0,
+      "citations": 13,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 264.26629638671875,
+            "x1": 504.0032958984375,
+            "y1": 274.2289123535156
+          },
+          {
+            "x0": 108.0,
+            "y0": 275.22528076171875,
+            "x1": 378.7733459472656,
+            "y1": 285.1878967285156
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Multilingual Embeddings",
+      "chars": 1949,
+      "numbers": 0,
+      "citations": 7,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 590.799072265625,
+            "x1": 504.0032043457031,
+            "y1": 600.7616577148438
+          },
+          {
+            "x0": 108.0,
+            "y0": 601.758056640625,
+            "x1": 177.1603546142578,
+            "y1": 611.7206420898438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model Description",
+      "chars": 854,
+      "numbers": 0,
+      "citations": 3,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 231.07533264160156,
+            "x1": 470.9772033691406,
+            "y1": 241.03793334960938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Bilingual Signal",
+      "chars": 507,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 370.7832336425781,
+            "x1": 504.0034484863281,
+            "y1": 380.745849609375
+          },
+          {
+            "x0": 108.0,
+            "y0": 381.74224853515625,
+            "x1": 504.003173828125,
+            "y1": 391.7048645019531
+          },
+          {
+            "x0": 108.0,
+            "y0": 392.70123291015625,
+            "x1": 166.98855590820312,
+            "y1": 402.6638488769531
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "The biCVM Model",
+      "chars": 3604,
+      "numbers": 1,
+      "citations": 4,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99996948242188,
+            "y0": 499.60626220703125,
+            "x1": 504.00323486328125,
+            "y1": 509.5688781738281
+          },
+          {
+            "x0": 107.99996948242188,
+            "y0": 510.56524658203125,
+            "x1": 189.63352966308594,
+            "y1": 520.52783203125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model Learning",
+      "chars": 445,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00003051757812,
+            "y0": 178.8274688720703,
+            "x1": 504.00335693359375,
+            "y1": 188.79006958007812
+          },
+          {
+            "x0": 108.00003051757812,
+            "y0": 189.7864532470703,
+            "x1": 203.74057006835938,
+            "y1": 199.74905395507812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 0,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": null
+    },
+    {
+      "kind": "experiments",
+      "title": "Data and Parameters",
+      "chars": 1875,
+      "numbers": 8,
+      "citations": 3,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00003051757812,
+            "y0": 295.56939697265625,
+            "x1": 409.8866271972656,
+            "y1": 305.5320129394531
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Cross-Lingual Document Classification",
+      "chars": 3635,
+      "numbers": 4,
+      "citations": 5,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.00004577636719,
+            "y0": 578.125244140625,
+            "x1": 455.11688232421875,
+            "y1": 588.0878295898438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Visualization",
+      "chars": 1157,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 639.616455078125,
+            "x1": 504.00323486328125,
+            "y1": 649.5790405273438
+          },
+          {
+            "x0": 108.0,
+            "y0": 650.5755004882812,
+            "x1": 436.10821533203125,
+            "y1": 660.5380859375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusions",
+      "chars": 1993,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 108.0,
+            "y0": 361.71441650390625,
+            "x1": 504.003173828125,
+            "y1": 371.6770324707031
+          },
+          {
+            "x0": 108.0,
+            "y0": 372.67340087890625,
+            "x1": 255.3568572998047,
+            "y1": 382.6360168457031
+          }
+        ]
+      }
+    },
+    {
+      "kind": "other",
+      "title": "Acknowledgements",
+      "chars": 308,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 107.99999237060547,
+            "y0": 689.4293212890625,
+            "x1": 504.003173828125,
+            "y1": 699.3919067382812
+          },
+          {
+            "x0": 107.99999237060547,
+            "y0": 700.3883056640625,
+            "x1": 504.00335693359375,
+            "y1": 710.3508911132812
+          },
+          {
+            "x0": 107.99999237060547,
+            "y0": 711.3472900390625,
+            "x1": 241.82754516601562,
+            "y1": 721.3098754882812
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 3,
+      "extends": 0,
+      "contests": 0,
+      "compares": 0,
+      "background": 26,
+      "traversable": 0
+    },
+    "foundation": {
+      "key": "Duchi:2011",
+      "stance": "inherits",
+      "cue": "We use",
+      "sentence": "We use the adaptive gradient method, AdaGrad [Duchi et al. 2011], for updating the weights of our models, and terminate training after 50 iterations.",
+      "section": "Data and Parameters",
+      "sectionKind": "experiments",
+      "ordinal": 30,
+      "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+      "authors": "John Duchi, Elad Hazan, and Yoram Singer",
+      "year": 2011,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 297.9967956542969,
+            "y0": 499.8032531738281,
+            "x1": 504.00323486328125,
+            "y1": 509.765869140625
+          },
+          {
+            "x0": 108.00006103515625,
+            "y0": 510.76226806640625,
+            "x1": 244.6072998046875,
+            "y1": 520.724853515625
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "Collins:2002",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "We train the multiclass classifier using the same settings and implementation of the averaged perceptron classifier [Collins 2002] as used in [Klementiev et al. 2012]. every axis plot/.append style=line width=1pt We ran the CLDC experiments both by training on English and testing on German documents and vice versa.",
+        "section": "Cross-Lingual Document Classification",
+        "sectionKind": "experiments",
+        "ordinal": 33,
+        "title": "Discriminative training methods for hidden markov models: Theory and experiments with perceptron algorithms",
+        "authors": "Michael Collins",
+        "year": 2002,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": null
+      },
+      {
+        "key": "Duchi:2011",
+        "stance": "inherits",
+        "cue": "We use",
+        "sentence": "We use the adaptive gradient method, AdaGrad [Duchi et al. 2011], for updating the weights of our models, and terminate training after 50 iterations.",
+        "section": "Data and Parameters",
+        "sectionKind": "experiments",
+        "ordinal": 30,
+        "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+        "authors": "John Duchi, Elad Hazan, and Yoram Singer",
+        "year": 2011,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 297.9967956542969,
+              "y0": 499.8032531738281,
+              "x1": 504.00323486328125,
+              "y1": 509.765869140625
+            },
+            {
+              "x0": 108.00006103515625,
+              "y0": 510.76226806640625,
+              "x1": 244.6072998046875,
+              "y1": 520.724853515625
+            }
+          ]
+        }
+      },
+      {
+        "key": "Klementiev:2012",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "We evaluate our model using the cross-lingual document classification (CLDC) task of [Klementiev et al. 2012].",
+        "section": "Cross-Lingual Document Classification",
+        "sectionKind": "experiments",
+        "ordinal": 31,
+        "title": "Inducing crosslingual distributed representations of words",
+        "authors": "Alexandre Klementiev, Ivan Titov, and Binod Bhattarai",
+        "year": 2012,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 108.00004577636719,
+              "y0": 578.125244140625,
+              "x1": 455.11688232421875,
+              "y1": 588.0878295898438
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "We assume individual words to be represented by vectors (x\u2208\u211d^d).",
+      "anchorText": "We assume individual words to be represented by vectors (",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "We assume",
+      "section": "The biCVM Model",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 192.72193908691406,
+            "y0": 510.56524658203125,
+            "x1": 432.57958984375,
+            "y1": 520.52783203125
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We selected the following values for simplicity and comparability with prior work.",
+      "anchorText": "We selected the following values for simplicity and comparability with prior work.",
+      "kind": "simplifying",
+      "support": "bare",
+      "cue": "for simplicity",
+      "section": "Data and Parameters",
+      "sectionKind": "experiments",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 295.6156921386719,
+            "y0": 306.52838134765625,
+            "x1": 504.0032043457031,
+            "y1": 316.4909973144531
+          },
+          {
+            "x0": 108.00003051757812,
+            "y0": 317.48736572265625,
+            "x1": 233.75791931152344,
+            "y1": 327.4499816894531
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 2,
+    "cited": 0,
+    "shown": 0,
+    "bare": 2
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2013-12-20",
+    "authors": [
+      "Karl Moritz Hermann",
+      "Phil Blunsom"
+    ]
+  }
+}

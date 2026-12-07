@@ -134,3 +134,20 @@ def test_a_number_written_in_an_unparsed_cell_is_not_contradicted() -> None:
     assert trace_all((mention,), (table,)).traces[0].status == "mismatch"  # the control
     table = Table(ordinal=1, caption="Tokenized BLEU on WMT'14 newstest2014", cells=(theirs, ours))
     assert trace_all((mention,), (table,)).traces[0].status != "mismatch"
+
+
+def test_a_difference_is_never_set_against_a_cell() -> None:
+    """Wieting et al. (1511.08198): "17.1 points higher than averaging GloVe vectors".
+
+    A gap between two scores is not a score, so the 16.8 sitting in some cell is a
+    coincidence. The control is the same number stated as a value.
+    """
+    assert _traced(
+        "SNLI entailment accuracy is 17.1 points higher than averaging GloVe vectors.",
+        "16.8", "Accuracy",
+    ) != "mismatch"
+    assert _traced(
+        "On SNLI entailment accuracy, beating the best LSTM model by 16.5 on average.",
+        "16.1", "Accuracy",
+    ) != "mismatch"
+    assert _traced("SNLI entailment accuracy is 17.1 on average.", "16.8", "Accuracy") == "mismatch"

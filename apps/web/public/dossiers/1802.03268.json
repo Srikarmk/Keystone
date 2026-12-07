@@ -1,0 +1,2646 @@
+{
+  "id": "1802.03268",
+  "title": "Efficient Neural Architecture Search via Parameter Sharing",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1802.03268",
+  "numbers": [],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Test perplexity on Penn Treebank of and other baselines. Abbreviations: RHN is Recurrent Highway Network, VD is Variational Dropout; WT is Weight Tying; is Weight Penalty; AWD is Averaged Weight Drop; MoC is Mixture of Contexts; MoS is Mixture of Softmaxes.",
+      "label": "tab:ptb_results",
+      "numericCells": 20,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Architecture",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Additional Techniques",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Test",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "(million)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "PPL",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Vanilla Dropout",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66",
+            "value": "66",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "78.4",
+            "value": "78.4",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "VD",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "66",
+            "value": "66",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "75.2",
+            "value": "75.2",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "VD, WT",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "51",
+            "value": "51",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "68.5",
+            "value": "68.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "Hyper-parameters Search",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24",
+            "value": "24",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "59.5",
+            "value": "59.5",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "VD, WT, , AWD, MoC",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "22",
+            "value": "22",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "57.6",
+            "value": "57.6",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "VD, WT, , AWD",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "24",
+            "value": "24",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "57.3",
+            "value": "57.3",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "LSTM",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "VD, WT, , AWD, MoS",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "22",
+            "value": "22",
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "56.0",
+            "value": "56.0",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "RHN",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "VD, WT",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "24",
+            "value": "24",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "66.0",
+            "value": "66.0",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "NAS",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "VD, WT",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "54",
+            "value": "54",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "62.4",
+            "value": "62.4",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "VD, WT,",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "24",
+            "value": "24",
+            "emphasised": true,
+            "block": 4
+          },
+          {
+            "text": "55.8",
+            "value": "55.8",
+            "emphasised": true,
+            "block": 4
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 2",
+      "caption": "Classification errors of and baselines on CIFAR-10. In this table, the first block presents DenseNet, one of the state-of-the-art architectures designed by human experts. The second block presents approaches that design the entire network. The last block presents techniques that design modular cells which are combined to build the final network.",
+      "label": "tab:cifar10_results",
+      "numericCells": 61,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Method",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "GPUs",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Times",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Params",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Error",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "(days)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "(million)",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "( )",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "DenseNet-BC",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "25.6",
+            "value": "25.6",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.46",
+            "value": "3.46",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "DenseNet + Shake-Shake",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "26.2",
+            "value": "26.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.86",
+            "value": "2.86",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "DenseNet + CutOut",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "26.2",
+            "value": "26.2",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "2.56",
+            "value": "2.56",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "Budgeted Super Nets",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "9.21",
+            "value": "9.21",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "ConvFabrics",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "21.2",
+            "value": "21.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "7.43",
+            "value": "7.43",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Macro NAS + Q-Learning",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "10",
+            "value": "10",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "8-10",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "11.2",
+            "value": "11.2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "6.92",
+            "value": "6.92",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "Net Transformation",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5",
+            "value": "5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "2",
+            "value": "2",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "19.7",
+            "value": "19.7",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.70",
+            "value": "5.70",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "FractalNet",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "38.6",
+            "value": "38.6",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.60",
+            "value": "4.60",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "SMASH",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "1.5",
+            "value": "1.5",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "16.0",
+            "value": "16.0",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.03",
+            "value": "4.03",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "NAS",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "800",
+            "value": "800",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "21-28",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "7.1",
+            "value": "7.1",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.47",
+            "value": "4.47",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "NAS + more filters",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "800",
+            "value": "800",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "21-28",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "37.4",
+            "value": "37.4",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "3.65",
+            "value": "3.65",
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "+ macro search space",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.32",
+            "value": "0.32",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "21.3",
+            "value": "21.3",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "4.23",
+            "value": "4.23",
+            "emphasised": false,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "+ macro search space + more channels",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "0.32",
+            "value": "0.32",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "38.0",
+            "value": "38.0",
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "3.87",
+            "value": "3.87",
+            "emphasised": true,
+            "block": 3
+          }
+        ],
+        [
+          {
+            "text": "Hierarchical NAS",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "200",
+            "value": "200",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "1.5",
+            "value": "1.5",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "61.3",
+            "value": "61.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.63",
+            "value": "3.63",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "Micro NAS + Q-Learning",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "32",
+            "value": "32",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3",
+            "value": "3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "",
+            "value": null,
+            "emphasised": false,
+            "block": 0
+          },
+          {
+            "text": "3.60",
+            "value": "3.60",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "Progressive NAS",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "100",
+            "value": "100",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "1.5",
+            "value": "1.5",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.2",
+            "value": "3.2",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.63",
+            "value": "3.63",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "NASNet-A",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "450",
+            "value": "450",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3-4",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.3",
+            "value": "3.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.41",
+            "value": "3.41",
+            "emphasised": false,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "NASNet-A + CutOut",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "450",
+            "value": "450",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3-4",
+            "value": null,
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "3.3",
+            "value": "3.3",
+            "emphasised": false,
+            "block": 4
+          },
+          {
+            "text": "2.65",
+            "value": "2.65",
+            "emphasised": true,
+            "block": 4
+          }
+        ],
+        [
+          {
+            "text": "+ micro search space",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "0.45",
+            "value": "0.45",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "4.6",
+            "value": "4.6",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "3.54",
+            "value": "3.54",
+            "emphasised": false,
+            "block": 5
+          }
+        ],
+        [
+          {
+            "text": "+ micro search space + CutOut",
+            "value": null,
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "1",
+            "value": "1",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "0.45",
+            "value": "0.45",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "4.6",
+            "value": "4.6",
+            "emphasised": false,
+            "block": 5
+          },
+          {
+            "text": "2.89",
+            "value": "2.89",
+            "emphasised": true,
+            "block": 5
+          }
+        ]
+      ],
+      "anchor": null
+    }
+  ],
+  "macros": {
+    "\\cf": "\\textit{c.f.}",
+    "\\eg": "\\textit{e.g.}",
+    "\\ie": "\\textit{i.e.}",
+    "\\fix": "\\marginpar{FIX}",
+    "\\new": "\\marginpar{NEW}",
+    "\\z": "\\mathbf{z}",
+    "\\Z": "\\mathbf{Z}",
+    "\\y": "\\mathbf{y}",
+    "\\Y": "\\mathbf{Y}",
+    "\\x": "\\mathbf{x}",
+    "\\X": "\\mathbf{X}",
+    "\\m": "\\mathbf{m}",
+    "\\s": "\\mathbf{s}",
+    "\\h": "\\mathbf{h}",
+    "\\W": "\\mathbf{W}",
+    "\\c": "\\mathbf{c}",
+    "\\t": "\\mathbf{t}",
+    "\\expected": "\\mathbf{E}\\left[ #1 \\right]",
+    "\\variance": "\\mathbf{Var}\\left[ #1 \\right]",
+    "\\covariance": "\\mathbf{Cov}\\left[ #1 \\right]",
+    "\\expo": "\\exp{\\left( #1 \\right)}",
+    "\\ABS": "\\left| #1 \\right|",
+    "\\enas": "ENAS",
+    "\\theHalgorithm": "\\arabic{algorithm}"
+  },
+  "references": [
+    {
+      "key": "nas_dqn",
+      "raw": "Baker, Bowen, Gupta, Otkrist, Naik, Nikhil, and Raskar, Ramesh. Designing neural network architectures using reinforcement learning. In ICLR, 2017",
+      "authors": "Baker, Bowen, Gupta, Otkrist, Naik, Nikhil, and Raskar, Ramesh",
+      "title": "Designing neural network architectures using reinforcement learning",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_performance_pred",
+      "raw": "Baker, Bowen, Otkrist, Gupta, Raskar, Ramesh, and Naik, Nikhil. Accelerating neural architecture search using performance prediction. Arxiv, 1705.10823, 2017",
+      "authors": "Baker, Bowen, Otkrist, Gupta, Raskar, Ramesh, and Naik, Nikhil",
+      "title": "Accelerating neural architecture search using performance prediction",
+      "venue": "Arxiv, 1705.10823, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "neural_combi",
+      "raw": "Bello, Irwan, Pham, Hieu, Le, Quoc V., Norouzi, Mohammad, and Bengio, Samy. Neural combinatorial optimization with reinforcement learning. In ICLR Workshop, 2017",
+      "authors": "Bello, Irwan, Pham, Hieu, Le, Quoc V., Norouzi, Mohammad, and Bengio, Samy",
+      "title": "Neural combinatorial optimization with reinforcement learning",
+      "venue": "In ICLR Workshop, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "neural_optimizer_search",
+      "raw": "Bello, Irwan, Zoph, Barret, Vasudevan, Vijay, and Le, Quoc V. Neural optimizer search with reinforcement learning. In ICML, 2017",
+      "authors": "Bello, Irwan, Zoph, Barret, Vasudevan, Vijay, and Le, Quoc V",
+      "title": "Neural optimizer search with reinforcement learning",
+      "venue": "In ICML, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "smash_net",
+      "raw": "Brock, Andrew, Lim, Theodore, Ritchie, James M., and Weston, Nick. SMASH: one-shot model architecture search through hypernetworks. ICLR, 2018",
+      "authors": "Brock, Andrew, Lim, Theodore, Ritchie, James M., and Weston, Nick",
+      "title": "SMASH: one-shot model architecture search through hypernetworks",
+      "venue": "ICLR, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_by_transformation",
+      "raw": "Cai, Han, Chen, Tianyao, Zhang, Weinan, Yu, Yong., and Wang, Jun. Efficient architecture search by network transformation. In AAAI, 2018",
+      "authors": "Cai, Han, Chen, Tianyao, Zhang, Weinan, Yu, Yong., and Wang, Jun",
+      "title": "Efficient architecture search by network transformation",
+      "venue": "In AAAI, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "xception",
+      "raw": "Chollet, Francois. Xception: Deep learning with depthwise separable convolutions. In CVPR, 2017",
+      "authors": "Chollet, Francois",
+      "title": "Xception: Deep learning with depthwise separable convolutions",
+      "venue": "In CVPR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "rnn_params_count",
+      "raw": "Collins, Jasmine, Sohl-Dickstein, Jascha, and Sussillo, David. Capacity and trainability in recurrent neural networks. In ICLR, 2017",
+      "authors": "Collins, Jasmine, Sohl-Dickstein, Jascha, and Sussillo, David",
+      "title": "Capacity and trainability in recurrent neural networks",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_peephole",
+      "raw": "Deng, Boyang, Yan, Junjie, and Lin, Dahua. Peephole: Predicting network performance before training. Arxiv, 1705.10823, 2017",
+      "authors": "Deng, Boyang, Yan, Junjie, and Lin, Dahua",
+      "title": "Peephole: Predicting network performance before training",
+      "venue": "Arxiv, 1705.10823, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cut_out",
+      "raw": "DeVries, Terrance and Taylor, Graham W. Improved regularization of convolutional neural networks with cutout. Arxiv, 1708.04552, 2017",
+      "authors": "DeVries, Terrance and Taylor, Graham W",
+      "title": "Improved regularization of convolutional neural networks with cutout",
+      "venue": "Arxiv, 1708.04552, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "variational_dropout_rnn",
+      "raw": "Gal, Yarin and Ghahramani, Zoubin. A theoretically grounded application of dropout in recurrent neural networks. In NIPS, 2016",
+      "authors": "Gal, Yarin and Ghahramani, Zoubin",
+      "title": "A theoretically grounded application of dropout in recurrent neural networks",
+      "venue": "In NIPS, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "shake_shake",
+      "raw": "Gastaldi, Xavier. Shake-shake regularization of 3-branch residual networks. In ICLR Workshop Track, 2016",
+      "authors": "Gastaldi, Xavier",
+      "title": "Shake-shake regularization of 3-branch residual networks",
+      "venue": "In ICLR Workshop Track, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "neural_cache",
+      "raw": "Grave, Edouard, Joulin, Armand, and Usunier, Nicolas. Improving neural language models with a continuous cache. In ICLR, 2017",
+      "authors": "Grave, Edouard, Joulin, Armand, and Usunier, Nicolas",
+      "title": "Improving neural language models with a continuous cache",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hyper_net",
+      "raw": "Ha, David, Dai, Andrew, and Le, Quoc V. Hypernetworks. In ICLR, 2017",
+      "authors": "Ha, David, Dai, Andrew, and Le, Quoc V",
+      "title": "Hypernetworks",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "he_init",
+      "raw": "He, Kaiming, Zhang, Xiangyu, Rein, Shaoqing, and Sun, Jian. Delving deep into rectifiers: Surpassing human-level performance on imagenet classification. In CVPR, 2015",
+      "authors": "He, Kaiming, Zhang, Xiangyu, Rein, Shaoqing, and Sun, Jian",
+      "title": "Delving deep into rectifiers: Surpassing human-level performance on imagenet classification",
+      "venue": "In CVPR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "res_net",
+      "raw": "He, Kaiming, Zhang, Xiangyu, Ren, Shaoqing, and Sun, Jian. Deep residual learning for image recognition. In CPVR, 2016",
+      "authors": "He, Kaiming, Zhang, Xiangyu, Ren, Shaoqing, and Sun, Jian",
+      "title": "Deep residual learning for image recognition",
+      "venue": "In CPVR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "skip_connections_order",
+      "raw": "He, Kaiming, Zhang, Xiangyu, Ren, Shaoqing, and Sun, Jian. Identity mappings in deep residual networks. In CPVR, 2016",
+      "authors": "He, Kaiming, Zhang, Xiangyu, Ren, Shaoqing, and Sun, Jian",
+      "title": "Identity mappings in deep residual networks",
+      "venue": "In CPVR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lstm",
+      "raw": "Hochreiter, Sepp and Schmidhuber, J\\\"urgen. Long short-term memory. In Neural Computations, 1997",
+      "authors": "Hochreiter, Sepp and Schmidhuber, J\\\"urgen",
+      "title": "Long short-term memory",
+      "venue": "In Neural Computations, 1997",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "dense_net",
+      "raw": "Huang, Gao, Liu, Zhuang, van der Maaten, Laurens, and Weinberger, Kilian Q. Densely connected convolutional networks. In CVPR, 2016",
+      "authors": "Huang, Gao, Liu, Zhuang, van der Maaten, Laurens, and Weinberger, Kilian Q",
+      "title": "Densely connected convolutional networks",
+      "venue": "In CVPR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "lstm_weight_tying",
+      "raw": "Inan, Hakan, Khosravi, Khashayar, and Socher, Richard. Tying word vectors and word classifiers: a loss framework for language modeling. In ICLR, 2017",
+      "authors": "Inan, Hakan, Khosravi, Khashayar, and Socher, Richard",
+      "title": "Tying word vectors and word classifiers: a loss framework for language modeling",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "batch_norm",
+      "raw": "Ioffe, Sergey and Szegedy, Christian. Batch normalization: Accelerating deep network training by reducing internal covariate shift. In ICML, 2015",
+      "authors": "Ioffe, Sergey and Szegedy, Christian",
+      "title": "Batch normalization: Accelerating deep network training by reducing internal covariate shift",
+      "venue": "In ICML, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "adam",
+      "raw": "Kingma, Diederik P. and Ba, Jimmy Lei. Adam: A method for stochastic optimization. In ICLR, 2015",
+      "authors": "Kingma, Diederik P. and Ba, Jimmy Lei",
+      "title": "Adam: A method for stochastic optimization",
+      "venue": "In ICLR, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ptb_dynamic_eval",
+      "raw": "Krause, Ben, Kahembwe, Emmanuel, Murray, Iain, and Renals, Steve. Dynamic evaluation of neural sequence models. Arxiv, 1709.07432, 2017",
+      "authors": "Krause, Ben, Kahembwe, Emmanuel, Murray, Iain, and Renals, Steve",
+      "title": "Dynamic evaluation of neural sequence models",
+      "venue": "Arxiv, 1709.07432, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cifar10",
+      "raw": "Krizhevsky, Alex. Learning multiple layers of features from tiny images. Technical report, 2009",
+      "authors": "Krizhevsky, Alex",
+      "title": "Learning multiple layers of features from tiny images",
+      "venue": "Technical report, 2009",
+      "year": 2009,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "fractal_net",
+      "raw": "Larsson, Gustav, Maire, Michael, and Shakhnarovich, Gregory. Fractalnet: Ultra-deep neural networks without residuals. In ICLR, 2017",
+      "authors": "Larsson, Gustav, Maire, Michael, and Shakhnarovich, Gregory",
+      "title": "Fractalnet: Ultra-deep neural networks without residuals",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "network_in_network",
+      "raw": "Lin, Min, Chen, Qiang, and Yan, Shuicheng. Network in network. Arxiv, 1312.4400, 2013",
+      "authors": "Lin, Min, Chen, Qiang, and Yan, Shuicheng",
+      "title": "Network in network",
+      "venue": "Arxiv, 1312.4400, 2013",
+      "year": 2013,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "pnas",
+      "raw": "Liu, Chenxi, Zoph, Barret, Shlens, Jonathon, Hua, Wei, Li, Li-Jia, Fei-Fei, Li, Yuille, Alan, Huang, Jonathan, and Murphy, Kevin. Progressive neural architecture search. Arxiv, 1712.00559, 2017",
+      "authors": "Liu, Chenxi, Zoph, Barret, Shlens, Jonathon, Hua, Wei, Li, Li-Jia, Fei-Fei, Li, Yuille, Alan, Huang, Jonathan, and Murphy, Kevin",
+      "title": "Progressive neural architecture search",
+      "venue": "Arxiv, 1712.00559, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hierarchical_nas",
+      "raw": "Liu, Hanxiao, Simonyan, Karen, Vinyals, Oriol, Fernando, Chrisantha, and Kavukcuoglu, Koray. Hierarchical representations for efficient architecture search. In ICLR, 2018",
+      "authors": "Liu, Hanxiao, Simonyan, Karen, Vinyals, Oriol, Fernando, Chrisantha, and Kavukcuoglu, Koray",
+      "title": "Hierarchical representations for efficient architecture search",
+      "venue": "In ICLR, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "cosine_lr",
+      "raw": "Loshchilov, Ilya and Hutter, Frank. Sgdr: Stochastic gradient descent with warm restarts. In ICLR, 2017",
+      "authors": "Loshchilov, Ilya and Hutter, Frank",
+      "title": "Sgdr: Stochastic gradient descent with warm restarts",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "multitask_seq2seq",
+      "raw": "Luong, Minh-Thang, Le, Quoc V., Sutskever, Ilya, Vinyals, Oriol, and Kaiser, Lukasz. Multi-task sequence to sequence learning. In ICLR, 2016",
+      "authors": "Luong, Minh-Thang, Le, Quoc V., Sutskever, Ilya, Vinyals, Oriol, and Kaiser, Lukasz",
+      "title": "Multi-task sequence to sequence learning",
+      "venue": "In ICLR, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "penntreebank",
+      "raw": "Marcus, Mitchell, Kim, Grace, Marcinkiewicz, Mary Ann, MacIntyre, Robert, Bies, Ann, Ferguson, Mark, Katz, Karen, and Schasberger, Britta. The penn treebank: Annotating predicate argument structure. In Proceedings of the Workshop on Human Language Technology, 1994",
+      "authors": "Marcus, Mitchell, Kim, Grace, Marcinkiewicz, Mary Ann, MacIntyre, Robert, Bies, Ann, Ferguson, Mark, Katz, Karen, and Schasberger, Britta",
+      "title": "The penn treebank: Annotating predicate argument structure",
+      "venue": "In Proceedings of the Workshop on Human Language Technology, 1994",
+      "year": 1994,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "ptb_hparams",
+      "raw": "Melis, G\\'abor, Dyer, Chris, and Blunsom, Phil. On the state of the art of evaluation in neural language models. Arxiv, 1707.05589, 2017",
+      "authors": "Melis, G\\'abor, Dyer, Chris, and Blunsom, Phil",
+      "title": "On the state of the art of evaluation in neural language models",
+      "venue": "Arxiv, 1707.05589, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "awd_lstm",
+      "raw": "Merity, Stephen, Keskar, Nitish Shirish, and Socher, Richard. Regularizing and optimizing LSTM language models. Arxiv, 1708.02182, 2017",
+      "authors": "Merity, Stephen, Keskar, Nitish Shirish, and Socher, Richard",
+      "title": "Regularizing and optimizing LSTM language models",
+      "venue": "Arxiv, 1708.02182, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "deep_arc",
+      "raw": "Negrinho, Renato and Gordon, Geoff. Deeparchitect: Automatically designing and training deep architectures. In CPVR, 2017",
+      "authors": "Negrinho, Renato and Gordon, Geoff",
+      "title": "Deeparchitect: Automatically designing and training deep architectures",
+      "venue": "In CPVR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nesterov",
+      "raw": "Nesterov, Yurii E. A method for solving the convex programming problem with convergence rate $o(1/k^2)$. Soviet Mathematics Doklady, 1983",
+      "authors": "Nesterov, Yurii E",
+      "title": "A method for solving the convex programming problem with convergence rate $o(1/k^2)$",
+      "venue": "Soviet Mathematics Doklady, 1983",
+      "year": 1983,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "conv_features_transfer",
+      "raw": "Razavian, Ali Sharif, Azizpour, Hossein, Josephine, Sullivan, and Carlsson, Stefan. Cnn features off-the-shelf: an astounding baseline for recognition. In CVPR, 2014",
+      "authors": "Razavian, Ali Sharif, Azizpour, Hossein, Josephine, Sullivan, and Carlsson, Stefan",
+      "title": "Cnn features off-the-shelf: an astounding baseline for recognition",
+      "venue": "In CVPR, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_evolution",
+      "raw": "Real, Esteban, Moore, Sherry, Selle, Andrew, Saxena, Saurabh, Leon, Yutaka Suematsu, Tan, Jie, Le, Quoc, and Kurakin, Alex. Large-scale evolution of image classifiers. In ICML, 2017",
+      "authors": "Real, Esteban, Moore, Sherry, Selle, Andrew, Saxena, Saurabh, Leon, Yutaka Suematsu, Tan, Jie, Le, Quoc, and Kurakin, Alex",
+      "title": "Large-scale evolution of image classifiers",
+      "venue": "In ICML, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_reg_evolution",
+      "raw": "Real, Esteban, Aggarwal, Alok, Huang, Yanping, and Le, Quoc V. Peephole: Predicting network performance before training. Arxiv, 1802.01548, 2018",
+      "authors": "Real, Esteban, Aggarwal, Alok, Huang, Yanping, and Le, Quoc V",
+      "title": "Peephole: Predicting network performance before training",
+      "venue": "Arxiv, 1802.01548, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "conv_fabrics",
+      "raw": "Saxena, Shreyas and Verbeek, Jakob. Convolutional neural fabrics. In NIPS, 2016",
+      "authors": "Saxena, Shreyas and Verbeek, Jakob",
+      "title": "Convolutional neural fabrics",
+      "venue": "In NIPS, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "stochastic_computation",
+      "raw": "Schulman, John, Heess, Nicolas, Weber, Theophane, and Abbeel, Pieter. Gradient estimation using stochastic computation graphs. In NIPS, 2015",
+      "authors": "Schulman, John, Heess, Nicolas, Weber, Theophane, and Abbeel, Pieter",
+      "title": "Gradient estimation using stochastic computation graphs",
+      "venue": "In NIPS, 2015",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "super_network",
+      "raw": "Veniat, Tom and Denoyer, Ludovic. Learning time-efficient deep architectures with budgeted super networks. Arxiv, 1706.00046, 2017",
+      "authors": "Veniat, Tom and Denoyer, Ludovic",
+      "title": "Learning time-efficient deep architectures with budgeted super networks",
+      "venue": "Arxiv, 1706.00046, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "reinforce",
+      "raw": "Williams, Ronald J. Simple statistical gradient-following algorithms for connectionist reinforcement learning. Machine Learning, 1992",
+      "authors": "Williams, Ronald J",
+      "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+      "venue": "Machine Learning, 1992",
+      "year": 1992,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "mos",
+      "raw": "Yang, Zhilin, Dai, Zihang, Salakhutdinov, Ruslan, and Cohen, William. Breaking the softmax bottleneck: A high-rank rnn language model. In ICLR, 2018",
+      "authors": "Yang, Zhilin, Dai, Zihang, Salakhutdinov, Ruslan, and Cohen, William",
+      "title": "Breaking the softmax bottleneck: A high-rank rnn language model",
+      "venue": "In ICLR, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "rnn_regularization",
+      "raw": "Zaremba, Wojciech, Sutskever, Ilya, and Vinyals, Oriol. Recurrent neural network regularization. Arxiv, 1409.2329, 2014",
+      "authors": "Zaremba, Wojciech, Sutskever, Ilya, and Vinyals, Oriol",
+      "title": "Recurrent neural network regularization",
+      "venue": "Arxiv, 1409.2329, 2014",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_module_dqn",
+      "raw": "Zhong, Zhao, Yan, Junjie, and Liu, Cheng-Lin. Practical network blocks design with q-learning. AAAI, 2018",
+      "authors": "Zhong, Zhao, Yan, Junjie, and Liu, Cheng-Lin",
+      "title": "Practical network blocks design with q-learning",
+      "venue": "AAAI, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "rhn",
+      "raw": "Zilly, Julian Georg, Srivastava, Rupesh Kumar, Koutn\\' k, Jan, and Schmidhuber, J\\\"urgen. Recurrent highway networks. In ICML, 2017",
+      "authors": "Zilly, Julian Georg, Srivastava, Rupesh Kumar, Koutn\\' k, Jan, and Schmidhuber, J\\\"urgen",
+      "title": "Recurrent highway networks",
+      "venue": "In ICML, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas",
+      "raw": "Zoph, Barret and Le, Quoc V. Neural architecture search with reinforcement learning. In ICLR, 2017",
+      "authors": "Zoph, Barret and Le, Quoc V",
+      "title": "Neural architecture search with reinforcement learning",
+      "venue": "In ICLR, 2017",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nmt_transfer",
+      "raw": "Zoph, Barret, Yuret, Deniz, May, Jonathan, and Knight, Kevin. Transfer learning for low-resource neural machine translation. In EMNLP, 2016",
+      "authors": "Zoph, Barret, Yuret, Deniz, May, Jonathan, and Knight, Kevin",
+      "title": "Transfer learning for low-resource neural machine translation",
+      "venue": "In EMNLP, 2016",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "nas_module",
+      "raw": "Zoph, Barret, Vasudevan, Vijay, Shlens, Jonathon, and Le, Quoc V. Learning transferable architectures for scalable image recognition. In CVPR, 2018",
+      "authors": "Zoph, Barret, Vasudevan, Vijay, Shlens, Jonathon, and Le, Quoc V",
+      "title": "Learning transferable architectures for scalable image recognition",
+      "venue": "In CVPR, 2018",
+      "year": 2018,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "\\nabla_\\omega \\mathbb{E}_{\\m \\sim \\pi(\\m; \\theta)}\n  \\left[ \\mathcal{L}(\\m; \\omega) \\right]\n    &\\approx \\frac{1}{M} \\sum_{i=1}^{M} \\nabla_\\omega \\mathcal{L}(\\m_i, \\omega),",
+      "environment": "align",
+      "labels": [
+        "eqn:update_omega"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\c^{(t)}_1 &\\leftarrow \\text{sigmoid}\\left(\n    \\x^{(t)} \\cdot \\mathbf{W}^{(\\x, \\c)} + \\h^{(t-1)}_{N} \\cdot, \\mathbf{W}^{(\\c)}_0\n  \\right) \\\\\n  \\h^{(t)}_1 &\\leftarrow\n    \\c^{(t)}_1 \\otimes f_1\\left( \\x^{(t)} \\cdot \\mathbf{W}^{(\\x, \\h)} + \\h^{(t-1)}_{N} \\cdot \\mathbf{W}^{(\\h)}_1 \\right) \\nonumber \\\\\n    &+ (1 - \\c^{(t)}_1) \\otimes \\h^{(t-1)}_N,",
+      "environment": "align",
+      "labels": [
+        "eqn:rhn_skip"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "\\c^{(t)}_\\ell &\\leftarrow \\text{sigmoid}\\left(\n    \\h^{(t)}_{j_\\ell} \\cdot \\mathbf{W}^{(\\c)}_{\\ell, j_\\ell}\n  \\right) \\\\\n  \\h^{(t)}_\\ell &\\leftarrow\n    \\c^{(t)}_\\ell \\otimes f_\\ell \\left(\n    \\h^{(t)}_{j_\\ell} \\cdot \\mathbf{W}^{(\\h)}_{\\ell, j_\\ell} \\right)\n    + (1 - \\c^{(t)}_\\ell) \\otimes \\h^{(t)}_{j_\\ell}.",
+      "environment": "align",
+      "labels": [
+        "eqn:rhn_skip"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 1059,
+      "numbers": 1,
+      "citations": 1,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 75.36013793945312,
+            "y0": 192.39442443847656,
+            "x1": 269.7016296386719,
+            "y1": 202.35707092285156
+          },
+          {
+            "x0": 74.99993896484375,
+            "y0": 204.47447204589844,
+            "x1": 271.2773742675781,
+            "y1": 214.43710327148438
+          },
+          {
+            "x0": 75.36009216308594,
+            "y0": 216.35459899902344,
+            "x1": 163.77090454101562,
+            "y1": 226.31723022460938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 2181,
+      "numbers": 3,
+      "citations": 12,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.44001007080078,
+            "y0": 506.8741149902344,
+            "x1": 291.1974182128906,
+            "y1": 516.8367919921875
+          },
+          {
+            "x0": 55.44001007080078,
+            "y0": 518.7542724609375,
+            "x1": 291.0778503417969,
+            "y1": 528.7169189453125
+          },
+          {
+            "x0": 55.44001007080078,
+            "y0": 530.7542724609375,
+            "x1": 161.43533325195312,
+            "y1": 540.7169189453125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Methods",
+      "chars": 1890,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.44012451171875,
+            "y0": 632.0345458984375,
+            "x1": 541.4495849609375,
+            "y1": 641.9971923828125
+          },
+          {
+            "x0": 307.44012451171875,
+            "y0": 644.0345458984375,
+            "x1": 541.5428466796875,
+            "y1": 653.9971923828125
+          },
+          {
+            "x0": 307.2002868652344,
+            "y0": 656.0345458984375,
+            "x1": 463.89068603515625,
+            "y1": 665.9971923828125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Designing Recurrent Cells",
+      "chars": 2625,
+      "numbers": 6,
+      "citations": 1,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.080238342285156,
+            "y0": 587.9945678710938,
+            "x1": 251.22145080566406,
+            "y1": 597.9572143554688
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Training ENAS and Deriving Architectures",
+      "chars": 3331,
+      "numbers": 0,
+      "citations": 7,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.43975067138672,
+            "y0": 149.15464782714844,
+            "x1": 236.1009063720703,
+            "y1": 159.11727905273438
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Designing Convolutional Networks",
+      "chars": 2048,
+      "numbers": 4,
+      "citations": 3,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 306.95965576171875,
+            "y0": 659.6345825195312,
+            "x1": 543.197509765625,
+            "y1": 669.5972290039062
+          },
+          {
+            "x0": 307.4393310546875,
+            "y0": 671.6345825195312,
+            "x1": 329.3699951171875,
+            "y1": 681.5972290039062
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Designing Convolutional Cells",
+      "chars": 3968,
+      "numbers": 13,
+      "citations": 2,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.439552307128906,
+            "y0": 453.9544372558594,
+            "x1": 290.8507080078125,
+            "y1": 463.9170837402344
+          },
+          {
+            "x0": 55.439552307128906,
+            "y0": 465.9544372558594,
+            "x1": 291.1969909667969,
+            "y1": 475.9170837402344
+          },
+          {
+            "x0": 55.439552307128906,
+            "y0": 477.83453369140625,
+            "x1": 153.42091369628906,
+            "y1": 487.79718017578125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 274,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.960018157958984,
+            "y0": 394.6746520996094,
+            "x1": 291.3180236816406,
+            "y1": 404.6372985839844
+          },
+          {
+            "x0": 55.43970489501953,
+            "y0": 406.6746520996094,
+            "x1": 289.8613586425781,
+            "y1": 416.6372985839844
+          },
+          {
+            "x0": 55.43970489501953,
+            "y0": 418.6746520996094,
+            "x1": 289.5010986328125,
+            "y1": 428.6372985839844
+          },
+          {
+            "x0": 55.43970489501953,
+            "y0": 430.55474853515625,
+            "x1": 85.65036010742188,
+            "y1": 440.51739501953125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Language Model with Penn Treebank",
+      "chars": 3471,
+      "numbers": 1,
+      "citations": 20,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 80.15972137451172,
+            "y0": 498.2345275878906,
+            "x1": 273.5706787109375,
+            "y1": 508.1971740722656
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Image Classification on CIFAR-10",
+      "chars": 5563,
+      "numbers": 5,
+      "citations": 11,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.960662841796875,
+            "y0": 475.0742492675781,
+            "x1": 289.7419738769531,
+            "y1": 485.0368957519531
+          },
+          {
+            "x0": 55.44034957885742,
+            "y0": 487.0742492675781,
+            "x1": 289.621826171875,
+            "y1": 497.0368957519531
+          },
+          {
+            "x0": 55.44034957885742,
+            "y0": 499.0742492675781,
+            "x1": 291.1979064941406,
+            "y1": 509.0368957519531
+          },
+          {
+            "x0": 55.440338134765625,
+            "y0": 510.9543151855469,
+            "x1": 108.66171264648438,
+            "y1": 520.9169921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "The Importance of ENAS",
+      "chars": 1552,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.08003234863281,
+            "y0": 497.99444580078125,
+            "x1": 289.7579040527344,
+            "y1": 507.95709228515625
+          },
+          {
+            "x0": 55.439796447753906,
+            "y0": 509.9944763183594,
+            "x1": 289.6380310058594,
+            "y1": 519.9571533203125
+          },
+          {
+            "x0": 55.439796447753906,
+            "y0": 521.8745727539062,
+            "x1": 289.47509765625,
+            "y1": 531.8372192382812
+          },
+          {
+            "x0": 55.439796447753906,
+            "y0": 533.8745727539062,
+            "x1": 176.2506866455078,
+            "y1": 543.8372192382812
+          }
+        ]
+      }
+    },
+    {
+      "kind": "related",
+      "title": "Related Work and Discussions",
+      "chars": 2138,
+      "numbers": 0,
+      "citations": 10,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 307.0802917480469,
+            "y0": 277.0744323730469,
+            "x1": 541.9821166992188,
+            "y1": 287.0370788574219
+          },
+          {
+            "x0": 307.4400634765625,
+            "y0": 289.0744323730469,
+            "x1": 344.3706359863281,
+            "y1": 299.0370788574219
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 588,
+      "numbers": 1,
+      "citations": 0,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.44001770019531,
+            "y0": 189.11485290527344,
+            "x1": 291.1970520019531,
+            "y1": 199.07748413085938
+          },
+          {
+            "x0": 55.44001770019531,
+            "y0": 201.11485290527344,
+            "x1": 188.2505645751953,
+            "y1": 211.07748413085938
+          }
+        ]
+      }
+    },
+    {
+      "kind": "other",
+      "title": "Acknowledgements",
+      "chars": 182,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 8,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 55.08001708984375,
+            "y0": 356.6348571777344,
+            "x1": 290.73046875,
+            "y1": 366.5975036621094
+          },
+          {
+            "x0": 55.439781188964844,
+            "y0": 368.51495361328125,
+            "x1": 290.97015380859375,
+            "y1": 378.47760009765625
+          },
+          {
+            "x0": 55.439781188964844,
+            "y0": 380.51495361328125,
+            "x1": 289.5013732910156,
+            "y1": 390.47760009765625
+          },
+          {
+            "x0": 55.439781188964844,
+            "y0": 392.51495361328125,
+            "x1": 138.21055603027344,
+            "y1": 402.47760009765625
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 8,
+      "extends": 0,
+      "contests": 1,
+      "compares": 2,
+      "background": 31,
+      "traversable": 2
+    },
+    "foundation": {
+      "key": "nas",
+      "stance": "inherits",
+      "cue": "as done by",
+      "sentence": "It is possible to improve our experimental results by training all the sampled models from scratch and selecting the model with the highest performance on a separated validation set, as done by other works [Zoph et al. 2017; Zoph et al. 2018; Liu et al. 2017; Liu et al. 2018].",
+      "section": "Training ENAS and Deriving Architectures",
+      "sectionKind": "method",
+      "ordinal": 11,
+      "title": "Neural architecture search with reinforcement learning",
+      "authors": "Zoph, Barret and Le, Quoc V",
+      "year": 2017,
+      "arxivId": "1611.01578",
+      "inCorpus": true,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 342.9594421386719,
+            "y0": 304.314697265625,
+            "x1": 541.474853515625,
+            "y1": 314.27734375
+          },
+          {
+            "x0": 307.43951416015625,
+            "y0": 316.314697265625,
+            "x1": 543.0771484375,
+            "y1": 326.27734375
+          },
+          {
+            "x0": 307.43951416015625,
+            "y0": 328.19439697265625,
+            "x1": 543.076904296875,
+            "y1": 338.15704345703125
+          },
+          {
+            "x0": 307.43951416015625,
+            "y0": 340.19439697265625,
+            "x1": 489.6350402832031,
+            "y1": 350.15704345703125
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "adam",
+        "stance": "inherits",
+        "cue": "We employ",
+        "sentence": "We employ the Adam optimizer [Kingma et al. 2015], for which the gradient is computed using REINFORCE [Williams 1992], with a moving average baseline to reduce variance.",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 9,
+        "title": "Adam: A method for stochastic optimization",
+        "authors": "Kingma, Diederik P. and Ba, Jimmy Lei",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 474.4800109863281,
+              "y0": 81.35453796386719,
+              "x1": 541.5013427734375,
+              "y1": 91.31717681884766
+            },
+            {
+              "x0": 307.44000244140625,
+              "y0": 93.35453796386719,
+              "x1": 496.4073486328125,
+              "y1": 103.31717681884766
+            }
+          ]
+        }
+      },
+      {
+        "key": "hierarchical_nas",
+        "stance": "inherits",
+        "cue": "as done by",
+        "sentence": "It is possible to improve our experimental results by training all the sampled models from scratch and selecting the model with the highest performance on a separated validation set, as done by other works [Zoph et al. 2017; Zoph et al. 2018; Liu et al. 2017; Liu et al. 2018].",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 11,
+        "title": "Hierarchical representations for efficient architecture search",
+        "authors": "Liu, Hanxiao, Simonyan, Karen, Vinyals, Oriol, Fernando, Chrisantha, and Kavukcuoglu, Koray",
+        "year": 2018,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 342.9594421386719,
+              "y0": 304.314697265625,
+              "x1": 541.474853515625,
+              "y1": 314.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 316.314697265625,
+              "x1": 543.0771484375,
+              "y1": 326.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 328.19439697265625,
+              "x1": 543.076904296875,
+              "y1": 338.15704345703125
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 340.19439697265625,
+              "x1": 489.6350402832031,
+              "y1": 350.15704345703125
+            }
+          ]
+        }
+      },
+      {
+        "key": "hyper_net",
+        "stance": "contests",
+        "cue": ", which suffer from",
+        "sentence": "This is because the hypernetwork generates weights for SMASH's child models via tensor products [Ha et al. 2017], which suffer from a low-rank restriction as for arbitrary matrices \ud835\udc00 and \ud835\udc01, one always has the inequality: rank(\ud835\udc00\u00b7\ud835\udc01) \u2264min{rank(\ud835\udc00), rank(\ud835\udc01)}.",
+        "section": "Related Work and Discussions",
+        "sectionKind": "related",
+        "ordinal": 52,
+        "title": "Hypernetworks",
+        "authors": "Ha, David, Dai, Andrew, and Le, Quoc V",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 335.15997314453125,
+              "y0": 587.9942626953125,
+              "x1": 541.595458984375,
+              "y1": 597.9569091796875
+            },
+            {
+              "x0": 307.44000244140625,
+              "y0": 599.8743896484375,
+              "x1": 500.3157043457031,
+              "y1": 609.8370361328125
+            }
+          ]
+        }
+      },
+      {
+        "key": "mos",
+        "stance": "compares",
+        "cue": "compared to",
+        "sentence": "Therefore, ENAS is not at any advantage, compared to [Zoph et al. 2017; Yang et al. 2018; Melis et al. 2017], and its improved performance is only due to the cell's architecture. Training details. Our controller is trained using Adam, with a learning rate of 0.00035.",
+        "section": "Language Model with Penn Treebank",
+        "sectionKind": "experiments",
+        "ordinal": 23,
+        "title": "Breaking the softmax bottleneck: A high-rank rnn language model",
+        "authors": "Yang, Zhilin, Dai, Zihang, Salakhutdinov, Ruslan, and Cohen, William",
+        "year": 2018,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 307.4399108886719,
+              "y0": 69.36287689208984,
+              "x1": 378.0908203125,
+              "y1": 79.32551574707031
+            },
+            {
+              "x0": 388.0801086425781,
+              "y0": 69.47465515136719,
+              "x1": 542.8508911132812,
+              "y1": 79.43729400634766
+            },
+            {
+              "x0": 307.0801086425781,
+              "y0": 81.35478210449219,
+              "x1": 395.8377380371094,
+              "y1": 91.31742095947266
+            },
+            {
+              "x0": 55.080101013183594,
+              "y0": 695.5146484375,
+              "x1": 289.5431213378906,
+              "y1": 705.477294921875
+            },
+            {
+              "x0": 55.43989944458008,
+              "y0": 707.5146484375,
+              "x1": 128.73085021972656,
+              "y1": 717.477294921875
+            }
+          ]
+        }
+      },
+      {
+        "key": "nas",
+        "stance": "inherits",
+        "cue": "as done by",
+        "sentence": "It is possible to improve our experimental results by training all the sampled models from scratch and selecting the model with the highest performance on a separated validation set, as done by other works [Zoph et al. 2017; Zoph et al. 2018; Liu et al. 2017; Liu et al. 2018].",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 11,
+        "title": "Neural architecture search with reinforcement learning",
+        "authors": "Zoph, Barret and Le, Quoc V",
+        "year": 2017,
+        "arxivId": "1611.01578",
+        "inCorpus": true,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 342.9594421386719,
+              "y0": 304.314697265625,
+              "x1": 541.474853515625,
+              "y1": 314.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 316.314697265625,
+              "x1": 543.0771484375,
+              "y1": 326.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 328.19439697265625,
+              "x1": 543.076904296875,
+              "y1": 338.15704345703125
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 340.19439697265625,
+              "x1": 489.6350402832031,
+              "y1": 350.15704345703125
+            }
+          ]
+        }
+      },
+      {
+        "key": "nas_module",
+        "stance": "inherits",
+        "cue": "as done by",
+        "sentence": "It is possible to improve our experimental results by training all the sampled models from scratch and selecting the model with the highest performance on a separated validation set, as done by other works [Zoph et al. 2017; Zoph et al. 2018; Liu et al. 2017; Liu et al. 2018].",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 11,
+        "title": "Learning transferable architectures for scalable image recognition",
+        "authors": "Zoph, Barret, Vasudevan, Vijay, Shlens, Jonathon, and Le, Quoc V",
+        "year": 2018,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 342.9594421386719,
+              "y0": 304.314697265625,
+              "x1": 541.474853515625,
+              "y1": 314.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 316.314697265625,
+              "x1": 543.0771484375,
+              "y1": 326.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 328.19439697265625,
+              "x1": 543.076904296875,
+              "y1": 338.15704345703125
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 340.19439697265625,
+              "x1": 489.6350402832031,
+              "y1": 350.15704345703125
+            }
+          ]
+        }
+      },
+      {
+        "key": "nas_peephole",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "Concurrent to our work are the promising ideas of using performance prediction [Baker et al. 2017; Deng et al. 2017], using iterative search method for architectures of growing complexity [Liu et al. 2017], and using hierarchical representation of architectures [Liu et al. 2018].",
+        "section": "Related Work and Discussions",
+        "sectionKind": "related",
+        "ordinal": 45,
+        "title": "Peephole: Predicting network performance before training",
+        "authors": "Deng, Boyang, Yan, Junjie, and Lin, Dahua",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 350.9998474121094,
+              "y0": 289.0744323730469,
+              "x1": 541.6211547851562,
+              "y1": 299.0370788574219
+            },
+            {
+              "x0": 307.4400634765625,
+              "y0": 301.0744323730469,
+              "x1": 458.581298828125,
+              "y1": 311.0370788574219
+            }
+          ]
+        }
+      },
+      {
+        "key": "nas_performance_pred",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "Concurrent to our work are the promising ideas of using performance prediction [Baker et al. 2017; Deng et al. 2017], using iterative search method for architectures of growing complexity [Liu et al. 2017], and using hierarchical representation of architectures [Liu et al. 2018].",
+        "section": "Related Work and Discussions",
+        "sectionKind": "related",
+        "ordinal": 45,
+        "title": "Accelerating neural architecture search using performance prediction",
+        "authors": "Baker, Bowen, Otkrist, Gupta, Raskar, Ramesh, and Naik, Nikhil",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 7,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 350.9998474121094,
+              "y0": 289.0744323730469,
+              "x1": 541.6211547851562,
+              "y1": 299.0370788574219
+            },
+            {
+              "x0": 307.4400634765625,
+              "y0": 301.0744323730469,
+              "x1": 458.581298828125,
+              "y1": 311.0370788574219
+            }
+          ]
+        }
+      },
+      {
+        "key": "pnas",
+        "stance": "inherits",
+        "cue": "as done by",
+        "sentence": "It is possible to improve our experimental results by training all the sampled models from scratch and selecting the model with the highest performance on a separated validation set, as done by other works [Zoph et al. 2017; Zoph et al. 2018; Liu et al. 2017; Liu et al. 2018].",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 11,
+        "title": "Progressive neural architecture search",
+        "authors": "Liu, Chenxi, Zoph, Barret, Shlens, Jonathon, Hua, Wei, Li, Li-Jia, Fei-Fei, Li, Yuille, Alan, Huang, Jonathan, and Murphy, Kevin",
+        "year": 2017,
+        "arxivId": "1712.00559",
+        "inCorpus": true,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 342.9594421386719,
+              "y0": 304.314697265625,
+              "x1": 541.474853515625,
+              "y1": 314.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 316.314697265625,
+              "x1": 543.0771484375,
+              "y1": 326.27734375
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 328.19439697265625,
+              "x1": 543.076904296875,
+              "y1": 338.15704345703125
+            },
+            {
+              "x0": 307.43951416015625,
+              "y0": 340.19439697265625,
+              "x1": 489.6350402832031,
+              "y1": 350.15704345703125
+            }
+          ]
+        }
+      },
+      {
+        "key": "ptb_hparams",
+        "stance": "compares",
+        "cue": "compared to",
+        "sentence": "Therefore, ENAS is not at any advantage, compared to [Zoph et al. 2017; Yang et al. 2018; Melis et al. 2017], and its improved performance is only due to the cell's architecture. Training details. Our controller is trained using Adam, with a learning rate of 0.00035.",
+        "section": "Language Model with Penn Treebank",
+        "sectionKind": "experiments",
+        "ordinal": 23,
+        "title": "On the state of the art of evaluation in neural language models",
+        "authors": "Melis, G\\'abor, Dyer, Chris, and Blunsom, Phil",
+        "year": 2017,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 307.4399108886719,
+              "y0": 69.36287689208984,
+              "x1": 378.0908203125,
+              "y1": 79.32551574707031
+            },
+            {
+              "x0": 388.0801086425781,
+              "y0": 69.47465515136719,
+              "x1": 542.8508911132812,
+              "y1": 79.43729400634766
+            },
+            {
+              "x0": 307.0801086425781,
+              "y0": 81.35478210449219,
+              "x1": 395.8377380371094,
+              "y1": 91.31742095947266
+            },
+            {
+              "x0": 55.080101013183594,
+              "y0": 695.5146484375,
+              "x1": 289.5431213378906,
+              "y1": 705.477294921875
+            },
+            {
+              "x0": 55.43989944458008,
+              "y0": 707.5146484375,
+              "x1": 128.73085021972656,
+              "y1": 717.477294921875
+            }
+          ]
+        }
+      },
+      {
+        "key": "reinforce",
+        "stance": "inherits",
+        "cue": "We employ",
+        "sentence": "We employ the Adam optimizer [Kingma et al. 2015], for which the gradient is computed using REINFORCE [Williams 1992], with a moving average baseline to reduce variance.",
+        "section": "Training ENAS and Deriving Architectures",
+        "sectionKind": "method",
+        "ordinal": 10,
+        "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+        "authors": "Williams, Ronald J",
+        "year": 1992,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 2,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 474.4800109863281,
+              "y0": 81.35453796386719,
+              "x1": 541.5013427734375,
+              "y1": 91.31717681884766
+            },
+            {
+              "x0": 307.44000244140625,
+              "y0": 93.35453796386719,
+              "x1": 496.4073486328125,
+              "y1": 103.31717681884766
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "Intuitively, ENAS's DAG is the superposition of all possible child models in a search space of NAS, where the nodes represent the local computations and the edges represent the flow of information.",
+      "anchorText": "Intuitively, ENAS's DAG is the superposition of all possible child models in a search space of NAS, where the nodes represent the local computations and the edges represent the flow of information.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "Intuitively",
+      "section": "Methods",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    },
+    {
+      "sentence": "Second, we suspect this cell is a local optimum, similar to the observations made by [Zoph et al. 2017].",
+      "anchorText": "Second, we suspect this cell is a local optimum, similar to the observations made by",
+      "kind": "conjectural",
+      "support": "cited",
+      "cue": "we suspect",
+      "section": "Language Model with Penn Treebank",
+      "sectionKind": "experiments",
+      "cites": [
+        "nas"
+      ],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 478.56005859375,
+            "y0": 683.6346435546875,
+            "x1": 543.0778198242188,
+            "y1": 693.5972900390625
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 695.5147705078125,
+            "x1": 541.7164916992188,
+            "y1": 705.4774169921875
+          },
+          {
+            "x0": 307.44000244140625,
+            "y0": 707.5147705078125,
+            "x1": 341.10113525390625,
+            "y1": 717.4774169921875
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We suspect this is the reason behind ENAS's superior empirical performance to SMASH.",
+      "anchorText": "We suspect this is the reason behind ENAS's superior empirical performance to SMASH.",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "We suspect",
+      "section": "Related Work and Discussions",
+      "sectionKind": "related",
+      "cites": [],
+      "refs": [],
+      "anchor": null
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 1,
+    "shown": 0,
+    "bare": 2
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 40,
+    "rate": 1.0
+  },
+  "arxiv": {
+    "primary": "cs.LG",
+    "primaryName": "Machine Learning",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CV",
+      "cs.NE",
+      "stat.ML"
+    ],
+    "published": "2018-02-09",
+    "authors": [
+      "Hieu Pham",
+      "Melody Y. Guan",
+      "Barret Zoph",
+      "Quoc V. Le",
+      "Jeff Dean"
+    ]
+  }
+}

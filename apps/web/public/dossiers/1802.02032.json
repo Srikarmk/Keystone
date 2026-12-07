@@ -1,0 +1,2253 @@
+{
+  "id": "1802.02032",
+  "title": "Improving Variational Encoder-Decoders in Dialogue Generation",
+  "keystone": null,
+  "codeUrl": "",
+  "coverage": {
+    "claims": 0,
+    "supported": 0,
+    "declared": 0,
+    "unsupported": 0,
+    "mismatched": 0,
+    "rate": 0.0
+  },
+  "claims": [],
+  "pdfUrl": "https://arxiv.org/pdf/1802.02032",
+  "numbers": [
+    {
+      "value": "0.0002",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The batch size is 128 and we fix the learning rate as 0.0002 for all models.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 470.7998046875,
+            "y0": 397.2682800292969,
+            "x1": 557.9986572265625,
+            "y1": 407.33001708984375
+          },
+          {
+            "x0": 319.5,
+            "y0": 408.227294921875,
+            "x1": 539.2400512695312,
+            "y1": 418.2890319824219
+          }
+        ]
+      }
+    },
+    {
+      "value": "25%",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "The word drop-out rate is fixed to 25%.",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 424.121337890625,
+            "y0": 617.7437744140625,
+            "x1": 558.00439453125,
+            "y1": 627.69140625
+          },
+          {
+            "x0": 319.5,
+            "y0": 628.7673950195312,
+            "x1": 339.8370666503906,
+            "y1": 638.6298828125
+          }
+        ]
+      }
+    },
+    {
+      "value": "0.01",
+      "kind": "result",
+      "section": "experiments",
+      "sentence": "We set the reserved space for every dimension as 0.01 in free bits (FB) and also try reserving 5 bits for the whole dimension space (FB-all).",
+      "status": "untraced",
+      "table": null,
+      "row": null,
+      "cell": null,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 531.9017333984375,
+            "y0": 628.7673950195312,
+            "x1": 557.9990844726562,
+            "y1": 638.6298828125
+          },
+          {
+            "x0": 319.5,
+            "y0": 639.5742797851562,
+            "x1": 557.9989013671875,
+            "y1": 649.6360473632812
+          },
+          {
+            "x0": 319.1709899902344,
+            "y0": 650.5332641601562,
+            "x1": 557.9949340820312,
+            "y1": 660.5950317382812
+          },
+          {
+            "x0": 319.5,
+            "y0": 661.4922485351562,
+            "x1": 380.6439514160156,
+            "y1": 671.5540161132812
+          }
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 1",
+      "caption": "Metric Results, left: Dailydialog, right: switchboard",
+      "label": "tab: metric",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "PPL",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "KL",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "NLL",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "HRED",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "43.4 48.3",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.00 0.00",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "229.1 355.6",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "31.8 44.5",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "4.90 4.36",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "225.0 331.6",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "29.8 40.1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.80 4.48",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "223.9 317.0",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+BOW",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "26.8 30.9",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "12.8 8.92",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "247.3 321.1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FB",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "41.7 32.1",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "3.34 3.90",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "239.0 322.7",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FB-all",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "29.4 21.7",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "5.01 4.97",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "226.1 308.2",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "CO",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "26.1 36.5",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "4.90 4.94",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "223.6 289.7",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "25.1 34.4",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.01 4.93",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "218.7 273.4",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+SS",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "23.8 31.8",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "4.92 4.93",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "213.2 273.4",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+SS(joint)",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "28.5 39.6",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "5.16 5.02",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "224.3 301.3",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 87.95977020263672,
+            "y0": 85.99114990234375,
+            "x1": 292.4984130859375,
+            "y1": 95.8988037109375
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 2",
+      "caption": "Embedding Results, left: dailydialog, right: switchboard",
+      "label": "tab: embedding",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Average",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Greedy",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Extrema",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "HRED",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.463 0.334",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.445 0.399",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          },
+          {
+            "text": "0.356 0.280",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.442 0.317",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.436 0.327",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.327 0.267",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.458 0.325",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.461 0.341",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.378 0.283",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+BOW",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.475 0.340",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.459 0.352",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.386 0.302",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FB",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.423 0.336",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.414 0.348",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.349 0.318",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FB-all",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.429 0.341",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.439 0.352",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "0.357 0.325",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "CO",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.465 0.377",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.465 0.381",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.394 0.331",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.489 0.385",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.471 0.379",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.397 0.337",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+SS",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.539 0.392",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.477 0.394",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "0.443 0.340",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+SS(joint)",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.420 0.347",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.452 0.360",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "0.351 0.308",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 353.9886779785156,
+            "y0": 284.8138427734375,
+            "x1": 559.65771484375,
+            "y1": 294.8062744140625
+          },
+          {
+            "x0": 319.5,
+            "y0": 295.79547119140625,
+            "x1": 342.184814453125,
+            "y1": 305.7580871582031
+          }
+        ]
+      }
+    },
+    {
+      "name": "Table 3",
+      "caption": "Examples of context-response pairs for the neural network models. __eou__ denotes end-of-utterance and indicates the start of a new turn.",
+      "label": "tab: examples",
+      "numericCells": 0,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Context",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "Response",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "The taxi drivers are on strike again . __eou__ What for ? __eou__ They want the government to reduce the price of the gasoline . __eou__",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "KLA: all right . i'll take it . KLA+BOW: well , how much is the price of the price price ? CO-SS: that's good . i want to buy a new car . Gold: It is really a hot potato .",
+            "value": null,
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "I'd like you to do me a favor . __eou__ What is it ? __eou__ Can you mail this at the post office for me ? I have to go to the doctor for an appointment and I don't have enough time to go to the post office . __eou__",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "KLA: i'm sorry , but i'm not sure . i don't want to have a look at the moment . KLA+BOW: oh , i'm sorry , but it's a pleasure to be in my room and again-b . CO+SS: ok , i will . do you have any other questions about the company ? Gold: Sure . And I'd like you to get some cold medicine for me when you go to the doctor's .",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "I heard you've found a new job . __eou__ Yes , I'm now working in a company . __eou__ So you're quite happy with your new job ? __eou__",
+            "value": null,
+            "emphasised": false,
+            "block": 3
+          },
+          {
+            "text": "KLA: to be honest , but i'm not familiar with my friends . KLA+BOW: i'd like to . but i would like my mind . CO+SS: not really , but how about you , sue ? Gold: Right . I enjoy what I'm doing .",
+            "value": null,
+            "emphasised": true,
+            "block": 3
+          }
+        ]
+      ],
+      "anchor": null
+    },
+    {
+      "name": "Table 4",
+      "caption": "Human Judgements for models trained on Dailydialog corpus, F refers to fluent, C refers to coherence and D refers to diversity.",
+      "label": "tab:human scores",
+      "numericCells": 18,
+      "supports": 0,
+      "rows": [
+        [
+          {
+            "text": "Model",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "F(%)",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "C(%)",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          },
+          {
+            "text": "D(%)",
+            "value": null,
+            "emphasised": true,
+            "block": 0
+          }
+        ],
+        [
+          {
+            "text": "KLA",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "76",
+            "value": "76",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "35",
+            "value": "35",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "50",
+            "value": "50",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "80",
+            "value": "80",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "41",
+            "value": "41",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "57",
+            "value": "57",
+            "emphasised": true,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "KLA+BOW",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "70",
+            "value": "70",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "36",
+            "value": "36",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "48",
+            "value": "48",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "FB-all",
+            "value": null,
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "74",
+            "value": "74",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "29",
+            "value": "29",
+            "emphasised": false,
+            "block": 1
+          },
+          {
+            "text": "34",
+            "value": "34",
+            "emphasised": false,
+            "block": 1
+          }
+        ],
+        [
+          {
+            "text": "CO+DO",
+            "value": null,
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "82",
+            "value": "82",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "49",
+            "value": "49",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "54",
+            "value": "54",
+            "emphasised": false,
+            "block": 2
+          }
+        ],
+        [
+          {
+            "text": "CO+SS",
+            "value": null,
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "89",
+            "value": "89",
+            "emphasised": true,
+            "block": 2
+          },
+          {
+            "text": "44",
+            "value": "44",
+            "emphasised": false,
+            "block": 2
+          },
+          {
+            "text": "51",
+            "value": "51",
+            "emphasised": false,
+            "block": 2
+          }
+        ]
+      ],
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 354.26971435546875,
+            "y0": 266.9410095214844,
+            "x1": 559.6556396484375,
+            "y1": 276.97802734375
+          },
+          {
+            "x0": 319.5,
+            "y0": 277.8802795410156,
+            "x1": 557.9988403320312,
+            "y1": 287.9420166015625
+          },
+          {
+            "x0": 319.5,
+            "y0": 288.9144592285156,
+            "x1": 391.220703125,
+            "y1": 298.8770751953125
+          }
+        ]
+      }
+    }
+  ],
+  "macros": {},
+  "references": [
+    {
+      "key": "abadi2016tensorflow",
+      "raw": "Abadi, M.; Agarwal, A.; Barham, P.; Brevdo, E.; Chen, Z.; Citro, C.; Corrado, G. S.; Davis, A.; Dean, J.; Devin, M.; et al. 2016. Tensorflow: Large-scale machine learning on heterogeneous distributed systems. arXiv preprint arXiv:1603.04467",
+      "authors": "Abadi, M.; Agarwal, A.; Barham, P.; Brevdo, E.; Chen, Z.; Citro, C.; Corrado, G. S.; Davis, A.; Dean, J.; Devin, M.; et al",
+      "title": "2016",
+      "venue": "Tensorflow: Large-scale machine learning on heterogeneous distributed systems arXiv preprint",
+      "year": 2016,
+      "arxivId": "1603.04467",
+      "doi": null
+    },
+    {
+      "key": "bengio2003neural",
+      "raw": "Bengio, Y.; Ducharme, R.; Vincent, P.; and Jauvin, C. 2003. A neural probabilistic language model. Journal of machine learning research 3(Feb):1137--1155",
+      "authors": "Bengio, Y.; Ducharme, R.; Vincent, P.; and Jauvin, C",
+      "title": "2003",
+      "venue": "A neural probabilistic language model Journal of machine learning research 3(Feb):1137--1155",
+      "year": 2003,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bengio2015scheduled",
+      "raw": "Bengio, S.; Vinyals, O.; Jaitly, N.; and Shazeer, N. 2015. Scheduled sampling for sequence prediction with recurrent neural networks. In Advances in Neural Information Processing Systems, 1171--1179",
+      "authors": "Bengio, S.; Vinyals, O.; Jaitly, N.; and Shazeer, N",
+      "title": "2015",
+      "venue": "Scheduled sampling for sequence prediction with recurrent neural networks In Advances in Neural Information Processing Systems, 1171--1179",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "bowman2016generating",
+      "raw": "Bowman, S. R.; Vilnis, L.; Vinyals, O.; Dai, A. M.; Jozefowicz, R.; and Bengio, S. 2016. Generating sentences from a continuous space. CONLL",
+      "authors": "Bowman, S. R.; Vilnis, L.; Vinyals, O.; Dai, A. M.; Jozefowicz, R.; and Bengio, S",
+      "title": "2016",
+      "venue": "Generating sentences from a continuous space CONLL",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "chen2016variational",
+      "raw": "Chen, X.; Kingma, D. P.; Salimans, T.; Duan, Y.; Dhariwal, P.; Schulman, J.; Sutskever, I.; and Abbeel, P. 2017. Variational lossy autoencoder. ICLR",
+      "authors": "Chen, X.; Kingma, D. P.; Salimans, T.; Duan, Y.; Dhariwal, P.; Schulman, J.; Sutskever, I.; and Abbeel, P",
+      "title": "2017",
+      "venue": "Variational lossy autoencoder ICLR",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "godfreyswitchboard",
+      "raw": "Godfrey, J., and Holliman, E. Switchboard-1 release 2, 1997. Linguistic Data Consortium, Philadelphia",
+      "authors": "Godfrey, J., and Holliman, E",
+      "title": "Switchboard-1 release 2, 1997",
+      "venue": "Linguistic Data Consortium, Philadelphia",
+      "year": 1997,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "goodfellow2014generative",
+      "raw": "Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; and Bengio, Y. 2014. Generative adversarial nets. In Advances in neural information processing systems, 2672--2680",
+      "authors": "Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; and Bengio, Y",
+      "title": "2014",
+      "venue": "Generative adversarial nets In Advances in neural information processing systems, 2672--2680",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "graves2012sequence",
+      "raw": "Graves, A. 2012. Sequence transduction with recurrent neural networks. arXiv preprint arXiv:1211.3711",
+      "authors": "Graves, A",
+      "title": "2012",
+      "venue": "Sequence transduction with recurrent neural networks arXiv preprint",
+      "year": 2012,
+      "arxivId": "1211.3711",
+      "doi": null
+    },
+    {
+      "key": "higgins2017beta",
+      "raw": "Higgins, I.; Matthey, L.; Pal, A.; Burgess, C.; Glorot, X.; Botvinick, M.; Mohamed, S.; and Lerchner, A. 2017. beta-vae: Learning basic visual concepts with a constrained variational framework. In In Proceedings of the International Conference on Learning Representations (ICLR)",
+      "authors": "Higgins, I.; Matthey, L.; Pal, A.; Burgess, C.; Glorot, X.; Botvinick, M.; Mohamed, S.; and Lerchner, A",
+      "title": "2017",
+      "venue": "beta-vae: Learning basic visual concepts with a constrained variational framework In In Proceedings of the International Conference on Learning Representations (ICLR)",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "hinton1995wake",
+      "raw": "Hinton, G. E.; Dayan, P.; Frey, B. J.; and Neal, R. M. 1995. The\" wake-sleep\" algorithm for unsupervised neural networks. Science 268(5214):1158",
+      "authors": "Hinton, G. E.; Dayan, P.; Frey, B. J.; and Neal, R. M",
+      "title": "1995",
+      "venue": "The\" wake-sleep\" algorithm for unsupervised neural networks Science 268(5214):1158",
+      "year": 1995,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "jordan1999introduction",
+      "raw": "Jordan, M. I.; Ghahramani, Z.; Jaakkola, T. S.; and Saul, L. K. 1999. An introduction to variational methods for graphical models. Machine learning 37(2):183--233",
+      "authors": "Jordan, M. I.; Ghahramani, Z.; Jaakkola, T. S.; and Saul, L. K",
+      "title": "1999",
+      "venue": "An introduction to variational methods for graphical models Machine learning 37(2):183--233",
+      "year": 1999,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kingma2014adam",
+      "raw": "Kingma, D., and Ba, J. 2014. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980",
+      "authors": "Kingma, D., and Ba, J",
+      "title": "2014",
+      "venue": "Adam: A method for stochastic optimization arXiv preprint",
+      "year": 2014,
+      "arxivId": "1412.6980",
+      "doi": null
+    },
+    {
+      "key": "kingma2013auto",
+      "raw": "Kingma, D. P., and Welling, M. 2014. Auto-encoding variational bayes. ICLR",
+      "authors": "Kingma, D. P., and Welling, M",
+      "title": "2014",
+      "venue": "Auto-encoding variational bayes ICLR",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "kingma2016improved",
+      "raw": "Kingma, D. P.; Salimans, T.; Jozefowicz, R.; Chen, X.; Sutskever, I.; and Welling, M. 2016. Improved variational inference with inverse autoregressive flow. In Advances in Neural Information Processing Systems, 4743--4751",
+      "authors": "Kingma, D. P.; Salimans, T.; Jozefowicz, R.; Chen, X.; Sutskever, I.; and Welling, M",
+      "title": "2016",
+      "venue": "Improved variational inference with inverse autoregressive flow In Advances in Neural Information Processing Systems, 4743--4751",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "yanrandaily",
+      "raw": "Li, Y.; Hui, S.; Xiaoyu, S.; Wenjie, L.; Ziqiang, C.; and Shuzi, N. 2017. Dailydialog: A manually labelled multi-turn dialogue dataset. IJCNLP",
+      "authors": "Li, Y.; Hui, S.; Xiaoyu, S.; Wenjie, L.; Ziqiang, C.; and Shuzi, N",
+      "title": "2017",
+      "venue": "Dailydialog: A manually labelled multi-turn dialogue dataset IJCNLP",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "liu2016not",
+      "raw": "Liu, C.-W.; Lowe, R.; Serban, I. V.; Noseworthy, M.; Charlin, L.; and Pineau, J. 2016. How not to evaluate your dialogue system: An empirical study of unsupervised evaluation metrics for dialogue response generation. arXiv preprint arXiv:1603.08023",
+      "authors": "Liu, C.-W.; Lowe, R.; Serban, I. V.; Noseworthy, M.; Charlin, L.; and Pineau, J",
+      "title": "2016",
+      "venue": "How not to evaluate your dialogue system: An empirical study of unsupervised evaluation metrics for dialogue response generation arXiv preprint",
+      "year": 2016,
+      "arxivId": "1603.08023",
+      "doi": null
+    },
+    {
+      "key": "makhzani2015adversarial",
+      "raw": "Makhzani, A.; Shlens, J.; Jaitly, N.; Goodfellow, I.; and Frey, B. 2016. Adversarial autoencoders. ICLR",
+      "authors": "Makhzani, A.; Shlens, J.; Jaitly, N.; Goodfellow, I.; and Frey, B",
+      "title": "2016",
+      "venue": "Adversarial autoencoders ICLR",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "rezende2015variational",
+      "raw": "Rezende, D. J., and Mohamed, S. 2015. Variational inference with normalizing flows. arXiv preprint arXiv:1505.05770",
+      "authors": "Rezende, D. J., and Mohamed, S",
+      "title": "2015",
+      "venue": "Variational inference with normalizing flows arXiv preprint",
+      "year": 2015,
+      "arxivId": "1505.05770",
+      "doi": null
+    },
+    {
+      "key": "rezende2014stochastic",
+      "raw": "Rezende, D. J.; Mohamed, S.; and Wierstra, D. 2014. Stochastic backpropagation and approximate inference in deep generative models. arXiv preprint arXiv:1401.4082",
+      "authors": "Rezende, D. J.; Mohamed, S.; and Wierstra, D",
+      "title": "2014",
+      "venue": "Stochastic backpropagation and approximate inference in deep generative models arXiv preprint",
+      "year": 2014,
+      "arxivId": "1401.4082",
+      "doi": null
+    },
+    {
+      "key": "salimans2015markov",
+      "raw": "Salimans, T.; Kingma, D.; and Welling, M. 2015. Markov chain monte carlo and variational inference: Bridging the gap. In Proceedings of the 32nd International Conference on Machine Learning (ICML-15), 1218--1226",
+      "authors": "Salimans, T.; Kingma, D.; and Welling, M",
+      "title": "2015",
+      "venue": "Markov chain monte carlo and variational inference: Bridging the gap In Proceedings of the 32nd International Conference on Machine Learning (ICML-15), 1218--1226",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "semeniuta2017hybrid",
+      "raw": "Semeniuta, S.; Severyn, A.; and Barth, E. 2017. A hybrid convolutional variational autoencoder for text generation. arXiv preprint arXiv:1702.02390",
+      "authors": "Semeniuta, S.; Severyn, A.; and Barth, E",
+      "title": "2017",
+      "venue": "A hybrid convolutional variational autoencoder for text generation arXiv preprint",
+      "year": 2017,
+      "arxivId": "1702.02390",
+      "doi": null
+    },
+    {
+      "key": "serban2015building",
+      "raw": "Serban, I. V.; Sordoni, A.; Bengio, Y.; Courville, A.; and Pineau, J. 2016. Building end-to-end dialogue systems using generative hierarchical neural network models. AAAI",
+      "authors": "Serban, I. V.; Sordoni, A.; Bengio, Y.; Courville, A.; and Pineau, J",
+      "title": "2016",
+      "venue": "Building end-to-end dialogue systems using generative hierarchical neural network models AAAI",
+      "year": 2016,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "serbanpiecewise",
+      "raw": "Serban, I. V.; II, A. G. O.; Pineau, J.; and Courville, A. 2017a. Piecewise latent variables for neural variational text processing. EMNLP",
+      "authors": "Serban, I. V.; II, A. G. O.; Pineau, J.; and Courville, A",
+      "title": "2017a",
+      "venue": "Piecewise latent variables for neural variational text processing EMNLP",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "serban2016hierarchical",
+      "raw": "Serban, I. V.; Sordoni, A.; Lowe, R.; Charlin, L.; Pineau, J.; Courville, A.; and Bengio, Y. 2017b. A hierarchical latent variable encoder-decoder model for generating dialogues. AAAI",
+      "authors": "Serban, I. V.; Sordoni, A.; Lowe, R.; Charlin, L.; Pineau, J.; Courville, A.; and Bengio, Y",
+      "title": "2017b",
+      "venue": "A hierarchical latent variable encoder-decoder model for generating dialogues AAAI",
+      "year": null,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "shen2017conditional",
+      "raw": "Shen, X.; Su, H.; Li, Y.; Li, W.; Niu, S.; Zhao, Y.; Aizawa, A.; and Long, G. 2017. A conditional variational framework for dialog generation. ACL",
+      "authors": "Shen, X.; Su, H.; Li, Y.; Li, W.; Niu, S.; Zhao, Y.; Aizawa, A.; and Long, G",
+      "title": "2017",
+      "venue": "A conditional variational framework for dialog generation ACL",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "sohn2015learning",
+      "raw": "Sohn, K.; Lee, H.; and Yan, X. 2015. Learning structured output representation using deep conditional generative models. In Advances in Neural Information Processing Systems, 3483--3491",
+      "authors": "Sohn, K.; Lee, H.; and Yan, X",
+      "title": "2015",
+      "venue": "Learning structured output representation using deep conditional generative models In Advances in Neural Information Processing Systems, 3483--3491",
+      "year": 2015,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "sutskever2014sequence",
+      "raw": "Sutskever, I.; Vinyals, O.; and Le, Q. V. 2014. Sequence to sequence learning with neural networks. In Advances in neural information processing systems, 3104--3112",
+      "authors": "Sutskever, I.; Vinyals, O.; and Le, Q. V",
+      "title": "2014",
+      "venue": "Sequence to sequence learning with neural networks In Advances in neural information processing systems, 3104--3112",
+      "year": 2014,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "vinyals2015neural",
+      "raw": "Vinyals, O., and Le, Q. 2015. A neural conversational model. arXiv preprint arXiv:1506.05869",
+      "authors": "Vinyals, O., and Le, Q",
+      "title": "2015",
+      "venue": "A neural conversational model arXiv preprint",
+      "year": 2015,
+      "arxivId": "1506.05869",
+      "doi": null
+    },
+    {
+      "key": "xie2017data",
+      "raw": "Xie, Z.; Wang, S. I.; Li, J.; L\\'evy, D.; Nie, A.; Jurafsky, D.; and Ng, A. Y. 2017. Data noising as smoothing in neural network language models. ICLR",
+      "authors": "Xie, Z.; Wang, S. I.; Li, J.; L\\'evy, D.; Nie, A.; Jurafsky, D.; and Ng, A. Y",
+      "title": "2017",
+      "venue": "Data noising as smoothing in neural network language models ICLR",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "yang2017improved",
+      "raw": "Yang, Z.; Hu, Z.; Salakhutdinov, R.; and Berg-Kirkpatrick, T. 2017. Improved variational autoencoders for text modeling using dilated convolutions. ICML",
+      "authors": "Yang, Z.; Hu, Z.; Salakhutdinov, R.; and Berg-Kirkpatrick, T",
+      "title": "2017",
+      "venue": "Improved variational autoencoders for text modeling using dilated convolutions ICML",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    },
+    {
+      "key": "zhao2017learning",
+      "raw": "Zhao, T.; Zhao, R.; and Eskenazi, M. 2017. Learning discourse-level diversity for neural dialog models using conditional variational autoencoders. ACL",
+      "authors": "Zhao, T.; Zhao, R.; and Eskenazi, M",
+      "title": "2017",
+      "venue": "Learning discourse-level diversity for neural dialog models using conditional variational autoencoders ACL",
+      "year": 2017,
+      "arxivId": null,
+      "doi": null
+    }
+  ],
+  "baselines": [],
+  "equations": [
+    {
+      "ordinal": 0,
+      "latex": "\\begin{split}\n\t&-\\log  p_{\\theta}(x) \\leq -\\log p_\\theta(x)+\\text{KL}(q_\\phi(z|x)||p_\\theta(z|x)) \\\\\n  &= -\\mathbb{E}_{q_{\\phi}(z|x)} [\\log p_\\theta(x|z)]\n  \t+ \\text{KL}(q_{\\phi}(z|x || p(z)) \n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: vae"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "latex": "\\begin{split}\n\t-\\mathbb{E}_{q_\\phi (z|x,c)} [\\log p_\\theta(x|c,z)]\n                       +  \\text{KL}(q_\\phi (z|x,c) \\| p_\\theta (z|c))\n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: cvae"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "latex": "\\begin{split}\n-\\log \\int_{z} p_\\theta(z|c) p_{\\theta}(x|z,c) dz+\\text{KL}(q_\\phi(z|x,c)||p_\\theta(z|x,c))\n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: why-cvae"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "latex": "p_\\theta(z|x,c)=\\frac{p_\\theta(x|z,c)p_\\theta(z|c)}{p_\\theta(x|c)}",
+      "environment": "equation",
+      "labels": []
+    },
+    {
+      "ordinal": 4,
+      "latex": "\\begin{split}\n-\\mathbb{E}_{q_\\phi(z|c,x)}p_\\theta(x|c,z)+JS(q_\\phi(z|c)||p_\\theta(z|c))\n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: aed"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "latex": "\\begin{split}\n-\\mathbb{E}_{q_\\phi(\\epsilon|c,\\tilde{z})}p_\\theta(z|c,\\epsilon)+KL(q_\\phi(\\epsilon|c,\\tilde{z})||p_\\theta(\\epsilon|c))\n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: aed-cvae"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "latex": "p=\\max (1-\\frac{i}{k},0)",
+      "environment": "equation",
+      "labels": [
+        "eq: sampling"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "latex": "\\begin{split}\n\\min_{\\phi} \\text{KL}(q_\\phi (\\epsilon|\\tilde{z},c) \\| p_\\phi &(\\epsilon|c))+\\frac{1}{2}\\mathbb{E}_{q_\\phi (\\epsilon|\\tilde{z},c)}||g_{\\phi}(\\epsilon)-\\tilde{z}||^2_2;\\\\\n&\\tilde{z}=f_\\theta(x)\n\\end{split}",
+      "environment": "align",
+      "labels": []
+    },
+    {
+      "ordinal": 8,
+      "latex": "\\begin{split}\n\\min_{\\theta}\\: &\\max(\\alpha, \\text{KL}(q_\\phi (\\epsilon|\\tilde{z},c) \\| p_\\phi (\\epsilon|c)) )\\\\&-\\mathbb{E}_{q_\\phi (z|\\tilde{z},c)}[log(p_\\theta(x|z,c))];\\\\\n&\\tilde{z}=f_\\theta(x),z=(1-p)g_\\phi(\\epsilon)+p\\tilde{z}\n\\end{split}",
+      "environment": "align",
+      "labels": [
+        "eq: m1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "kind": "abstract",
+      "title": "Abstract",
+      "chars": 940,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 63.9630012512207,
+            "y0": 236.5994110107422,
+            "x1": 282.5379943847656,
+            "y1": 245.58372497558594
+          },
+          {
+            "x0": 63.9630012512207,
+            "y0": 246.50730895996094,
+            "x1": 175.74205017089844,
+            "y1": 255.5629425048828
+          }
+        ]
+      }
+    },
+    {
+      "kind": "introduction",
+      "title": "Introduction",
+      "chars": 4012,
+      "numbers": 0,
+      "citations": 9,
+      "anchor": {
+        "page": 0,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 427.92181396484375,
+            "x1": 194.9013671875,
+            "y1": 437.93408203125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "VED in Dialogue Generation",
+      "chars": 199,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 172.18228149414062,
+            "x1": 293.7485656738281,
+            "y1": 182.2440185546875
+          },
+          {
+            "x0": 54.0,
+            "y0": 183.20135498046875,
+            "x1": 292.4984130859375,
+            "y1": 193.18385314941406
+          },
+          {
+            "x0": 54.0,
+            "y0": 194.11903381347656,
+            "x1": 292.5025939941406,
+            "y1": 204.1560821533203
+          },
+          {
+            "x0": 54.0,
+            "y0": 205.1344757080078,
+            "x1": 153.75547790527344,
+            "y1": 215.09707641601562
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "VAE and VHRED",
+      "chars": 1841,
+      "numbers": 0,
+      "citations": 6,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 53.691001892089844,
+            "y0": 242.20529174804688,
+            "x1": 199.21890258789062,
+            "y1": 252.26702880859375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Optimization Challenges",
+      "chars": 3758,
+      "numbers": 3,
+      "citations": 2,
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 70.23428344726562,
+            "x1": 550.31640625,
+            "y1": 80.29601287841797
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Current Approaches",
+      "chars": 2763,
+      "numbers": 2,
+      "citations": 13,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 54.0,
+            "y0": 309.75628662109375,
+            "x1": 292.4987487792969,
+            "y1": 319.8180236816406
+          },
+          {
+            "x0": 54.0,
+            "y0": 320.7153015136719,
+            "x1": 294.15509033203125,
+            "y1": 330.77703857421875
+          },
+          {
+            "x0": 54.0,
+            "y0": 331.6742858886719,
+            "x1": 292.49871826171875,
+            "y1": 341.73602294921875
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Improving Variational Encoder-Decoders",
+      "chars": 544,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.1409912109375,
+            "y0": 292.1522521972656,
+            "x1": 558.0045166015625,
+            "y1": 302.10986328125
+          },
+          {
+            "x0": 319.5,
+            "y0": 303.18341064453125,
+            "x1": 559.649169921875,
+            "y1": 313.0458679199219
+          },
+          {
+            "x0": 319.5,
+            "y0": 313.9913024902344,
+            "x1": 516.3554077148438,
+            "y1": 324.05303955078125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Adversarial Encoder-Decoder",
+      "chars": 1438,
+      "numbers": 0,
+      "citations": 2,
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 456.32501220703125,
+            "y0": 375.58441162109375,
+            "x1": 559.6505126953125,
+            "y1": 385.4468688964844
+          },
+          {
+            "x0": 319.5,
+            "y0": 386.5434265136719,
+            "x1": 559.6489868164062,
+            "y1": 396.4058837890625
+          },
+          {
+            "x0": 319.5,
+            "y0": 397.5024108886719,
+            "x1": 428.9959411621094,
+            "y1": 407.3648681640625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Replacing GAN with VAE",
+      "chars": 973,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 230.4134979248047,
+            "y0": 577.612548828125,
+            "x1": 293.74322509765625,
+            "y1": 587.505126953125
+          },
+          {
+            "x0": 53.64099884033203,
+            "y0": 588.5943603515625,
+            "x1": 278.276123046875,
+            "y1": 598.4568481445312
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Constraining RNN Encoder",
+      "chars": 848,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 448.29901123046875,
+            "y0": 414.9892883300781,
+            "x1": 557.9962768554688,
+            "y1": 425.051025390625
+          },
+          {
+            "x0": 319.5,
+            "y0": 425.94830322265625,
+            "x1": 497.4544982910156,
+            "y1": 436.0100402832031
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Scheduled Sampling Trick",
+      "chars": 751,
+      "numbers": 0,
+      "citations": 1,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 441.66400146484375,
+            "y0": 606.7999267578125,
+            "x1": 558.0040893554688,
+            "y1": 616.7276000976562
+          },
+          {
+            "x0": 319.5,
+            "y0": 617.6572265625,
+            "x1": 528.4683227539062,
+            "y1": 627.718994140625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Training Process",
+      "chars": 1514,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 135.2729949951172,
+            "y0": 142.2288055419922,
+            "x1": 292.49530029296875,
+            "y1": 152.24110412597656
+          },
+          {
+            "x0": 54.0,
+            "y0": 153.14932250976562,
+            "x1": 107.94927215576172,
+            "y1": 163.2110595703125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "method",
+      "title": "Model Summary",
+      "chars": 465,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 135.64100646972656,
+            "y0": 549.6243286132812,
+            "x1": 292.50439453125,
+            "y1": 559.511962890625
+          },
+          {
+            "x0": 54.0,
+            "y0": 560.4512939453125,
+            "x1": 190.4025421142578,
+            "y1": 570.5130615234375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Experiments",
+      "chars": 744,
+      "numbers": 8,
+      "citations": 2,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 53.53200149536133,
+            "y0": 672.6024169921875,
+            "x1": 294.14971923828125,
+            "y1": 682.4649047851562
+          },
+          {
+            "x0": 54.0,
+            "y0": 683.4628295898438,
+            "x1": 79.05593872070312,
+            "y1": 693.455322265625
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Models and Training Procedures",
+      "chars": 1576,
+      "numbers": 11,
+      "citations": 8,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.5,
+            "y0": 189.04928588867188,
+            "x1": 557.9987182617188,
+            "y1": 199.11102294921875
+          },
+          {
+            "x0": 319.1709899902344,
+            "y0": 200.00827026367188,
+            "x1": 557.9949951171875,
+            "y1": 210.07000732421875
+          },
+          {
+            "x0": 319.5,
+            "y0": 210.96731567382812,
+            "x1": 415.9360656738281,
+            "y1": 221.029052734375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Metric-based Evaluation",
+      "chars": 5661,
+      "numbers": 16,
+      "citations": 2,
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.0320129394531,
+            "y0": 551.9032592773438,
+            "x1": 557.9982299804688,
+            "y1": 561.9650268554688
+          },
+          {
+            "x0": 319.5,
+            "y0": 562.8622436523438,
+            "x1": 557.9989013671875,
+            "y1": 572.9240112304688
+          },
+          {
+            "x0": 319.5,
+            "y0": 573.9381713867188,
+            "x1": 559.7462768554688,
+            "y1": 583.8458251953125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "experiments",
+      "title": "Human Evaluation",
+      "chars": 4823,
+      "numbers": 6,
+      "citations": 0,
+      "anchor": {
+        "page": 5,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.1910095214844,
+            "y0": 661.61669921875,
+            "x1": 559.6494750976562,
+            "y1": 671.5143432617188
+          },
+          {
+            "x0": 319.5,
+            "y0": 672.6024169921875,
+            "x1": 336.5858459472656,
+            "y1": 682.4649047851562
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Conclusion",
+      "chars": 1119,
+      "numbers": 0,
+      "citations": 0,
+      "anchor": {
+        "page": 6,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.1409912109375,
+            "y0": 551.3084106445312,
+            "x1": 557.99951171875,
+            "y1": 561.2908935546875
+          },
+          {
+            "x0": 319.5,
+            "y0": 562.3089599609375,
+            "x1": 557.9971313476562,
+            "y1": 572.2366333007812
+          },
+          {
+            "x0": 319.5,
+            "y0": 573.166259765625,
+            "x1": 416.3831787109375,
+            "y1": 583.22802734375
+          }
+        ]
+      }
+    },
+    {
+      "kind": "conclusion",
+      "title": "Acknowledgements",
+      "chars": 191,
+      "numbers": 2,
+      "citations": 0,
+      "anchor": {
+        "page": 7,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 146.322998046875,
+            "y0": 118.2124252319336,
+            "x1": 294.1498107910156,
+            "y1": 128.07489013671875
+          },
+          {
+            "x0": 54.0,
+            "y0": 129.09169006347656,
+            "x1": 113.04753112792969,
+            "y1": 139.0592803955078
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [],
+  "lineage": {
+    "tally": {
+      "inherits": 3,
+      "extends": 0,
+      "contests": 0,
+      "compares": 0,
+      "background": 28,
+      "traversable": 0
+    },
+    "foundation": {
+      "key": "bengio2015scheduled",
+      "stance": "inherits",
+      "cue": "We apply",
+      "sentence": "We apply the scheduled sampling strategy proposed in [Bengio et al. 2015].",
+      "section": "Scheduled Sampling Trick",
+      "sectionKind": "method",
+      "ordinal": 26,
+      "title": "2015",
+      "authors": "Bengio, S.; Vinyals, O.; Jaitly, N.; and Shazeer, N",
+      "year": 2015,
+      "arxivId": null,
+      "inCorpus": false,
+      "anchor": {
+        "page": 3,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 503.5723571777344,
+            "y0": 628.6162719726562,
+            "x1": 557.999267578125,
+            "y1": 638.6780395507812
+          },
+          {
+            "x0": 319.5,
+            "y0": 639.7254028320312,
+            "x1": 477.4906311035156,
+            "y1": 649.587890625
+          }
+        ]
+      }
+    },
+    "edges": [
+      {
+        "key": "bengio2015scheduled",
+        "stance": "inherits",
+        "cue": "We apply",
+        "sentence": "We apply the scheduled sampling strategy proposed in [Bengio et al. 2015].",
+        "section": "Scheduled Sampling Trick",
+        "sectionKind": "method",
+        "ordinal": 26,
+        "title": "2015",
+        "authors": "Bengio, S.; Vinyals, O.; Jaitly, N.; and Shazeer, N",
+        "year": 2015,
+        "arxivId": null,
+        "inCorpus": false,
+        "anchor": {
+          "page": 3,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 503.5723571777344,
+              "y0": 628.6162719726562,
+              "x1": 557.999267578125,
+              "y1": 638.6780395507812
+            },
+            {
+              "x0": 319.5,
+              "y0": 639.7254028320312,
+              "x1": 477.4906311035156,
+              "y1": 649.587890625
+            }
+          ]
+        }
+      },
+      {
+        "key": "graves2012sequence",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "At test time, we output the most likely responses using beam search with beam size set to 5 [Graves 2012] and <unk> tokens were prevented from being generated.",
+        "section": "Models and Training Procedures",
+        "sectionKind": "experiments",
+        "ordinal": 33,
+        "title": "2012",
+        "authors": "Graves, A",
+        "year": 2012,
+        "arxivId": "1211.3711",
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 468.09442138671875,
+              "y0": 441.2325439453125,
+              "x1": 557.9956665039062,
+              "y1": 451.1251525878906
+            },
+            {
+              "x0": 319.5,
+              "y0": 452.1422424316406,
+              "x1": 557.9951782226562,
+              "y1": 462.099853515625
+            },
+            {
+              "x0": 319.5,
+              "y0": 463.0223083496094,
+              "x1": 349.873779296875,
+              "y1": 473.08404541015625
+            }
+          ]
+        }
+      },
+      {
+        "key": "kingma2014adam",
+        "stance": "inherits",
+        "cue": "using",
+        "sentence": "We implemented all the models with the open-sourced Python library Tensorflow [Abadi et al. 2016] and optimized using the Adam optimizer [Kingma et al. 2014].",
+        "section": "Models and Training Procedures",
+        "sectionKind": "experiments",
+        "ordinal": 35,
+        "title": "2014",
+        "authors": "Kingma, D., and Ba, J",
+        "year": 2014,
+        "arxivId": "1412.6980",
+        "inCorpus": false,
+        "anchor": {
+          "page": 4,
+          "pageWidth": 612.0,
+          "pageHeight": 792.0,
+          "precision": "tight",
+          "rects": [
+            {
+              "x0": 410.5127868652344,
+              "y0": 474.0177917480469,
+              "x1": 557.994873046875,
+              "y1": 484.0300598144531
+            },
+            {
+              "x0": 319.5,
+              "y0": 484.9393005371094,
+              "x1": 503.0130920410156,
+              "y1": 495.00103759765625
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "sentence": "Therefore, to achieve the global optimum, we believe this first item will always prefer utilizing the latent variables, so long as the decoder p_\u03b8(x|z,c) is not perfect.",
+      "anchorText": "Therefore, to achieve the global optimum, we believe this first item will always prefer utilizing the latent variables, so long as the decoder",
+      "kind": "conjectural",
+      "support": "bare",
+      "cue": "we believe",
+      "section": "Optimization Challenges",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 1,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 319.1910095214844,
+            "y0": 459.0832824707031,
+            "x1": 557.9946899414062,
+            "y1": 469.14501953125
+          },
+          {
+            "x0": 319.5,
+            "y0": 470.091064453125,
+            "x1": 557.998779296875,
+            "y1": 480.0884704589844
+          },
+          {
+            "x0": 319.5,
+            "y0": 481.00030517578125,
+            "x1": 401.4350891113281,
+            "y1": 491.0620422363281
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "This implies the second item will always prefer ignoring the latent variables, so long as the approximated posterior is not powerful enough to perfectly match the real posterior.",
+      "anchorText": "This implies the second item will always prefer ignoring the latent variables, so long as the approximated posterior is not powerful enough to perfectly match the real posterior.",
+      "kind": "conditional",
+      "support": "bare",
+      "cue": "so long as",
+      "section": "Optimization Challenges",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 2,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 197.04559326171875,
+            "y0": 144.0294952392578,
+            "x1": 292.4967346191406,
+            "y1": 154.056640625
+          },
+          {
+            "x0": 54.0,
+            "y0": 155.06019592285156,
+            "x1": 292.49969482421875,
+            "y1": 164.99285888671875
+          },
+          {
+            "x0": 54.0,
+            "y0": 166.0115966796875,
+            "x1": 294.15045166015625,
+            "y1": 175.95425415039062
+          },
+          {
+            "x0": 54.0,
+            "y0": 177.03138732910156,
+            "x1": 171.80458068847656,
+            "y1": 186.89385986328125
+          }
+        ]
+      }
+    },
+    {
+      "sentence": "We assume the generative model p_\u03b8(z|\u03f5,c)=\ud835\udca9(z\u0303,I), the loss function is: f_\u03b8 is the RNN encoder and is fixed as part of the AE module during training.",
+      "anchorText": "is the RNN encoder and is fixed as part of the AE module during training.",
+      "kind": "stated",
+      "support": "bare",
+      "cue": "We assume",
+      "section": "Training Process",
+      "sectionKind": "method",
+      "cites": [],
+      "refs": [],
+      "anchor": {
+        "page": 4,
+        "pageWidth": 612.0,
+        "pageHeight": 792.0,
+        "precision": "tight",
+        "rects": [
+          {
+            "x0": 65.86900329589844,
+            "y0": 285.01055908203125,
+            "x1": 292.498291015625,
+            "y1": 294.9031677246094
+          },
+          {
+            "x0": 54.0,
+            "y0": 295.91644287109375,
+            "x1": 115.98727416992188,
+            "y1": 305.8790588378906
+          }
+        ]
+      }
+    }
+  ],
+  "assumptionTally": {
+    "total": 3,
+    "cited": 0,
+    "shown": 0,
+    "bare": 3
+  },
+  "alignment": {
+    "sampled": 40,
+    "located": 39,
+    "rate": 0.975
+  },
+  "arxiv": {
+    "primary": "cs.CL",
+    "primaryName": "Computation and Language",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2018-02-06",
+    "authors": [
+      "Xiaoyu Shen",
+      "Hui Su",
+      "Shuzi Niu",
+      "Vera Demberg"
+    ]
+  }
+}
